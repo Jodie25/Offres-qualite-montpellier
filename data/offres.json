@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-29T18:52+00:00",
+ "maj": "2026-11-30T17:21+00:00",
  "centre": [
   43.5732,
   3.8329
@@ -23,7 +23,7 @@
     }
    ],
    "premiere_vue": "2026-11-16",
-   "derniere_vue": "2026-11-29",
+   "derniere_vue": "2026-11-30",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -46,7 +46,7 @@
     }
    ],
    "premiere_vue": "2026-11-28",
-   "derniere_vue": "2026-11-29",
+   "derniere_vue": "2026-11-30",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -69,7 +69,7 @@
     }
    ],
    "premiere_vue": "2026-11-28",
-   "derniere_vue": "2026-11-29",
+   "derniere_vue": "2026-11-30",
    "agro": false,
    "lat": 43.8322,
    "lon": 4.3429,
@@ -115,7 +115,7 @@
     }
    ],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-11-29",
+   "derniere_vue": "2026-11-30",
    "agro": false,
    "lat": 43.3481,
    "lon": 3.2342,
@@ -138,7 +138,7 @@
     }
    ],
    "premiere_vue": "2026-11-26",
-   "derniere_vue": "2026-11-29",
+   "derniere_vue": "2026-11-30",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -161,11 +161,34 @@
     }
    ],
    "premiere_vue": "2026-11-25",
-   "derniere_vue": "2026-11-29",
+   "derniere_vue": "2026-11-30",
    "agro": false,
    "lat": 43.7341,
    "lon": 4.2332,
    "commune": "Vergèze"
+  },
+  {
+   "id": "f28462b0cca8",
+   "titre": "Technicien de laboratoire Sète multi-sites F/H",
+   "entreprise": "EFS",
+   "lieu": "Sète",
+   "contrat": "",
+   "salaire": "",
+   "date_pub": "2026-11-25",
+   "extrait": "",
+   "description": "Vous êtes technicien de laboratoire et souhaitez exercer différemment votre métier ?\n\nParticiper à une mission de santé publique vitale au service des patients est important pour vous ?\n\nA l’EFS, sauver des vies, c’est la raison pour laquelle nous nous levons tous les matins !\n\nEt nous avons la chance de compter sur la générosité de plus d’un million de donneurs de sang et sur le professionnalisme de 10 000 collaborateurs formant une chaîne solidaire.\n\nEn tant que technicien de laboratoire (en immuno-hématologie (IH) / délivrance (DEL) / distribution de produits sanguins labiles), votre rôle sera essentiel : mettre tout votre savoir-faire technique pour répondre aux besoin des patients, des prescripteurs et des établissements de santé.\n\nAu sein de nos laboratoires d’IH-Del, vous réaliserez des examens IH de laboratoire et vous effectuerez la distribution/délivrance des produits sanguins labiles à nos partenaires, les établissements de santé.\n\nEt concrètement, quel sera votre quotidien ?\n\n🩸 Assurer la conformité des tubes et prescriptions\n\n🩸 Réaliser les examens et contrôles qualité\n\n🩸 Assurer la transmission des résultats\n\n🩸 Participer à la gestion des réactifs et du matériel ainsi qu’au suivi des procédures\n\n🩸 Délivrer les produits sanguins labiles\n\nPour en savoir davantage, découvrez les témoignages de nos ambassadeurs.\n\nEn nous rejoignant, vous prendrez part à une véritable aventure collective ✨\n\nDéposez votre candidature, nous l’étudierons avec autant de soin que celui que nos équipes apportent aux poches de sang que nous prélevons chez les donneurs !\n\n• L’activité fonctionne de manière planifiée sur 8 semaines, ce qui vous permet d’anticiper votre organisation, tant professionnelle que personnelle.\n• La délivrance de produits sanguins aux malades se fait 7J/7 et 24H/24. Les horaires de travail sont planifiés en gardes et en astreintes pour assurer la continuité de notre mission de service public (travail de nuit, week-ends, jours fériés).\n• Dans le cadre des astreintes, obligation de pouvoir délivrer en moins de 30 minutes sur le site de Sète.\n• Vous travaillez au sein d’une équipe avec la possibilité de solliciter un conseil biologique sur site ou à distance.\n• Poste de technicien de laboratoire multi-sites : le site de rattachement est l'EFS de Sète mais des déplacements sur les sites de Béziers et Montpellier pourront être demandés en fonction des nécessités de la planification.\n\n• Vous êtes titulaire d'un diplôme autorisant l'exercice de technicien de laboratoire médical (article L.4352-2 à L.4352-3-2 du code de la santé publique + arrêté du 04/11/1976).\n• Vaccination hépatite B à jour.\n• Rigueur, sens du travail d'équipe tout en cultivant l’autonomie.",
+   "liens": [
+    {
+     "source": "LinkedIn",
+     "url": "https://fr.linkedin.com/jobs/view/technicien-de-laboratoire-s%C3%A8te-multi-sites-f-h-at-efs-4494624341"
+    }
+   ],
+   "premiere_vue": "2026-11-25",
+   "derniere_vue": "2026-11-30",
+   "agro": false,
+   "lat": 43.3844,
+   "lon": 3.6441,
+   "commune": "Sète"
   },
   {
    "id": "b563f9b370d7",
@@ -189,29 +212,6 @@
    "lat": 43.61,
    "lon": 3.8742,
    "commune": "Montpellier"
-  },
-  {
-   "id": "f28462b0cca8",
-   "titre": "Technicien de laboratoire Sète multi-sites F/H",
-   "entreprise": "EFS",
-   "lieu": "Sète",
-   "contrat": "",
-   "salaire": "",
-   "date_pub": "2026-11-25",
-   "extrait": "",
-   "description": "Vous êtes technicien de laboratoire et souhaitez exercer différemment votre métier ?\n\nParticiper à une mission de santé publique vitale au service des patients est important pour vous ?\n\nA l’EFS, sauver des vies, c’est la raison pour laquelle nous nous levons tous les matins !\n\nEt nous avons la chance de compter sur la générosité de plus d’un million de donneurs de sang et sur le professionnalisme de 10 000 collaborateurs formant une chaîne solidaire.\n\nEn tant que technicien de laboratoire (en immuno-hématologie (IH) / délivrance (DEL) / distribution de produits sanguins labiles), votre rôle sera essentiel : mettre tout votre savoir-faire technique pour répondre aux besoin des patients, des prescripteurs et des établissements de santé.\n\nAu sein de nos laboratoires d’IH-Del, vous réaliserez des examens IH de laboratoire et vous effectuerez la distribution/délivrance des produits sanguins labiles à nos partenaires, les établissements de santé.\n\nEt concrètement, quel sera votre quotidien ?\n\n🩸 Assurer la conformité des tubes et prescriptions\n\n🩸 Réaliser les examens et contrôles qualité\n\n🩸 Assurer la transmission des résultats\n\n🩸 Participer à la gestion des réactifs et du matériel ainsi qu’au suivi des procédures\n\n🩸 Délivrer les produits sanguins labiles\n\nPour en savoir davantage, découvrez les témoignages de nos ambassadeurs.\n\nEn nous rejoignant, vous prendrez part à une véritable aventure collective ✨\n\nDéposez votre candidature, nous l’étudierons avec autant de soin que celui que nos équipes apportent aux poches de sang que nous prélevons chez les donneurs !\n\n• L’activité fonctionne de manière planifiée sur 8 semaines, ce qui vous permet d’anticiper votre organisation, tant professionnelle que personnelle.\n• La délivrance de produits sanguins aux malades se fait 7J/7 et 24H/24. Les horaires de travail sont planifiés en gardes et en astreintes pour assurer la continuité de notre mission de service public (travail de nuit, week-ends, jours fériés).\n• Dans le cadre des astreintes, obligation de pouvoir délivrer en moins de 30 minutes sur le site de Sète.\n• Vous travaillez au sein d’une équipe avec la possibilité de solliciter un conseil biologique sur site ou à distance.\n• Poste de technicien de laboratoire multi-sites : le site de rattachement est l'EFS de Sète mais des déplacements sur les sites de Béziers et Montpellier pourront être demandés en fonction des nécessités de la planification.\n\n• Vous êtes titulaire d'un diplôme autorisant l'exercice de technicien de laboratoire médical (article L.4352-2 à L.4352-3-2 du code de la santé publique + arrêté du 04/11/1976).\n• Vaccination hépatite B à jour.\n• Rigueur, sens du travail d'équipe tout en cultivant l’autonomie.",
-   "liens": [
-    {
-     "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/technicien-de-laboratoire-s%C3%A8te-multi-sites-f-h-at-efs-4494624341"
-    }
-   ],
-   "premiere_vue": "2026-11-25",
-   "derniere_vue": "2026-11-29",
-   "agro": false,
-   "lat": 43.3844,
-   "lon": 3.6441,
-   "commune": "Sète"
   },
   {
    "id": "f70a39a10062",
@@ -253,7 +253,7 @@
     }
    ],
    "premiere_vue": "2026-11-16",
-   "derniere_vue": "2026-11-29",
+   "derniere_vue": "2026-11-30",
    "agro": false,
    "lat": 43.6595,
    "lon": 3.4682,
@@ -276,7 +276,7 @@
     }
    ],
    "premiere_vue": "2026-11-24",
-   "derniere_vue": "2026-11-29",
+   "derniere_vue": "2026-11-30",
    "agro": false,
    "lat": 43.7341,
    "lon": 4.2332,
@@ -391,7 +391,7 @@
     }
    ],
    "premiere_vue": "2026-11-23",
-   "derniere_vue": "2026-11-29",
+   "derniere_vue": "2026-11-30",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -414,7 +414,7 @@
     }
    ],
    "premiere_vue": "2026-10-19",
-   "derniere_vue": "2026-11-29",
+   "derniere_vue": "2026-11-30",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -483,7 +483,7 @@
     }
    ],
    "premiere_vue": "2026-11-19",
-   "derniere_vue": "2026-11-29",
+   "derniere_vue": "2026-11-30",
    "agro": false,
    "lat": 43.6341,
    "lon": 3.97,
@@ -598,7 +598,7 @@
     }
    ],
    "premiere_vue": "2026-11-17",
-   "derniere_vue": "2026-11-29",
+   "derniere_vue": "2026-11-30",
    "agro": false,
    "lat": 43.3178,
    "lon": 3.2909,
@@ -621,7 +621,7 @@
     }
    ],
    "premiere_vue": "2026-11-16",
-   "derniere_vue": "2026-11-29",
+   "derniere_vue": "2026-11-30",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -644,7 +644,7 @@
     }
    ],
    "premiere_vue": "2026-11-16",
-   "derniere_vue": "2026-11-29",
+   "derniere_vue": "2026-11-30",
    "agro": false,
    "lat": 43.7341,
    "lon": 4.2332,
@@ -667,7 +667,7 @@
     }
    ],
    "premiere_vue": "2026-11-20",
-   "derniere_vue": "2026-11-29",
+   "derniere_vue": "2026-11-30",
    "agro": false,
    "lat": 43.6667,
    "lon": 4.201,
@@ -690,7 +690,7 @@
     }
    ],
    "premiere_vue": "2026-11-20",
-   "derniere_vue": "2026-11-29",
+   "derniere_vue": "2026-11-30",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -759,7 +759,7 @@
     }
    ],
    "premiere_vue": "2026-10-19",
-   "derniere_vue": "2026-11-29",
+   "derniere_vue": "2026-11-30",
    "agro": true,
    "lat": 43.61,
    "lon": 3.8742,
@@ -782,7 +782,7 @@
     }
    ],
    "premiere_vue": "2026-10-19",
-   "derniere_vue": "2026-11-29",
+   "derniere_vue": "2026-11-30",
    "agro": true,
    "lat": 43.6667,
    "lon": 4.201,
@@ -805,7 +805,7 @@
     }
    ],
    "premiere_vue": "2026-10-19",
-   "derniere_vue": "2026-11-29",
+   "derniere_vue": "2026-11-30",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -828,57 +828,11 @@
     }
    ],
    "premiere_vue": "2026-10-21",
-   "derniere_vue": "2026-11-29",
+   "derniere_vue": "2026-11-30",
    "agro": true,
    "lat": 43.8322,
    "lon": 4.3429,
    "commune": "Nîmes"
-  },
-  {
-   "id": "3bf6f53fde4f",
-   "titre": "Technicien Production Contrôle Qualité - Région Sud Est (H/F)",
-   "entreprise": "Curium Pharma",
-   "lieu": "Nîmes",
-   "contrat": "",
-   "salaire": "",
-   "date_pub": "2026-11-09",
-   "extrait": "",
-   "description": "Curium est le leader mondial de la médecine nucléaire, acteur intégré du diagnostic et de la thérapie, présent dans plus de 70 pays et jouant un rôle stratégique dans l’accès des patients à des solutions génériques et innovantes en oncologie, neurologie et cardiologie.\n\nRejoindre Curium, c’est intégrer un acteur industriel en pleine transformation, avec des enjeux scientifiques, opérationnels et technologiques de premier plan.\n\nLa Business Unit CURIUM PET France est spécialisée dans la production et la distribution de radiopharmaceutiques à courte demi-vie pour l’imagerie en oncologie et neurologie. Avec notre réseau de 12 sites en France et plus de 200 collaborateurs, nous garantissons une couverture optimale pour répondre aux besoins des professionnels de santé. Rattaché(e) au Pharmacien Délégué du site, votre rôle au sein de la production quotidienne de doses radiopharmaceutiques sur le terrain est essentiel tout en garantissant le respect des normes pharmaceutiques et réglementaires en place.\n\nVous aurez en charge de :\n\n• Produire des doses radiopharmaceutiques en coordination avec l’équipe.\n• Réaliser le Contrôle Qualité des produits et gérer les matières premières et articles de conditionnement.\n• Assurer les expéditions et l’entretien des équipements.\n• Documenter chaque étape en respectant les procédures qualité.\n• Participer aux inspections et aux audits internes.\n• Contribuer à la formation des nouveaux collaborateurs et aux qualifications du matériel.\n• Soutenir la maintenance courante (selon l’organisation du site).\n\nVous êtes diplômé d’un Bac +2 dans un domaine scientifique ou industriel (production, microbiologie, chimie analytique…).\n\nVous disposez d’une première expérience en production industrielle est requise, idéalement en Contrôle Qualité analytique.\n\nVous avez déjà fait preuve de polyvalence dans un environnement sur site de production précédemment (procédure, traçabilité…).\n\nEn complément, vous disposez des compétences clés suivantes :\n\n• Esprit d’équipe,\n• Flexibilité et autonomie,\n• Réactivité et rigueur,\n• Capacité à gérer les imprévus.\n• Postes basés sur les sites de production de Rennes et Tours.\n• Postes non-cadre, 35h hebdomadaires. Horaires en 2x8, incluant le travail en décalé :\n• Cycle 1 : Horaire du matin,\n• Cycle 2 : Horaire de nuit selon l’organisation d’équipe.",
-   "liens": [
-    {
-     "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/technicien-production-contr%C3%B4le-qualit%C3%A9-r%C3%A9gion-sud-est-h-f-at-curium-pharma-4487154090"
-    }
-   ],
-   "premiere_vue": "2026-10-21",
-   "derniere_vue": "2026-11-29",
-   "agro": false,
-   "lat": 43.8322,
-   "lon": 4.3429,
-   "commune": "Nîmes"
-  },
-  {
-   "id": "bd71f0c5573c",
-   "titre": "Technical Quality Leader (H/F/X)",
-   "entreprise": "IT Link",
-   "lieu": "Montpellier",
-   "contrat": "",
-   "salaire": "",
-   "date_pub": "2026-11-09",
-   "extrait": "",
-   "description": "Pourquoi nous rejoindre ?\n\nChez IT Link, vous ne rejoignez pas seulement une entreprise, vous intégrez une communauté certifiée Great Place to Work.\n\nQu'est-ce que ça signifie pour vous ? Que la qualité de vie au travail et votre épanouissement sont au cœur de notre culture. 80% de nos Linkers sont fiers de déclarer qu'ils travaillent pour IT Link, et ce n'est pas un hasard.\n\n• Un accompagnement sur mesure\n\nVotre manager est un véritable partenaire. Vous bénéficiez d'un suivi régulier de vos projets tous les 3 mois, pour un accompagnement optimal.\n\nVotre entretien annuel est une vraie occasion d'échanger sur votre parcours et de le valoriser.\n\nRésultat ? 96,5% de nos collaborateurs se disent satisfaits de leur manager et 88% estiment que le management leur fait confiance sans contrôle constant.\n\nC'est aussi grâce à ce suivi que 100% de nos collaborateurs en activité ont été augmentés en 2024, et plus d'un sur trois est formé chaque année.\n\n• Une équipe soudée\n\nL'ambiance d'équipe est une de nos forces, elle prend vie autour de nombreux événements : soirée annuelle, afterworks trimestriels, RDV tech...\n\n89% de nos Linkers estiment pouvoir compter sur la solidarité entre collègues.\n\n• Des projets de qualité\n\nLa transversalité est un atout majeur chez nous. Vous pourrez explorer différents secteurs d'activité (mobilité, énergie, santé, industrie...) et enrichir votre parcours de nouvelles expériences techniques.\n\nD'ailleurs, en moyenne, sur les 6 derniers mois, 92,3% des répondants à notre enquête interne sont satisfaits de leur projet, preuve de la pertinence de nos sujets.\n\nEt si vous rêviez d'ailleurs ? Nous offrons la possibilité d'une mobilité géographique nationale ou internationale (Canada, Benelux, Maroc) au sein du groupe.\n\nL'idée est simple : si vous souhaitez changer de région ou de pays, nous vous accompagnons dans les démarches administratives.\n\nVous avez envie de vous impliquer dans un projet concret pour la distribution d'électricité en France et à l'international ?\n\nChez nous, vous interviendrez sur de la gestion de projet transverse, avec des contacts clients quotidiens aux 4 coins du monde.\n\nPourquoi nous recrutons ?\n\nNous recherchons un(e) Technical Quality Leader (H/F/X) dans le cadre du développement de nos activités dans le secteur de l'énergie.\n\nVous intégrerez IT Link mais serez détaché.e chez notre client, au cœur d’une équipe d'environ 10 personnes.\n\nVous serez en charge :\n\nDu déploiement des processus qualité\n\n• Garantir l’intégration effective des exigences qualité dans les activités techniques et les projets.\n• Soutenir le déploiement de processus qualité cohérents à travers les projets et les applications.\n• Contribuer à la définition et au maintien de processus qualité clairs, documentés et reproductibles.\n• Veiller à ce que la qualité soit intégrée à l’exécution des projets, plutôt que gérée comme une activité distincte.\n• Soutenir la consolidation des informations qualité à l’échelle des projets.\n\nDes audits de conception et de validation\n\n• Réaliser et coordonner des audits de conception et de validation.\n• Vérifier que les activités de validation requises ont été réalisées et dûment documentées.\n• Accompagner les responsables techniques et les équipes projet dans le traitement des écarts identifiés lors des audits.\n• Suivre les actions qualité découlant des revues et des audits.\n• Contribuer à l’amélioration de l’efficacité et de la robustesse des processus de validation.\n• Identifier les problèmes récurrents de conception et de configuration pouvant être évités grâce à des contrôles automatisés.\n\nDu support qualité technique\n\n• Assurer le lien entre les responsables techniques et la fonction Qualité.\n• Apporter un soutien qualité aux responsables techniques et aux équipes techniques.\n• Soutenir les actions d’amélioration technique identifiées lors de l’exécution des projets, des audits, des activités de validation ou via le retour d’expérience.\n• Exploiter les résultats issus des audits et de la validation assistée par IA pour identifier les faiblesses techniques récurrentes et les opportunités d’amélioration.\n• Accompagner les équipes en fonction de la charge de travail des projets et des priorités techniques.\n• Coordonner avec l’équipe Innovation l’évaluation de la faisabilité d’outils basés sur l’IA pour l’amélioration continue.\n\n(Il est essentiel de comprendre les capacités de ces nouveaux outils afin de rester informé des innovations dans ce domaine.)\n\nDe la qualité et la gouvernance de projet\n\n• Veiller à ce que les activités qualité soient alignées sur la gouvernance de gestion de projet.\n• Vérifier que les contrôles qualité et de validation applicables sont intégrés à l’exécution des projets.\n• Accompagner la clôture des projets en veillant à ce que les activités de Qualité et de Validation requises soient réalisées.\n• Contribuer aux revues de projet et aux activités de gouvernance lorsque des compétences en matière de Qualité ou de validation technique sont nécessai",
-   "liens": [
-    {
-     "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/technical-quality-leader-h-f-x-at-it-link-group-4487964474"
-    }
-   ],
-   "premiere_vue": "2026-11-16",
-   "derniere_vue": "2026-11-16",
-   "agro": false,
-   "lat": 43.61,
-   "lon": 3.8742,
-   "commune": "Montpellier"
   }
  ]
 }
