@@ -1,11 +1,34 @@
 {
- "maj": "2026-12-02T00:12+00:00",
+ "maj": "2026-12-02T08:15+00:00",
  "centre": [
   43.5732,
   3.8329
  ],
  "rayon_km": 50,
  "offres": [
+  {
+   "id": "b60fd06f3acf",
+   "titre": "Technicien(ne) laboratoire - analyses chimie des eaux H/F",
+   "entreprise": "",
+   "lieu": "30 - Garons",
+   "contrat": "CDD - 6 Mois",
+   "salaire": "",
+   "date_pub": "2026-12-02",
+   "extrait": "Dans le cadre de son développement, le laboratoire CERECO SUD (accrédité COFRAC) spécialiste des analyses environnementales et agroalimentaires recherche un(e) Technicien(ne) de laboratoire - analyses physico-chimiques environnementales. Rattaché(e) à la Responsable Technique, vos principales responsabilités consisteront à : - Préparer les échantillons et réaliser des analyses dans les différentes",
+   "description": "Dans le cadre de son développement, le laboratoire CERECO SUD (accrédité COFRAC) spécialiste des analyses environnementales et agroalimentaires recherche un(e) Technicien(ne) de laboratoire - analyses physico-chimiques environnementales.\nRattaché(e) à la Responsable Technique, vos principales responsabilités consisteront à :\n- Préparer les échantillons et réaliser des analyses dans les différentes matrices des eaux (eaux de process , eaux de ressource , eaux de distribution ,eaux de rejets industriels...).\n- Collecter les résultats d'analyse et vérifier les données.\n- Appliquer les règles d'hygiène, de sécurité et de qualité laboratoire ISO 17025 .\n- Participer à la maintenance des appareils de mesures et à la mise en application du système qualité.",
+   "liens": [
+    {
+     "source": "France Travail",
+     "url": "https://candidat.francetravail.fr/offres/recherche/detail/9418909"
+    }
+   ],
+   "premiere_vue": "2026-12-02",
+   "derniere_vue": "2026-12-02",
+   "agro": false,
+   "lat": 43.7706,
+   "lon": 4.4397,
+   "commune": "Garons"
+  },
   {
    "id": "1c2aab5255c1",
    "titre": "Responsable qualité boulangerie-pâtisserie H/F",
@@ -53,29 +76,6 @@
    "commune": "Saint-Clément-de-Rivière"
   },
   {
-   "id": "2beb240bd260",
-   "titre": "Opérateur de contrôle qualité",
-   "entreprise": "O-I FRANCE SAS VERGEZE",
-   "lieu": "Nîmes",
-   "contrat": "",
-   "salaire": "",
-   "date_pub": "2026-12-01",
-   "extrait": "",
-   "description": "Description de l'entreprise O-I FRANCE SAS VERGEZE fait partie d’un groupe industriel international spécialisé dans la fabrication d’emballages en verre pour de nombreuses marques. L’entreprise met l’accent sur la qualité, la sécurité et la performance de ses sites de production. Elle offre un environnement de travail industriel structuré, avec des processus de contrôle qualité rigoureux. Les équipes sont formées aux bonnes pratiques et aux standards du secteur afin de garantir des produits fiables et conformes. Rejoindre O-I FRANCE SAS VERGEZE, c’est intégrer un acteur reconnu pour son savoir-faire et ses perspectives d’évolution.\nDescription du poste En tant qu’Opérateur·rice de contrôle qualité, vous assurez le contrôle des produits en sortie de ligne afin de garantir leur conformité aux standards internes et aux exigences réglementaires. Au quotidien, vous réalisez des contrôles visuels et dimensionnels, renseignez les fiches de suivi, et signalez toute non-conformité aux équipes de production et au responsable qualité. Vous participez à l’application des procédures qualité, à l’identification des causes de défauts et à la mise en œuvre d’actions correctives. Le poste est à temps plein et s’exerce sur site à Nîmes, en environnement industriel, avec un travail en équipe et le respect strict des règles de sécurité.\nQualifications\n\n• Compétences en contrôle qualité et qualité produit : maîtrise des méthodes de contrôle, de la détection de défauts et de la vérification de la conformité des produits.\n• Compétences en assurance qualité et gestion de la qualité : capacité à appliquer des procédures, suivre des indicateurs qualité et contribuer à l’amélioration continue.\n• Compétences analytiques : aptitude à interpréter des résultats de contrôle, à analyser les causes de non-conformité et à proposer des pistes de correction.\n• Formation technique ou industrielle appréciée (Bac professionnel, BTS ou équivalent), expérience en environnement de production ou de contrôle qualité souhaitée.\n• Rigueur, sens du détail, respect des consignes de sécurité, capacité à travailler en équipe et à communiquer clairement avec les services de production.",
-   "liens": [
-    {
-     "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/op%C3%A9rateur-de-contr%C3%B4le-qualit%C3%A9-4496548243"
-    }
-   ],
-   "premiere_vue": "2026-12-02",
-   "derniere_vue": "2026-12-02",
-   "agro": false,
-   "lat": 43.8322,
-   "lon": 4.3429,
-   "commune": "Nîmes"
-  },
-  {
    "id": "f28462b0cca8",
    "titre": "Technicien de laboratoire Sète multi-sites F/H",
    "entreprise": "EFS",
@@ -120,6 +120,29 @@
    "lat": 43.719,
    "lon": 4.3587,
    "commune": "Générac"
+  },
+  {
+   "id": "2beb240bd260",
+   "titre": "Opérateur de contrôle qualité",
+   "entreprise": "O-I FRANCE SAS VERGEZE",
+   "lieu": "Nîmes",
+   "contrat": "",
+   "salaire": "",
+   "date_pub": "2026-12-01",
+   "extrait": "",
+   "description": "Description de l'entreprise O-I FRANCE SAS VERGEZE fait partie d’un groupe industriel international spécialisé dans la fabrication d’emballages en verre pour de nombreuses marques. L’entreprise met l’accent sur la qualité, la sécurité et la performance de ses sites de production. Elle offre un environnement de travail industriel structuré, avec des processus de contrôle qualité rigoureux. Les équipes sont formées aux bonnes pratiques et aux standards du secteur afin de garantir des produits fiables et conformes. Rejoindre O-I FRANCE SAS VERGEZE, c’est intégrer un acteur reconnu pour son savoir-faire et ses perspectives d’évolution.\nDescription du poste En tant qu’Opérateur·rice de contrôle qualité, vous assurez le contrôle des produits en sortie de ligne afin de garantir leur conformité aux standards internes et aux exigences réglementaires. Au quotidien, vous réalisez des contrôles visuels et dimensionnels, renseignez les fiches de suivi, et signalez toute non-conformité aux équipes de production et au responsable qualité. Vous participez à l’application des procédures qualité, à l’identification des causes de défauts et à la mise en œuvre d’actions correctives. Le poste est à temps plein et s’exerce sur site à Nîmes, en environnement industriel, avec un travail en équipe et le respect strict des règles de sécurité.\nQualifications\n\n• Compétences en contrôle qualité et qualité produit : maîtrise des méthodes de contrôle, de la détection de défauts et de la vérification de la conformité des produits.\n• Compétences en assurance qualité et gestion de la qualité : capacité à appliquer des procédures, suivre des indicateurs qualité et contribuer à l’amélioration continue.\n• Compétences analytiques : aptitude à interpréter des résultats de contrôle, à analyser les causes de non-conformité et à proposer des pistes de correction.\n• Formation technique ou industrielle appréciée (Bac professionnel, BTS ou équivalent), expérience en environnement de production ou de contrôle qualité souhaitée.\n• Rigueur, sens du détail, respect des consignes de sécurité, capacité à travailler en équipe et à communiquer clairement avec les services de production.",
+   "liens": [
+    {
+     "source": "LinkedIn",
+     "url": "https://fr.linkedin.com/jobs/view/op%C3%A9rateur-de-contr%C3%B4le-qualit%C3%A9-4496548243"
+    }
+   ],
+   "premiere_vue": "2026-12-02",
+   "derniere_vue": "2026-12-02",
+   "agro": false,
+   "lat": 43.8322,
+   "lon": 4.3429,
+   "commune": "Nîmes"
   },
   {
    "id": "1ac633935c1f",
@@ -375,29 +398,6 @@
    "commune": "Caissargues"
   },
   {
-   "id": "f700940127d3",
-   "titre": "AUDITEUR QUALITE",
-   "entreprise": "Eurofins",
-   "lieu": "Vergèze",
-   "contrat": "",
-   "salaire": "",
-   "date_pub": "2026-11-24",
-   "extrait": "",
-   "description": "Description de l'entreprise\n\nEurofins ADME BIOANALYSES est une société de recherche sous contrat, située entre Montpellier et Nîmes, avec plus de 2000 m2 de laboratoire et près d’une centaine de collaborateurs très qualifiés.\n\nDepuis près de 40 ans, la société propose à ses clients des industries pharmaceutiques, cosmétiques et vétérinaires, une large gamme de services et de prestations de qualité pour optimiser la découverte et assurer l’évaluation et la sécurité de nouveaux médicaments ou produits cosmétiques.\n\nLes valeurs de la société reposent sur une solide expertise scientifique en bioanalyse, pharmacocinétique et métabolisme, un haut niveau de qualité et une éthique rigoureuse pour assurer la satisfaction de ses clients.\n\nEurofins ADME BIOANALYSES fait partie du Groupe Eurofins, l’un des leaders mondiaux dans les prestations analytiques et de conseils.\n\nDescription du poste\n\nVous êtes rattaché(e) à la Responsable Assurance Qualité sur le plan hiérarchique.\n\nMissions\n\nDans le cadre de vos missions,\n\n• vous assistez la Responsable Assurance Qualité dans l’application des principes des Bonnes Pratiques de Laboratoire et référentiels réglementaires internationaux; européens et français dans le domaine de la pharmacie, la cosmétique et les médicaments vétérinaires.\n• vous réalisez les audits des dossiers d’études, des procédés et d’installation.\n• vous sensibilisez le personnel à l’assurance qualité.\n• vous participez activement au maintien et à l’amélioration du système de management de la qualité.\n• vous informez régulièrement le Responsable Assurance Qualité de l’avancement de votre travail et de toute déviation constatée.\n• vous proposez la création ou la modification des modes opératoires normalisés (procédures opératoires) en concertation avec le responsable Assurance Qualité.\n\nQualifications\n\nVous avez une formation scientifique (bac+2 minimum) en immunochimie ou en chimie analytique avec une forte appétence pour le domaine de la Qualité\n\nLa maîtrise de l’anglais parlé et écrit et du Pack Office est indispensable.\n\nVous justifiez idéalement d’une expérience réussie dans une fonction similaire dans le domaine de la bioanalyse et des BPL.\n\nInformations complémentaires\n\nVos aptitudes et qualités personnelles\n\n• Vous êtes rigoureux(se) et avez le sens de l’éthique pour travailler dans un cadre réglementaire (BPL),\n• Vous avez une aisance relationnelle pour interagir avec différents interlocuteurs et aimez le travail en équipe,\n• Autonome, vous savez gérer votre temps pour déterminer les priorités des activités qui vous sont confiées,\n• Vous disposez d’un niveau d’énergie élevé et d’une capacité à travailler sous pression pour faire face aux situations changeantes.\n• Vous disposez d’une capacité à travailler sous pression pour faire face aux situations changeantes.\n\nCe que nous offrons\n\n• Un environnement de travail agréable.\n• Des avantages sociaux attractifs (titre restaurant, mutuelle, prévoyance, participation, intéressement).\n• La possibilité de contribuer activement à des projets ayant un impact sur la santé globale.\n\nComment postuler\n\nSi vous êtes passionné(e) par les sciences de la vie et que vous souhaitez rejoindre une équipe dynamique et engagée, veuillez nous adresser votre lettre de motivation et CV à : [email protected]\n\nEurofins ADME BIOANALYSES est engagée en faveur de la diversité et de l'inclusion. Toutes les candidatures seront examinées sans distinction d'origine, de sexe, d'âge, de handicap ou de toute autre caractéristique.\n\nRejoignez-nous pour contribuer à la création d'un nouveau pôle d'excellence dédié à l'évaluation et au contrôle qualité des produits topiques pharmaceutiques.",
-   "liens": [
-    {
-     "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/auditeur-qualite-at-eurofins-4494178724"
-    }
-   ],
-   "premiere_vue": "2026-11-24",
-   "derniere_vue": "2026-12-02",
-   "agro": false,
-   "lat": 43.7341,
-   "lon": 4.2332,
-   "commune": "Vergèze"
-  },
-  {
    "id": "626bda309a0c",
    "titre": "Stage Ingénieur Qualité, Conformité d'Emballage & Écoconception (H/F)",
    "entreprise": "AdVini",
@@ -419,6 +419,29 @@
    "lat": 43.6595,
    "lon": 3.4682,
    "commune": "Saint-Félix-de-Lodez"
+  },
+  {
+   "id": "f700940127d3",
+   "titre": "AUDITEUR QUALITE",
+   "entreprise": "Eurofins",
+   "lieu": "Vergèze",
+   "contrat": "",
+   "salaire": "",
+   "date_pub": "2026-11-24",
+   "extrait": "",
+   "description": "Description de l'entreprise\n\nEurofins ADME BIOANALYSES est une société de recherche sous contrat, située entre Montpellier et Nîmes, avec plus de 2000 m2 de laboratoire et près d’une centaine de collaborateurs très qualifiés.\n\nDepuis près de 40 ans, la société propose à ses clients des industries pharmaceutiques, cosmétiques et vétérinaires, une large gamme de services et de prestations de qualité pour optimiser la découverte et assurer l’évaluation et la sécurité de nouveaux médicaments ou produits cosmétiques.\n\nLes valeurs de la société reposent sur une solide expertise scientifique en bioanalyse, pharmacocinétique et métabolisme, un haut niveau de qualité et une éthique rigoureuse pour assurer la satisfaction de ses clients.\n\nEurofins ADME BIOANALYSES fait partie du Groupe Eurofins, l’un des leaders mondiaux dans les prestations analytiques et de conseils.\n\nDescription du poste\n\nVous êtes rattaché(e) à la Responsable Assurance Qualité sur le plan hiérarchique.\n\nMissions\n\nDans le cadre de vos missions,\n\n• vous assistez la Responsable Assurance Qualité dans l’application des principes des Bonnes Pratiques de Laboratoire et référentiels réglementaires internationaux; européens et français dans le domaine de la pharmacie, la cosmétique et les médicaments vétérinaires.\n• vous réalisez les audits des dossiers d’études, des procédés et d’installation.\n• vous sensibilisez le personnel à l’assurance qualité.\n• vous participez activement au maintien et à l’amélioration du système de management de la qualité.\n• vous informez régulièrement le Responsable Assurance Qualité de l’avancement de votre travail et de toute déviation constatée.\n• vous proposez la création ou la modification des modes opératoires normalisés (procédures opératoires) en concertation avec le responsable Assurance Qualité.\n\nQualifications\n\nVous avez une formation scientifique (bac+2 minimum) en immunochimie ou en chimie analytique avec une forte appétence pour le domaine de la Qualité\n\nLa maîtrise de l’anglais parlé et écrit et du Pack Office est indispensable.\n\nVous justifiez idéalement d’une expérience réussie dans une fonction similaire dans le domaine de la bioanalyse et des BPL.\n\nInformations complémentaires\n\nVos aptitudes et qualités personnelles\n\n• Vous êtes rigoureux(se) et avez le sens de l’éthique pour travailler dans un cadre réglementaire (BPL),\n• Vous avez une aisance relationnelle pour interagir avec différents interlocuteurs et aimez le travail en équipe,\n• Autonome, vous savez gérer votre temps pour déterminer les priorités des activités qui vous sont confiées,\n• Vous disposez d’un niveau d’énergie élevé et d’une capacité à travailler sous pression pour faire face aux situations changeantes.\n• Vous disposez d’une capacité à travailler sous pression pour faire face aux situations changeantes.\n\nCe que nous offrons\n\n• Un environnement de travail agréable.\n• Des avantages sociaux attractifs (titre restaurant, mutuelle, prévoyance, participation, intéressement).\n• La possibilité de contribuer activement à des projets ayant un impact sur la santé globale.\n\nComment postuler\n\nSi vous êtes passionné(e) par les sciences de la vie et que vous souhaitez rejoindre une équipe dynamique et engagée, veuillez nous adresser votre lettre de motivation et CV à : [email protected]\n\nEurofins ADME BIOANALYSES est engagée en faveur de la diversité et de l'inclusion. Toutes les candidatures seront examinées sans distinction d'origine, de sexe, d'âge, de handicap ou de toute autre caractéristique.\n\nRejoignez-nous pour contribuer à la création d'un nouveau pôle d'excellence dédié à l'évaluation et au contrôle qualité des produits topiques pharmaceutiques.",
+   "liens": [
+    {
+     "source": "LinkedIn",
+     "url": "https://fr.linkedin.com/jobs/view/auditeur-qualite-at-eurofins-4494178724"
+    }
+   ],
+   "premiere_vue": "2026-11-24",
+   "derniere_vue": "2026-12-02",
+   "agro": false,
+   "lat": 43.7341,
+   "lon": 4.2332,
+   "commune": "Vergèze"
   },
   {
    "id": "af4ab6078488",
@@ -881,29 +904,6 @@
    "commune": "Montpellier"
   },
   {
-   "id": "8b966e84e61a",
-   "titre": "Global Quality and Food Safety Specialist H/F/X",
-   "entreprise": "Mars",
-   "lieu": "Nîmes",
-   "contrat": "",
-   "salaire": "",
-   "date_pub": "2026-11-12",
-   "extrait": "",
-   "description": "Job Description\n\nGlobal Quality and Food Safety Specialist (H/F/X)\n\nLocation: Aimargues (near Montpellier)\n\nType of contract: Permanent (CDI)\n\nJoin Royal Canin as a Global Quality and Food Safety ! Drive excellence in distribution quality and traceability across our global network. In this role, you’ll lead compliance initiatives, standardize processes, and enhance end-to-end traceability capabilities—ensuring our products meet the highest standards from plant to pet.\n\nWhat are we looking for?\n\n• B.S. or M.S. in Food Science, Quality, or Supply Chain.\n• 5-10 years of experience in Quality and Food Safety Management or Supply Chain, with strong knowledge of distribution quality and traceability standards.\n• Familiarity with ISO 9001, ISO 22000/FSSC, or BRC Storage & Distribution standards.\n• Proficiency in IT systems such as WMS, Agnostic, and SAP.\n• Excellent communication skills (oral and written).\n• Proven ability to lead and influence across regions and functions.\n• Strong understanding of business processes, systems, and change management.\n• Excellent networking skills and ability to deliver projects through others remotely.\n\nWhat will be your key responsibilities?\n\n• Act as the global Quality &Food Safety Specialist for standards and procedures related to Distribution Quality Management, Traceability, Hold & Release, and Product Disposal.\n• Lead global compliance roadmaps for these standards across the distribution network and manufacturing sites where applicable.\n• Ensure calibration and efficiency of gap assessments and define concession needs.\n• Facilitate the RC QiD/QiM Community of Practice (COP), driving collaboration, knowledge sharing, training, and continuous improvement.\n• Provide functional expertise in market traceability IT systems (e.g., Agnostic Corp system) and support global deployment.\n• Offer technical guidance for risk assessments, development, evaluation, and validation of new requirements and capabilities.\n• Serve as the key liaison with Petcare and corporate teams on distribution quality and traceability matters.\n• Maintain regular communication with VCO and R&D/QFS leadership teams and manage escalations when necessary.\n\nWhat can you expect from Mars?\n\n• You will work in a unique campus, which gathers more than 800 Associates working for: the international HQ, the French subsidiary, two laboratories, a kennel and a cattery with more than 200 cats & dogs, and finally the most important factory of the Royal Canin group.\n• Flexible working opportunities.\n• Join a purpose driven company, where we’re striving to build the world we want tomorrow, today.\n• Best-in-class learning and development support from day one, including access to our in-house Mars University.\n\n#mars #royalcanin #bettertogether",
-   "liens": [
-    {
-     "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/global-quality-and-food-safety-specialist-h-f-x-at-mars-4454463487"
-    }
-   ],
-   "premiere_vue": "2026-10-21",
-   "derniere_vue": "2026-12-02",
-   "agro": true,
-   "lat": 43.8322,
-   "lon": 4.3429,
-   "commune": "Nîmes"
-  },
-  {
    "id": "debfbb5b43c0",
    "titre": "Global Quality and Food Safety Specialist H/F/X",
    "entreprise": "Mars",
@@ -925,6 +925,29 @@
    "lat": 43.61,
    "lon": 3.8742,
    "commune": "Montpellier"
+  },
+  {
+   "id": "910443fb37e3",
+   "titre": "Global Quality and Food Safety Specialist H/F/X",
+   "entreprise": "Mars",
+   "lieu": "Aimargues",
+   "contrat": "",
+   "salaire": "",
+   "date_pub": "2026-11-12",
+   "extrait": "",
+   "description": "Job Description\n\nGlobal Quality and Food Safety Specialist (H/F/X)\n\nLocation: Aimargues (near Montpellier)\n\nType of contract: Permanent (CDI)\n\nJoin Royal Canin as a Global Quality and Food Safety ! Drive excellence in distribution quality and traceability across our global network. In this role, you’ll lead compliance initiatives, standardize processes, and enhance end-to-end traceability capabilities—ensuring our products meet the highest standards from plant to pet.\n\nWhat are we looking for?\n\n• B.S. or M.S. in Food Science, Quality, or Supply Chain.\n• 5-10 years of experience in Quality and Food Safety Management or Supply Chain, with strong knowledge of distribution quality and traceability standards.\n• Familiarity with ISO 9001, ISO 22000/FSSC, or BRC Storage & Distribution standards.\n• Proficiency in IT systems such as WMS, Agnostic, and SAP.\n• Excellent communication skills (oral and written).\n• Proven ability to lead and influence across regions and functions.\n• Strong understanding of business processes, systems, and change management.\n• Excellent networking skills and ability to deliver projects through others remotely.\n\nWhat will be your key responsibilities?\n\n• Act as the global Quality &Food Safety Specialist for standards and procedures related to Distribution Quality Management, Traceability, Hold & Release, and Product Disposal.\n• Lead global compliance roadmaps for these standards across the distribution network and manufacturing sites where applicable.\n• Ensure calibration and efficiency of gap assessments and define concession needs.\n• Facilitate the RC QiD/QiM Community of Practice (COP), driving collaboration, knowledge sharing, training, and continuous improvement.\n• Provide functional expertise in market traceability IT systems (e.g., Agnostic Corp system) and support global deployment.\n• Offer technical guidance for risk assessments, development, evaluation, and validation of new requirements and capabilities.\n• Serve as the key liaison with Petcare and corporate teams on distribution quality and traceability matters.\n• Maintain regular communication with VCO and R&D/QFS leadership teams and manage escalations when necessary.\n\nWhat can you expect from Mars?\n\n• You will work in a unique campus, which gathers more than 800 Associates working for: the international HQ, the French subsidiary, two laboratories, a kennel and a cattery with more than 200 cats & dogs, and finally the most important factory of the Royal Canin group.\n• Flexible working opportunities.\n• Join a purpose driven company, where we’re striving to build the world we want tomorrow, today.\n• Best-in-class learning and development support from day one, including access to our in-house Mars University.\n\n#mars #royalcanin #bettertogether",
+   "liens": [
+    {
+     "source": "LinkedIn",
+     "url": "https://fr.linkedin.com/jobs/view/global-quality-and-food-safety-specialist-h-f-x-at-mars-4454464469"
+    }
+   ],
+   "premiere_vue": "2026-10-19",
+   "derniere_vue": "2026-12-02",
+   "agro": true,
+   "lat": 43.6667,
+   "lon": 4.201,
+   "commune": "Aimargues"
   },
   {
    "id": "3753f4018ed4",
@@ -950,10 +973,10 @@
    "commune": "Montpellier"
   },
   {
-   "id": "910443fb37e3",
+   "id": "8b966e84e61a",
    "titre": "Global Quality and Food Safety Specialist H/F/X",
    "entreprise": "Mars",
-   "lieu": "Aimargues",
+   "lieu": "Nîmes",
    "contrat": "",
    "salaire": "",
    "date_pub": "2026-11-12",
@@ -962,15 +985,15 @@
    "liens": [
     {
      "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/global-quality-and-food-safety-specialist-h-f-x-at-mars-4454464469"
+     "url": "https://fr.linkedin.com/jobs/view/global-quality-and-food-safety-specialist-h-f-x-at-mars-4454463487"
     }
    ],
-   "premiere_vue": "2026-10-19",
-   "derniere_vue": "2026-12-01",
+   "premiere_vue": "2026-10-21",
+   "derniere_vue": "2026-12-02",
    "agro": true,
-   "lat": 43.6667,
-   "lon": 4.201,
-   "commune": "Aimargues"
+   "lat": 43.8322,
+   "lon": 4.3429,
+   "commune": "Nîmes"
   }
  ]
 }
