@@ -1,11 +1,34 @@
 {
- "maj": "2026-12-04T19:23+00:00",
+ "maj": "2026-12-04T23:29+00:00",
  "centre": [
   43.5732,
   3.8329
  ],
  "rayon_km": 50,
  "offres": [
+  {
+   "id": "e983afc0140d",
+   "titre": "Employé de production laboratoire alimentaire F/H",
+   "entreprise": "Areas France",
+   "lieu": "Montpellier",
+   "contrat": "",
+   "salaire": "",
+   "date_pub": "2026-12-04",
+   "extrait": "",
+   "description": "Areas est la référence n°1 en France de la restauration de voyage. Présents dans les gares, autoroutes, aéroports et centres de loisirs, nous collaborons avec des enseignes renommées comme McDonald's, Starbucks, Paul, Maison Pradier et bien d'autres. Rejoindre notre groupe, c'est accéder à plus de 90 enseignes réparties dans 600 points de vente en France, tout en intégrant un acteur international présent dans 11 pays.\n\nAu menu... des missions qui mêlent esprit d'équipe et qualités\n\n- La préparation d'une gamme diversifiée de produits, allant des viennoiseries, aux pains et sandwichs appétissants. En plus de cela, vous maintiendrez un laboratoire impeccable grâce à vos compétences de nettoyage.\n- L'approvisionnement en matières premières nécessaires pour la journée, signalant toute pénurie de produits.\n- L'inspection minutieuse des produits utilisés, en garantissant leur conformité et en vérifiant leurs dates de péremption.\n- L'entretien de l'équipement et du matériel, en veillant à ce qu'ils soient toujours impeccables et prêts à l'emploi.\n\nAreas t'apporte sur un plateau\n- Des formations à chaque étape de ton parcours.\n- Des opportunités d'évolution et de mobilité dans toute la France et au sein de différentes enseignes.\n- Un 13ème mois au bout d'un an d'ancienneté versé en 2 fois en mai et novembre au prorata du temps de présence.\n- Des majorations pour les horaires de soirée dès 19h et pour les dimanches travaillés.\n- Une prime de transport annuelle de 200EUR net maximum.\n- Une prime de blanchissage mensuelle selon l'uniforme\n- Une prime liée à l'ancienneté et une prime d'intéressement selon des critères et une clé de déclenchement.\n- Un avantage en repas nature par journée travaillée.\n- De 3 à 10 jours pour enfant malade par an.\n- 2 jours de repos hebdomadaire et horaires continues.\n- Un CSE actif avec des activités sociales type chèques cadeaux\n- Une mutuelle d'entreprise et prévoyance obligatoire.\n\nPour nous rejoindre, l'envie d'apprendre suffit. Dès ton arrivée, tu seras formé à nos métiers et tu pourras même obtenir une certification qualifiante.\n\nLes ingrédients indispensables pour ce poste\n- Convivial\n- Organisé(e)\n- Rigoureux\n\nAu regard de la diversité de nos métiers et de nos enseignes, cette annonce peut correspondre au sein d'AREAS à différents intitulés de postes.\n\nAreas s'engage ...\nDans notre engagement en faveur de l'inclusion et de l'égalité en France, nous accueillons avec bienveillance toutes les candidatures, indépendamment de l'âge, du milieu social, du genre, de l'orientation ou des croyances. Nous favorisons un environnement de travail inclusif, adapté aux personnes en situation de handicap.\n\nAie le goût de l'aventure et rejoins nos 6000 collaborateurs en France !",
+   "liens": [
+    {
+     "source": "LinkedIn",
+     "url": "https://fr.linkedin.com/jobs/view/employ%C3%A9-de-production-laboratoire-alimentaire-f-h-at-areas-france-4497574447"
+    }
+   ],
+   "premiere_vue": "2026-12-04",
+   "derniere_vue": "2026-12-04",
+   "agro": true,
+   "lat": 43.61,
+   "lon": 3.8742,
+   "commune": "Montpellier"
+  },
   {
    "id": "f006edf94098",
    "titre": "Technicien de laboratoire Polyvalent Montpellier F/H",
@@ -122,29 +145,6 @@
    "commune": "Saint-Félix-de-Lodez"
   },
   {
-   "id": "3d4548e578b6",
-   "titre": "Responsable Métrologie - Assistant(e) Qualité - laboratoire d'analyses (H/F)",
-   "entreprise": "",
-   "lieu": "30 - Générac",
-   "contrat": "CDI",
-   "salaire": "",
-   "date_pub": "2026-12-03",
-   "extrait": "Dans le cadre de son développement, le laboratoire CERECO SUD (accrédité COFRAC) spécialiste des analyses environnementales et agroalimentaires recherche un(e) Responsable Métrologie & Assistant(e) Qualité . Rattaché(e) au service Qualité vos principales missions consisteront à : - Gérer les étalons du laboratoire ainsi que le planning d'étalonnage. - Suivre et cartographier les équipements divers",
-   "description": "Dans le cadre de son développement, le laboratoire CERECO SUD (accrédité COFRAC) spécialiste des analyses environnementales et agroalimentaires recherche un(e) Responsable Métrologie & Assistant(e) Qualité .\n\nRattaché(e) au service Qualité vos principales missions consisteront à :\n\n- Gérer les étalons du laboratoire ainsi que le planning d'étalonnage.\n\n- Suivre et cartographier les équipements divers du laboratoire.\n\n- Mettre à jour les textes en fonctions des évolutions normatives.\n\n- Participer à la mise en service et à la gestion des équipements .\n\n- Aider la Responsable Qualité dans la gestion et le suivi du système qualité.\n\nVous êtes titulaire d'un Bac + 3/5 en mesures physiques et vous possédez idéalement une première expérience au niveau métrologie en laboratoire d'analyses.\nVous maîtrisez l'outil informatique (World et Excel).\n\nLocalisation : Garons\n\nDémarrage souhaité : dès que possible\n\nRémunération : selon profil et expérience\n\nType d'emploi : CDI\n\nAvantages :\n* Participation\n* RTT\n\nLieu du poste : En présentiel",
-   "liens": [
-    {
-     "source": "France Travail",
-     "url": "https://candidat.francetravail.fr/offres/recherche/detail/9462354"
-    }
-   ],
-   "premiere_vue": "2026-12-02",
-   "derniere_vue": "2026-12-04",
-   "agro": false,
-   "lat": 43.719,
-   "lon": 4.3587,
-   "commune": "Générac"
-  },
-  {
    "id": "8b966e84e61a",
    "titre": "Global Quality and Food Safety Specialist H/F/X",
    "entreprise": "Mars",
@@ -166,6 +166,29 @@
    "lat": 43.8322,
    "lon": 4.3429,
    "commune": "Nîmes"
+  },
+  {
+   "id": "3d4548e578b6",
+   "titre": "Responsable Métrologie - Assistant(e) Qualité - laboratoire d'analyses (H/F)",
+   "entreprise": "",
+   "lieu": "30 - Générac",
+   "contrat": "CDI",
+   "salaire": "",
+   "date_pub": "2026-12-03",
+   "extrait": "Dans le cadre de son développement, le laboratoire CERECO SUD (accrédité COFRAC) spécialiste des analyses environnementales et agroalimentaires recherche un(e) Responsable Métrologie & Assistant(e) Qualité . Rattaché(e) au service Qualité vos principales missions consisteront à : - Gérer les étalons du laboratoire ainsi que le planning d'étalonnage. - Suivre et cartographier les équipements divers",
+   "description": "Dans le cadre de son développement, le laboratoire CERECO SUD (accrédité COFRAC) spécialiste des analyses environnementales et agroalimentaires recherche un(e) Responsable Métrologie & Assistant(e) Qualité .\n\nRattaché(e) au service Qualité vos principales missions consisteront à :\n\n- Gérer les étalons du laboratoire ainsi que le planning d'étalonnage.\n\n- Suivre et cartographier les équipements divers du laboratoire.\n\n- Mettre à jour les textes en fonctions des évolutions normatives.\n\n- Participer à la mise en service et à la gestion des équipements .\n\n- Aider la Responsable Qualité dans la gestion et le suivi du système qualité.\n\nVous êtes titulaire d'un Bac + 3/5 en mesures physiques et vous possédez idéalement une première expérience au niveau métrologie en laboratoire d'analyses.\nVous maîtrisez l'outil informatique (World et Excel).\n\nLocalisation : Garons\n\nDémarrage souhaité : dès que possible\n\nRémunération : selon profil et expérience\n\nType d'emploi : CDI\n\nAvantages :\n* Participation\n* RTT\n\nLieu du poste : En présentiel",
+   "liens": [
+    {
+     "source": "France Travail",
+     "url": "https://candidat.francetravail.fr/offres/recherche/detail/9462354"
+    }
+   ],
+   "premiere_vue": "2026-12-02",
+   "derniere_vue": "2026-12-04",
+   "agro": false,
+   "lat": 43.719,
+   "lon": 4.3587,
+   "commune": "Générac"
   },
   {
    "id": "7982969750ee",
@@ -260,29 +283,6 @@
    "commune": "Montpellier"
   },
   {
-   "id": "f28462b0cca8",
-   "titre": "Technicien de laboratoire Sète multi-sites F/H",
-   "entreprise": "EFS",
-   "lieu": "Sète",
-   "contrat": "",
-   "salaire": "",
-   "date_pub": "2026-12-01",
-   "extrait": "",
-   "description": "Vous êtes technicien de laboratoire et souhaitez exercer différemment votre métier ?\n\nParticiper à une mission de santé publique vitale au service des patients est important pour vous ?\n\nA l’EFS, sauver des vies, c’est la raison pour laquelle nous nous levons tous les matins !\n\nEt nous avons la chance de compter sur la générosité de plus d’un million de donneurs de sang et sur le professionnalisme de 10 000 collaborateurs formant une chaîne solidaire.\n\nEn tant que technicien de laboratoire (en immuno-hématologie (IH) / délivrance (DEL) / distribution de produits sanguins labiles), votre rôle sera essentiel : mettre tout votre savoir-faire technique pour répondre aux besoin des patients, des prescripteurs et des établissements de santé.\n\nAu sein de nos laboratoires d’IH-Del, vous réaliserez des examens IH de laboratoire et vous effectuerez la distribution/délivrance des produits sanguins labiles à nos partenaires, les établissements de santé.\n\nEt concrètement, quel sera votre quotidien ?\n\n🩸 Assurer la conformité des tubes et prescriptions\n\n🩸 Réaliser les examens et contrôles qualité\n\n🩸 Assurer la transmission des résultats\n\n🩸 Participer à la gestion des réactifs et du matériel ainsi qu’au suivi des procédures\n\n🩸 Délivrer les produits sanguins labiles\n\nPour en savoir davantage, découvrez les témoignages de nos ambassadeurs.\n\nEn nous rejoignant, vous prendrez part à une véritable aventure collective ✨\n\nDéposez votre candidature, nous l’étudierons avec autant de soin que celui que nos équipes apportent aux poches de sang que nous prélevons chez les donneurs !\n\n• L’activité fonctionne de manière planifiée sur 8 semaines, ce qui vous permet d’anticiper votre organisation, tant professionnelle que personnelle.\n• La délivrance de produits sanguins aux malades se fait 7J/7 et 24H/24. Les horaires de travail sont planifiés en gardes et en astreintes pour assurer la continuité de notre mission de service public (travail de nuit, week-ends, jours fériés).\n• Dans le cadre des astreintes, obligation de pouvoir délivrer en moins de 30 minutes sur le site de Sète.\n• Vous travaillez au sein d’une équipe avec la possibilité de solliciter un conseil biologique sur site ou à distance.\n• Poste de technicien de laboratoire multi-sites : le site de rattachement est l'EFS de Sète mais des déplacements sur les sites de Béziers et Montpellier pourront être demandés en fonction des nécessités de la planification.\n\n• Vous êtes titulaire d'un diplôme autorisant l'exercice de technicien de laboratoire médical (article L.4352-2 à L.4352-3-2 du code de la santé publique + arrêté du 04/11/1976).\n• Vaccination hépatite B à jour.\n• Rigueur, sens du travail d'équipe tout en cultivant l’autonomie.",
-   "liens": [
-    {
-     "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/technicien-de-laboratoire-s%C3%A8te-multi-sites-f-h-at-efs-4494624341"
-    }
-   ],
-   "premiere_vue": "2026-11-25",
-   "derniere_vue": "2026-12-04",
-   "agro": false,
-   "lat": 43.3844,
-   "lon": 3.6441,
-   "commune": "Sète"
-  },
-  {
    "id": "d3df2bc1b6ff",
    "titre": "Responsable qualité H/F",
    "entreprise": "YellowScan",
@@ -304,6 +304,29 @@
    "lat": 43.6831,
    "lon": 3.8447,
    "commune": "Saint-Clément-de-Rivière"
+  },
+  {
+   "id": "f28462b0cca8",
+   "titre": "Technicien de laboratoire Sète multi-sites F/H",
+   "entreprise": "EFS",
+   "lieu": "Sète",
+   "contrat": "",
+   "salaire": "",
+   "date_pub": "2026-12-01",
+   "extrait": "",
+   "description": "Vous êtes technicien de laboratoire et souhaitez exercer différemment votre métier ?\n\nParticiper à une mission de santé publique vitale au service des patients est important pour vous ?\n\nA l’EFS, sauver des vies, c’est la raison pour laquelle nous nous levons tous les matins !\n\nEt nous avons la chance de compter sur la générosité de plus d’un million de donneurs de sang et sur le professionnalisme de 10 000 collaborateurs formant une chaîne solidaire.\n\nEn tant que technicien de laboratoire (en immuno-hématologie (IH) / délivrance (DEL) / distribution de produits sanguins labiles), votre rôle sera essentiel : mettre tout votre savoir-faire technique pour répondre aux besoin des patients, des prescripteurs et des établissements de santé.\n\nAu sein de nos laboratoires d’IH-Del, vous réaliserez des examens IH de laboratoire et vous effectuerez la distribution/délivrance des produits sanguins labiles à nos partenaires, les établissements de santé.\n\nEt concrètement, quel sera votre quotidien ?\n\n🩸 Assurer la conformité des tubes et prescriptions\n\n🩸 Réaliser les examens et contrôles qualité\n\n🩸 Assurer la transmission des résultats\n\n🩸 Participer à la gestion des réactifs et du matériel ainsi qu’au suivi des procédures\n\n🩸 Délivrer les produits sanguins labiles\n\nPour en savoir davantage, découvrez les témoignages de nos ambassadeurs.\n\nEn nous rejoignant, vous prendrez part à une véritable aventure collective ✨\n\nDéposez votre candidature, nous l’étudierons avec autant de soin que celui que nos équipes apportent aux poches de sang que nous prélevons chez les donneurs !\n\n• L’activité fonctionne de manière planifiée sur 8 semaines, ce qui vous permet d’anticiper votre organisation, tant professionnelle que personnelle.\n• La délivrance de produits sanguins aux malades se fait 7J/7 et 24H/24. Les horaires de travail sont planifiés en gardes et en astreintes pour assurer la continuité de notre mission de service public (travail de nuit, week-ends, jours fériés).\n• Dans le cadre des astreintes, obligation de pouvoir délivrer en moins de 30 minutes sur le site de Sète.\n• Vous travaillez au sein d’une équipe avec la possibilité de solliciter un conseil biologique sur site ou à distance.\n• Poste de technicien de laboratoire multi-sites : le site de rattachement est l'EFS de Sète mais des déplacements sur les sites de Béziers et Montpellier pourront être demandés en fonction des nécessités de la planification.\n\n• Vous êtes titulaire d'un diplôme autorisant l'exercice de technicien de laboratoire médical (article L.4352-2 à L.4352-3-2 du code de la santé publique + arrêté du 04/11/1976).\n• Vaccination hépatite B à jour.\n• Rigueur, sens du travail d'équipe tout en cultivant l’autonomie.",
+   "liens": [
+    {
+     "source": "LinkedIn",
+     "url": "https://fr.linkedin.com/jobs/view/technicien-de-laboratoire-s%C3%A8te-multi-sites-f-h-at-efs-4494624341"
+    }
+   ],
+   "premiere_vue": "2026-11-25",
+   "derniere_vue": "2026-12-04",
+   "agro": false,
+   "lat": 43.3844,
+   "lon": 3.6441,
+   "commune": "Sète"
   },
   {
    "id": "2beb240bd260",
@@ -812,29 +835,6 @@
    "commune": "Montpellier"
   },
   {
-   "id": "c5a9a0774fef",
-   "titre": "Alternance - Chargé de mission QHSE - H/F",
-   "entreprise": "EDF power solutions",
-   "lieu": "Montpellier",
-   "contrat": "",
-   "salaire": "",
-   "date_pub": "2026-11-19",
-   "extrait": "",
-   "description": "Présentation de l'entreprise\n\nActeur industriel responsable et innovant, EDF power solutions développe, construit et exploite des moyens de production d'énergies renouvelables et bas carbone ainsi que des solutions de flexibilité et de transport d'électricité.\n\nGrâce à l'ensemble de ses expertises, EDF power solutions accompagne ses clients en leur proposant des offres sur mesure pour contribuer à la décarbonation et à la performance des systèmes électriques.\n\nDans nos différentes géographies, nos équipes s'engagent au quotidien pour accélérer la transition énergétique.\n\nPour plus d'informations, n'hésitez pas à visiter le site d'EDF Power Solutions https://edf-powersolutions.com/\n\nDescription De L'offre\n\nActuellement, EDF power solutions recherche pour sa direction AOS (Asset Operation Solutions) un(e) :\n\nChargé(e) de mission QHSE en Alternance\n\n• Début : Janvier 2027\n• Durée : 12 à 24 mois\n• Localisation : Montpellier (34)\n\nAu sein de la direction Asset Operation Solutions, vous serez rattaché(e) à la Responsable QHSE et contribuerez au déploiement opérationnel de la démarche Qualité, Santé Sécurité et Environnement auprès des équipes digitales, de supervision et d'ingénierie. Vous participerez à des missions transverses visant à fiabiliser les suivis, accompagner les métiers et transformer les retours du terrain en actions d'amélioration concrètes. Vos missions principales seront les suivantes :\n\n• Participer aux actions de prévention et à l'animation QHSE\n• Fiabiliser les outils de suivi des actions et indicateurs QHSE\n• Appuyer la surveillance du suivi des formations et habilitations des équipes opérationnelles\n• Coordonner la préparation et la diffusion des Safety Alert Manufacturers auprès des filiales\n• Travailler sur l'évaluation du risque chimique : tenir à jour l'inventaire des produits et les fiches de données de sécurité de l'atelier de réparation des composants majeurs d'éolienne (évaluation SEIRICH et contrôles réglementaires)\n• Assurer le suivi de la Gestion Electronique des Documents applicables et la formation des collaborateurs à l'outil existant\n• Participer au pilotage de la certification ISO QHSE (mise en oeuvre du planning d'audits, mise à jour des indicateurs de performance et suivi du plan d'actions)\n\nCette alternance vous permettra d'interagir avec des interlocuteurs très variés au sein des différentes directions. La diversité des sujets que vous porterez vous permettra d'avoir une vision transverse de toutes les activités et métiers d'EDF power solutions.\n\nCompétences et qualités recherchées\n\nActuellement, étudiant(e) en préparation d'un diplôme de niveau master QSE ou équivalent, vous êtes à la recherche d'une alternance de 12 à 24 mois au sein d'un groupe leader dans son domaine.\n\nVous disposez idéalement d'une première expérience (alternance, stage, projet académique...) dans le domaine de l'énergie et avez une connaissance des normes ISO 9001, 45001 et 14001.\n\nQualités recherchées :\n\n• Autonomie, Rigueur\n• Connaissances des référentiels QHSE\n• Curiosité, sens du relationnel\n• Travail en équipe\n• Bonnes capacités rédactionnelles\n\nConnaissances outils IT (logiciels/langages...) : Pack Office (Word, Excel, PowerPoint...). La connaissance de SharePoint Online et de Power BI, ainsi qu'une familiarité avec les outils d'intelligence artificielle générative pour la rédaction, la synthèse et l'exploitation d'informations, seraient appréciées, dans le respect de la confidentialité des données et avec un regard critique sur les résultats produits.\n\nNiveau d'anglais : intermédiaire\n\nFaire son alternance chez EDF power solutions, c'est l'occasion de développer son potentiel et prendre part à des missions d'envergure sur des projets uniques tout en vivant une expérience engageante et enrichissante.\n\nAlors, rejoignez-nous et préparons ensemble votre avenir !\n\nConformément aux engagements pris par le groupe EDF, la diversité et l'inclusion sont au coeur de nos valeurs fondamentales. EDF power solutions est une entreprise engagée, qui s'investit pour le développement de l'égalité professionnelle et de la diversité sous toutes ses formes",
-   "liens": [
-    {
-     "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/alternance-charg%C3%A9-de-mission-qhse-h-f-at-edf-power-solutions-4482590354"
-    }
-   ],
-   "premiere_vue": "2026-11-19",
-   "derniere_vue": "2026-12-04",
-   "agro": false,
-   "lat": 43.61,
-   "lon": 3.8742,
-   "commune": "Montpellier"
-  },
-  {
    "id": "038a1c7cda57",
    "titre": "Responsable qualité textile (F/H)",
    "entreprise": "Alphika",
@@ -856,6 +856,29 @@
    "lat": 43.6341,
    "lon": 3.97,
    "commune": "Saint-Aunès"
+  },
+  {
+   "id": "c5a9a0774fef",
+   "titre": "Alternance - Chargé de mission QHSE - H/F",
+   "entreprise": "EDF power solutions",
+   "lieu": "Montpellier",
+   "contrat": "",
+   "salaire": "",
+   "date_pub": "2026-11-19",
+   "extrait": "",
+   "description": "Présentation de l'entreprise\n\nActeur industriel responsable et innovant, EDF power solutions développe, construit et exploite des moyens de production d'énergies renouvelables et bas carbone ainsi que des solutions de flexibilité et de transport d'électricité.\n\nGrâce à l'ensemble de ses expertises, EDF power solutions accompagne ses clients en leur proposant des offres sur mesure pour contribuer à la décarbonation et à la performance des systèmes électriques.\n\nDans nos différentes géographies, nos équipes s'engagent au quotidien pour accélérer la transition énergétique.\n\nPour plus d'informations, n'hésitez pas à visiter le site d'EDF Power Solutions https://edf-powersolutions.com/\n\nDescription De L'offre\n\nActuellement, EDF power solutions recherche pour sa direction AOS (Asset Operation Solutions) un(e) :\n\nChargé(e) de mission QHSE en Alternance\n\n• Début : Janvier 2027\n• Durée : 12 à 24 mois\n• Localisation : Montpellier (34)\n\nAu sein de la direction Asset Operation Solutions, vous serez rattaché(e) à la Responsable QHSE et contribuerez au déploiement opérationnel de la démarche Qualité, Santé Sécurité et Environnement auprès des équipes digitales, de supervision et d'ingénierie. Vous participerez à des missions transverses visant à fiabiliser les suivis, accompagner les métiers et transformer les retours du terrain en actions d'amélioration concrètes. Vos missions principales seront les suivantes :\n\n• Participer aux actions de prévention et à l'animation QHSE\n• Fiabiliser les outils de suivi des actions et indicateurs QHSE\n• Appuyer la surveillance du suivi des formations et habilitations des équipes opérationnelles\n• Coordonner la préparation et la diffusion des Safety Alert Manufacturers auprès des filiales\n• Travailler sur l'évaluation du risque chimique : tenir à jour l'inventaire des produits et les fiches de données de sécurité de l'atelier de réparation des composants majeurs d'éolienne (évaluation SEIRICH et contrôles réglementaires)\n• Assurer le suivi de la Gestion Electronique des Documents applicables et la formation des collaborateurs à l'outil existant\n• Participer au pilotage de la certification ISO QHSE (mise en oeuvre du planning d'audits, mise à jour des indicateurs de performance et suivi du plan d'actions)\n\nCette alternance vous permettra d'interagir avec des interlocuteurs très variés au sein des différentes directions. La diversité des sujets que vous porterez vous permettra d'avoir une vision transverse de toutes les activités et métiers d'EDF power solutions.\n\nCompétences et qualités recherchées\n\nActuellement, étudiant(e) en préparation d'un diplôme de niveau master QSE ou équivalent, vous êtes à la recherche d'une alternance de 12 à 24 mois au sein d'un groupe leader dans son domaine.\n\nVous disposez idéalement d'une première expérience (alternance, stage, projet académique...) dans le domaine de l'énergie et avez une connaissance des normes ISO 9001, 45001 et 14001.\n\nQualités recherchées :\n\n• Autonomie, Rigueur\n• Connaissances des référentiels QHSE\n• Curiosité, sens du relationnel\n• Travail en équipe\n• Bonnes capacités rédactionnelles\n\nConnaissances outils IT (logiciels/langages...) : Pack Office (Word, Excel, PowerPoint...). La connaissance de SharePoint Online et de Power BI, ainsi qu'une familiarité avec les outils d'intelligence artificielle générative pour la rédaction, la synthèse et l'exploitation d'informations, seraient appréciées, dans le respect de la confidentialité des données et avec un regard critique sur les résultats produits.\n\nNiveau d'anglais : intermédiaire\n\nFaire son alternance chez EDF power solutions, c'est l'occasion de développer son potentiel et prendre part à des missions d'envergure sur des projets uniques tout en vivant une expérience engageante et enrichissante.\n\nAlors, rejoignez-nous et préparons ensemble votre avenir !\n\nConformément aux engagements pris par le groupe EDF, la diversité et l'inclusion sont au coeur de nos valeurs fondamentales. EDF power solutions est une entreprise engagée, qui s'investit pour le développement de l'égalité professionnelle et de la diversité sous toutes ses formes",
+   "liens": [
+    {
+     "source": "LinkedIn",
+     "url": "https://fr.linkedin.com/jobs/view/alternance-charg%C3%A9-de-mission-qhse-h-f-at-edf-power-solutions-4482590354"
+    }
+   ],
+   "premiere_vue": "2026-11-19",
+   "derniere_vue": "2026-12-04",
+   "agro": false,
+   "lat": 43.61,
+   "lon": 3.8742,
+   "commune": "Montpellier"
   },
   {
    "id": "4cc9d613cfee",
