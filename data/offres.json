@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-06T18:52+00:00",
+ "maj": "2026-12-06T22:55+00:00",
  "centre": [
   43.5732,
   3.8329
@@ -168,29 +168,6 @@
    "commune": "Montpellier"
   },
   {
-   "id": "8b966e84e61a",
-   "titre": "Global Quality and Food Safety Specialist H/F/X",
-   "entreprise": "Mars",
-   "lieu": "Nîmes",
-   "contrat": "",
-   "salaire": "",
-   "date_pub": "2026-12-03",
-   "extrait": "",
-   "description": "Job Description\n\nGlobal Quality and Food Safety Specialist (H/F/X)\n\nLocation: Aimargues (near Montpellier)\n\nType of contract: Permanent (CDI)\n\nJoin Royal Canin as a Global Quality and Food Safety ! Drive excellence in distribution quality and traceability across our global network. In this role, you’ll lead compliance initiatives, standardize processes, and enhance end-to-end traceability capabilities—ensuring our products meet the highest standards from plant to pet.\n\nWhat are we looking for?\n\n• B.S. or M.S. in Food Science, Quality, or Supply Chain.\n• 5-10 years of experience in Quality and Food Safety Management or Supply Chain, with strong knowledge of distribution quality and traceability standards.\n• Familiarity with ISO 9001, ISO 22000/FSSC, or BRC Storage & Distribution standards.\n• Proficiency in IT systems such as WMS, Agnostic, and SAP.\n• Excellent communication skills (oral and written).\n• Proven ability to lead and influence across regions and functions.\n• Strong understanding of business processes, systems, and change management.\n• Excellent networking skills and ability to deliver projects through others remotely.\n\nWhat will be your key responsibilities?\n\n• Act as the global Quality &Food Safety Specialist for standards and procedures related to Distribution Quality Management, Traceability, Hold & Release, and Product Disposal.\n• Lead global compliance roadmaps for these standards across the distribution network and manufacturing sites where applicable.\n• Ensure calibration and efficiency of gap assessments and define concession needs.\n• Facilitate the RC QiD/QiM Community of Practice (COP), driving collaboration, knowledge sharing, training, and continuous improvement.\n• Provide functional expertise in market traceability IT systems (e.g., Agnostic Corp system) and support global deployment.\n• Offer technical guidance for risk assessments, development, evaluation, and validation of new requirements and capabilities.\n• Serve as the key liaison with Petcare and corporate teams on distribution quality and traceability matters.\n• Maintain regular communication with VCO and R&D/QFS leadership teams and manage escalations when necessary.\n\nWhat can you expect from Mars?\n\n• You will work in a unique campus, which gathers more than 800 Associates working for: the international HQ, the French subsidiary, two laboratories, a kennel and a cattery with more than 200 cats & dogs, and finally the most important factory of the Royal Canin group.\n• Flexible working opportunities.\n• Join a purpose driven company, where we’re striving to build the world we want tomorrow, today.\n• Best-in-class learning and development support from day one, including access to our in-house Mars University.\n\n#mars #royalcanin #bettertogether",
-   "liens": [
-    {
-     "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/global-quality-and-food-safety-specialist-h-f-x-at-mars-4454463487"
-    }
-   ],
-   "premiere_vue": "2026-12-03",
-   "derniere_vue": "2026-12-06",
-   "agro": true,
-   "lat": 43.8322,
-   "lon": 4.3429,
-   "commune": "Nîmes"
-  },
-  {
    "id": "debfbb5b43c0",
    "titre": "Global Quality and Food Safety Specialist H/F/X",
    "entreprise": "Mars",
@@ -212,29 +189,6 @@
    "lat": 43.61,
    "lon": 3.8742,
    "commune": "Montpellier"
-  },
-  {
-   "id": "1294806d97b8",
-   "titre": "Technicien.ne de laboratoire (H/F)",
-   "entreprise": "MAISON JEANJEAN",
-   "lieu": "Saint-Félix-de-Lodez",
-   "contrat": "",
-   "salaire": "",
-   "date_pub": "2026-12-03",
-   "extrait": "",
-   "description": "RESPONSABILITÉS :\nRattaché(e) au Directeur des Vins, vous jouez un rôle essentiel dans le contrôle de la qualité de nos vins et la fiabilité des résultats analytiques. Vous travaillez en étroite collaboration avec les services Qualité, Achats Vins, Chais et Conditionnement. À ce titre, vos principales missions sont les suivantes : - Réaliser les analyses en laboratoire - Garantir la fiabilité des analyses et le bon fonctionnement des équipements - Participer au contrôle qualité et à la sécurité alimentaire - Assurer la communication et la traçabilité des résultats - Contribuer au bon fonctionnement du service\nPROFIL RECHERCHÉ :\nTitulaire d'une formation de niveau Bac+2 de type BTS dans le domaine des analyses de laboratoire, de la chimie ou équivalent, vous souhaitez mettre en pratique vos connaissances et développer vos compétences dans le secteur vitivinicole. Une première expérience en laboratoire, acquise dans le cadre d'un stage, d'une alternance ou d'un premier emploi, serait appréciée. Les profils juniors sont les bienvenus ! Idéalement, vous disposez de connaissances dans le domaine du vin et des analyses œnologiques. Pour réussir dans vos missions : - Vous maîtrisez les techniques d'analyse en laboratoire ainsi que les bonnes pratiques de manipulation ; - Vous êtes rigoureux(se), méthodique et organisé(e) ; - Vous êtes reconnu(e) pour votre fiabilité et votre sens du détail ; - Vous êtes à l'aise avec les outils informatiques ; - Vous appréciez le travail en équipe et les échanges avec différents interlocuteurs ; - Vous faites preuve de polyvalence, de curiosité et d'une réelle envie d'apprendre ; - Vous êtes sensibilisé(e) aux règles d'hygiène, de qualité et de sécurité alimentaire. Vous souhaitez évoluer dans un environnement alliant technicité, qualité et univers du vin ? Rejoignez-nous !\n• Profil recherché\n• Expérience : Débutant accepté",
-   "liens": [
-    {
-     "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/technicien-ne-de-laboratoire-h-f-4497129453"
-    }
-   ],
-   "premiere_vue": "2026-12-03",
-   "derniere_vue": "2026-12-06",
-   "agro": false,
-   "lat": 43.6595,
-   "lon": 3.4682,
-   "commune": "Saint-Félix-de-Lodez"
   },
   {
    "id": "910443fb37e3",
@@ -260,6 +214,29 @@
    "commune": "Aimargues"
   },
   {
+   "id": "1294806d97b8",
+   "titre": "Technicien.ne de laboratoire (H/F)",
+   "entreprise": "MAISON JEANJEAN",
+   "lieu": "Saint-Félix-de-Lodez",
+   "contrat": "",
+   "salaire": "",
+   "date_pub": "2026-12-03",
+   "extrait": "",
+   "description": "RESPONSABILITÉS :\nRattaché(e) au Directeur des Vins, vous jouez un rôle essentiel dans le contrôle de la qualité de nos vins et la fiabilité des résultats analytiques. Vous travaillez en étroite collaboration avec les services Qualité, Achats Vins, Chais et Conditionnement. À ce titre, vos principales missions sont les suivantes : - Réaliser les analyses en laboratoire - Garantir la fiabilité des analyses et le bon fonctionnement des équipements - Participer au contrôle qualité et à la sécurité alimentaire - Assurer la communication et la traçabilité des résultats - Contribuer au bon fonctionnement du service\nPROFIL RECHERCHÉ :\nTitulaire d'une formation de niveau Bac+2 de type BTS dans le domaine des analyses de laboratoire, de la chimie ou équivalent, vous souhaitez mettre en pratique vos connaissances et développer vos compétences dans le secteur vitivinicole. Une première expérience en laboratoire, acquise dans le cadre d'un stage, d'une alternance ou d'un premier emploi, serait appréciée. Les profils juniors sont les bienvenus ! Idéalement, vous disposez de connaissances dans le domaine du vin et des analyses œnologiques. Pour réussir dans vos missions : - Vous maîtrisez les techniques d'analyse en laboratoire ainsi que les bonnes pratiques de manipulation ; - Vous êtes rigoureux(se), méthodique et organisé(e) ; - Vous êtes reconnu(e) pour votre fiabilité et votre sens du détail ; - Vous êtes à l'aise avec les outils informatiques ; - Vous appréciez le travail en équipe et les échanges avec différents interlocuteurs ; - Vous faites preuve de polyvalence, de curiosité et d'une réelle envie d'apprendre ; - Vous êtes sensibilisé(e) aux règles d'hygiène, de qualité et de sécurité alimentaire. Vous souhaitez évoluer dans un environnement alliant technicité, qualité et univers du vin ? Rejoignez-nous !\n• Profil recherché\n• Expérience : Débutant accepté",
+   "liens": [
+    {
+     "source": "LinkedIn",
+     "url": "https://fr.linkedin.com/jobs/view/technicien-ne-de-laboratoire-h-f-4497129453"
+    }
+   ],
+   "premiere_vue": "2026-12-03",
+   "derniere_vue": "2026-12-06",
+   "agro": false,
+   "lat": 43.6595,
+   "lon": 3.4682,
+   "commune": "Saint-Félix-de-Lodez"
+  },
+  {
    "id": "3d4548e578b6",
    "titre": "Responsable Métrologie - Assistant(e) Qualité - laboratoire d'analyses (H/F)",
    "entreprise": "",
@@ -281,6 +258,29 @@
    "lat": 43.719,
    "lon": 4.3587,
    "commune": "Générac"
+  },
+  {
+   "id": "8b966e84e61a",
+   "titre": "Global Quality and Food Safety Specialist H/F/X",
+   "entreprise": "Mars",
+   "lieu": "Nîmes",
+   "contrat": "",
+   "salaire": "",
+   "date_pub": "2026-12-03",
+   "extrait": "",
+   "description": "Job Description\n\nGlobal Quality and Food Safety Specialist (H/F/X)\n\nLocation: Aimargues (near Montpellier)\n\nType of contract: Permanent (CDI)\n\nJoin Royal Canin as a Global Quality and Food Safety ! Drive excellence in distribution quality and traceability across our global network. In this role, you’ll lead compliance initiatives, standardize processes, and enhance end-to-end traceability capabilities—ensuring our products meet the highest standards from plant to pet.\n\nWhat are we looking for?\n\n• B.S. or M.S. in Food Science, Quality, or Supply Chain.\n• 5-10 years of experience in Quality and Food Safety Management or Supply Chain, with strong knowledge of distribution quality and traceability standards.\n• Familiarity with ISO 9001, ISO 22000/FSSC, or BRC Storage & Distribution standards.\n• Proficiency in IT systems such as WMS, Agnostic, and SAP.\n• Excellent communication skills (oral and written).\n• Proven ability to lead and influence across regions and functions.\n• Strong understanding of business processes, systems, and change management.\n• Excellent networking skills and ability to deliver projects through others remotely.\n\nWhat will be your key responsibilities?\n\n• Act as the global Quality &Food Safety Specialist for standards and procedures related to Distribution Quality Management, Traceability, Hold & Release, and Product Disposal.\n• Lead global compliance roadmaps for these standards across the distribution network and manufacturing sites where applicable.\n• Ensure calibration and efficiency of gap assessments and define concession needs.\n• Facilitate the RC QiD/QiM Community of Practice (COP), driving collaboration, knowledge sharing, training, and continuous improvement.\n• Provide functional expertise in market traceability IT systems (e.g., Agnostic Corp system) and support global deployment.\n• Offer technical guidance for risk assessments, development, evaluation, and validation of new requirements and capabilities.\n• Serve as the key liaison with Petcare and corporate teams on distribution quality and traceability matters.\n• Maintain regular communication with VCO and R&D/QFS leadership teams and manage escalations when necessary.\n\nWhat can you expect from Mars?\n\n• You will work in a unique campus, which gathers more than 800 Associates working for: the international HQ, the French subsidiary, two laboratories, a kennel and a cattery with more than 200 cats & dogs, and finally the most important factory of the Royal Canin group.\n• Flexible working opportunities.\n• Join a purpose driven company, where we’re striving to build the world we want tomorrow, today.\n• Best-in-class learning and development support from day one, including access to our in-house Mars University.\n\n#mars #royalcanin #bettertogether",
+   "liens": [
+    {
+     "source": "LinkedIn",
+     "url": "https://fr.linkedin.com/jobs/view/global-quality-and-food-safety-specialist-h-f-x-at-mars-4454463487"
+    }
+   ],
+   "premiere_vue": "2026-12-03",
+   "derniere_vue": "2026-12-06",
+   "agro": true,
+   "lat": 43.8322,
+   "lon": 4.3429,
+   "commune": "Nîmes"
   },
   {
    "id": "7982969750ee",
@@ -398,29 +398,6 @@
    "commune": "Saint-Clément-de-Rivière"
   },
   {
-   "id": "f28462b0cca8",
-   "titre": "Technicien de laboratoire Sète multi-sites F/H",
-   "entreprise": "EFS",
-   "lieu": "Sète",
-   "contrat": "",
-   "salaire": "",
-   "date_pub": "2026-12-01",
-   "extrait": "",
-   "description": "Vous êtes technicien de laboratoire et souhaitez exercer différemment votre métier ?\n\nParticiper à une mission de santé publique vitale au service des patients est important pour vous ?\n\nA l’EFS, sauver des vies, c’est la raison pour laquelle nous nous levons tous les matins !\n\nEt nous avons la chance de compter sur la générosité de plus d’un million de donneurs de sang et sur le professionnalisme de 10 000 collaborateurs formant une chaîne solidaire.\n\nEn tant que technicien de laboratoire (en immuno-hématologie (IH) / délivrance (DEL) / distribution de produits sanguins labiles), votre rôle sera essentiel : mettre tout votre savoir-faire technique pour répondre aux besoin des patients, des prescripteurs et des établissements de santé.\n\nAu sein de nos laboratoires d’IH-Del, vous réaliserez des examens IH de laboratoire et vous effectuerez la distribution/délivrance des produits sanguins labiles à nos partenaires, les établissements de santé.\n\nEt concrètement, quel sera votre quotidien ?\n\n🩸 Assurer la conformité des tubes et prescriptions\n\n🩸 Réaliser les examens et contrôles qualité\n\n🩸 Assurer la transmission des résultats\n\n🩸 Participer à la gestion des réactifs et du matériel ainsi qu’au suivi des procédures\n\n🩸 Délivrer les produits sanguins labiles\n\nPour en savoir davantage, découvrez les témoignages de nos ambassadeurs.\n\nEn nous rejoignant, vous prendrez part à une véritable aventure collective ✨\n\nDéposez votre candidature, nous l’étudierons avec autant de soin que celui que nos équipes apportent aux poches de sang que nous prélevons chez les donneurs !\n\n• L’activité fonctionne de manière planifiée sur 8 semaines, ce qui vous permet d’anticiper votre organisation, tant professionnelle que personnelle.\n• La délivrance de produits sanguins aux malades se fait 7J/7 et 24H/24. Les horaires de travail sont planifiés en gardes et en astreintes pour assurer la continuité de notre mission de service public (travail de nuit, week-ends, jours fériés).\n• Dans le cadre des astreintes, obligation de pouvoir délivrer en moins de 30 minutes sur le site de Sète.\n• Vous travaillez au sein d’une équipe avec la possibilité de solliciter un conseil biologique sur site ou à distance.\n• Poste de technicien de laboratoire multi-sites : le site de rattachement est l'EFS de Sète mais des déplacements sur les sites de Béziers et Montpellier pourront être demandés en fonction des nécessités de la planification.\n\n• Vous êtes titulaire d'un diplôme autorisant l'exercice de technicien de laboratoire médical (article L.4352-2 à L.4352-3-2 du code de la santé publique + arrêté du 04/11/1976).\n• Vaccination hépatite B à jour.\n• Rigueur, sens du travail d'équipe tout en cultivant l’autonomie.",
-   "liens": [
-    {
-     "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/technicien-de-laboratoire-s%C3%A8te-multi-sites-f-h-at-efs-4494624341"
-    }
-   ],
-   "premiere_vue": "2026-11-25",
-   "derniere_vue": "2026-12-06",
-   "agro": false,
-   "lat": 43.3844,
-   "lon": 3.6441,
-   "commune": "Sète"
-  },
-  {
    "id": "d538bd86b546",
    "titre": "Stagiaire Qualité F/H",
    "entreprise": "RAZEL-BEC | FAYAT Group",
@@ -442,6 +419,29 @@
    "lat": 43.6167,
    "lon": 3.775,
    "commune": "Saint-Georges-d'Orques"
+  },
+  {
+   "id": "f28462b0cca8",
+   "titre": "Technicien de laboratoire Sète multi-sites F/H",
+   "entreprise": "EFS",
+   "lieu": "Sète",
+   "contrat": "",
+   "salaire": "",
+   "date_pub": "2026-12-01",
+   "extrait": "",
+   "description": "Vous êtes technicien de laboratoire et souhaitez exercer différemment votre métier ?\n\nParticiper à une mission de santé publique vitale au service des patients est important pour vous ?\n\nA l’EFS, sauver des vies, c’est la raison pour laquelle nous nous levons tous les matins !\n\nEt nous avons la chance de compter sur la générosité de plus d’un million de donneurs de sang et sur le professionnalisme de 10 000 collaborateurs formant une chaîne solidaire.\n\nEn tant que technicien de laboratoire (en immuno-hématologie (IH) / délivrance (DEL) / distribution de produits sanguins labiles), votre rôle sera essentiel : mettre tout votre savoir-faire technique pour répondre aux besoin des patients, des prescripteurs et des établissements de santé.\n\nAu sein de nos laboratoires d’IH-Del, vous réaliserez des examens IH de laboratoire et vous effectuerez la distribution/délivrance des produits sanguins labiles à nos partenaires, les établissements de santé.\n\nEt concrètement, quel sera votre quotidien ?\n\n🩸 Assurer la conformité des tubes et prescriptions\n\n🩸 Réaliser les examens et contrôles qualité\n\n🩸 Assurer la transmission des résultats\n\n🩸 Participer à la gestion des réactifs et du matériel ainsi qu’au suivi des procédures\n\n🩸 Délivrer les produits sanguins labiles\n\nPour en savoir davantage, découvrez les témoignages de nos ambassadeurs.\n\nEn nous rejoignant, vous prendrez part à une véritable aventure collective ✨\n\nDéposez votre candidature, nous l’étudierons avec autant de soin que celui que nos équipes apportent aux poches de sang que nous prélevons chez les donneurs !\n\n• L’activité fonctionne de manière planifiée sur 8 semaines, ce qui vous permet d’anticiper votre organisation, tant professionnelle que personnelle.\n• La délivrance de produits sanguins aux malades se fait 7J/7 et 24H/24. Les horaires de travail sont planifiés en gardes et en astreintes pour assurer la continuité de notre mission de service public (travail de nuit, week-ends, jours fériés).\n• Dans le cadre des astreintes, obligation de pouvoir délivrer en moins de 30 minutes sur le site de Sète.\n• Vous travaillez au sein d’une équipe avec la possibilité de solliciter un conseil biologique sur site ou à distance.\n• Poste de technicien de laboratoire multi-sites : le site de rattachement est l'EFS de Sète mais des déplacements sur les sites de Béziers et Montpellier pourront être demandés en fonction des nécessités de la planification.\n\n• Vous êtes titulaire d'un diplôme autorisant l'exercice de technicien de laboratoire médical (article L.4352-2 à L.4352-3-2 du code de la santé publique + arrêté du 04/11/1976).\n• Vaccination hépatite B à jour.\n• Rigueur, sens du travail d'équipe tout en cultivant l’autonomie.",
+   "liens": [
+    {
+     "source": "LinkedIn",
+     "url": "https://fr.linkedin.com/jobs/view/technicien-de-laboratoire-s%C3%A8te-multi-sites-f-h-at-efs-4494624341"
+    }
+   ],
+   "premiere_vue": "2026-11-25",
+   "derniere_vue": "2026-12-06",
+   "agro": false,
+   "lat": 43.3844,
+   "lon": 3.6441,
+   "commune": "Sète"
   },
   {
    "id": "2beb240bd260",
