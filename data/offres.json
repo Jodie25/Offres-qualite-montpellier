@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-07T17:28+00:00",
+ "maj": "2026-12-08T00:00+00:00",
  "centre": [
   43.5732,
   3.8329
@@ -904,29 +904,6 @@
    "commune": "Montpellier"
   },
   {
-   "id": "2e774d48d47f",
-   "titre": "Clinical Data & Quality Manager (CDD 12 - 18 mois)",
-   "entreprise": "Resilience Care",
-   "lieu": "Montpellier",
-   "contrat": "",
-   "salaire": "",
-   "date_pub": "2026-11-20",
-   "extrait": "",
-   "description": "🏨 The Company\n\nResilience Care, a leading player in remote medical monitoring and a partner in clinical research, is a French company founded in 2021 with a single mission: to provide better care.\n\nOur company offers remote monitoring solutions in oncology, gastroenterology, and psychiatry, based on the collection of ePROs combined with AI technologies. These solutions rely on a monitoring platform for healthcare professionals—enabling the early detection of side effects for continuous and proactive care—and a mobile app for patients, empowering them to measure and manage their symptoms using tailored resources.\n\nOur solutions optimize patient care, continuously enrich our understanding of patients throughout their healthcare journey, and accelerate clinical research through the collection, structuring, and in-depth analysis of real-world data. Today, our solutions are deployed in routine care for 35,000 patients across more than 200 healthcare facilities, as well as within the framework of around twenty academic and industrial clinical trials.\n\nThrough this, we put data at the service of healthcare and therapeutic innovation, driven by the ambition to enable every patient to benefit from personalized medicine.\n\n📝 Your Role\n\nIn a few words\n\nWithin QARA, you oversee Good Clinical Practice compliance across Resilience’s sponsored studies and studies conducted with pharmaceutical partners. You combine clinical quality, data integrity and system qualification, working closely with the teams running studies and building data workflows.\n\nYour impact\n\nYou help keep studies inspection-ready, data reliable and traceable, and compliance embedded in everyday work. Your role is to safeguard the framework and help teams apply it, rather than produce the data yourself.\n\nYour day-to-day work\n\n• Oversee study GCP compliance, manage deviations and corrective and preventive actions (CAPAs), and conduct quality and Trial Master File (TMF) reviews.\n• Maintain inspection readiness and support CRO oversight in line with ICH E6(R3).\n• Qualify systems, assess test environments and review data extractions, audit trails and Data Management Plans.\n• Work with Data and Clinical teams to build compliance into data workflows from the outset.\n• Maintain clinical quality procedures, train teams and monitor regulatory developments.\n\nThis is not a site-monitoring, data-engineering, study-project-management or routine clinical data-production role.\n\n✨ Your Team\n\nHere, we don’t work in silos. You’ll join an agile structure where compliance is truly a team sport:\n\n• Your Manager: Yasmine, the guardian of regulatory compliance for our medical devices. She will share her strategic vision of the healthcare sector with you and will be your go-to for the most sensitive decisions.\n• Your core team: A trio of passionate experts. They’re your daily contacts for everything related to the quality management system, technical files, and audit preparation.\n• The team’s little extra: A unique context where safety, clinical, and regulatory aspects come together to better serve patients, led by a team that combines rigor and kindness.\n\nYou join QARA and report directly to Yasmine. You work with Clinical Operations, Clinical Scientists, Data and Translational Research, as well as the DPO, CROs and pharmaceutical partners.\n\n👤 Candidate Profile\n\n⚙️ You are the right person if you know how to\n\n• Apply ICH E6(R3), Annex 11 and 21 CFR Part 11 to clinical studies and systems.\n• Manage deviations, CAPAs, audits and inspection preparation, beyond data cleaning alone.\n• Qualify systems using CSV/CSQ approaches and apply ALCOA+ principles.\n• Work with EDC systems and ePRO/eCOA solutions, translating their requirements into practical controls.\n• Communicate and write fluently in English.\n\n🙂 You are the right person if you have\n\n• A rigorous approach that takes operational constraints into account.\n• Practical judgement to turn requirements into workable processes.\n• The ability to influence and train colleagues rather than impose rules.\n• Confidence working across clinical and technical teams and with external partners.\n\n📃 You are the right person if you have already\n\n• Gained at least five years of relevant experience in Clinical Data Management and GCP compliance within a pharmaceutical company or CRO.\n• Handled clinical quality topics such as deviations, audits, inspections or procedures.\n• Contributed to computerised system qualification.\n• Worked with EDC systems, such as Medidata Rave, Veeva or Oracle, and ePRO/eCOA solutions.\n\nIt’s a plus if you\n\n• Understand pipelines, ETL and databases, without needing to be a developer.\n• Know CDISC standards for regulatory submissions.\n• Want to move from data production to compliance oversight and help build quality practices.\n\n💛 Why join us?\n\n• Contribute to reliable studies and data that support clinical research in oncology.\n• Combine clinical quality, data integrity and collaboration with technical teams.\n• Work remotely",
-   "liens": [
-    {
-     "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/clinical-data-quality-manager-cdd-12-18-mois-at-resilience-care-4492948829"
-    }
-   ],
-   "premiere_vue": "2026-12-07",
-   "derniere_vue": "2026-12-07",
-   "agro": false,
-   "lat": 43.61,
-   "lon": 3.8742,
-   "commune": "Montpellier"
-  },
-  {
    "id": "422e2b61b208",
    "titre": "Quality Assurance Engineer",
    "entreprise": "Matooma",
@@ -943,6 +920,29 @@
     }
    ],
    "premiere_vue": "2026-11-20",
+   "derniere_vue": "2026-12-07",
+   "agro": false,
+   "lat": 43.61,
+   "lon": 3.8742,
+   "commune": "Montpellier"
+  },
+  {
+   "id": "2e774d48d47f",
+   "titre": "Clinical Data & Quality Manager (CDD 12 - 18 mois)",
+   "entreprise": "Resilience Care",
+   "lieu": "Montpellier",
+   "contrat": "",
+   "salaire": "",
+   "date_pub": "2026-11-20",
+   "extrait": "",
+   "description": "🏨 The Company\n\nResilience Care, a leading player in remote medical monitoring and a partner in clinical research, is a French company founded in 2021 with a single mission: to provide better care.\n\nOur company offers remote monitoring solutions in oncology, gastroenterology, and psychiatry, based on the collection of ePROs combined with AI technologies. These solutions rely on a monitoring platform for healthcare professionals—enabling the early detection of side effects for continuous and proactive care—and a mobile app for patients, empowering them to measure and manage their symptoms using tailored resources.\n\nOur solutions optimize patient care, continuously enrich our understanding of patients throughout their healthcare journey, and accelerate clinical research through the collection, structuring, and in-depth analysis of real-world data. Today, our solutions are deployed in routine care for 35,000 patients across more than 200 healthcare facilities, as well as within the framework of around twenty academic and industrial clinical trials.\n\nThrough this, we put data at the service of healthcare and therapeutic innovation, driven by the ambition to enable every patient to benefit from personalized medicine.\n\n📝 Your Role\n\nIn a few words\n\nWithin QARA, you oversee Good Clinical Practice compliance across Resilience’s sponsored studies and studies conducted with pharmaceutical partners. You combine clinical quality, data integrity and system qualification, working closely with the teams running studies and building data workflows.\n\nYour impact\n\nYou help keep studies inspection-ready, data reliable and traceable, and compliance embedded in everyday work. Your role is to safeguard the framework and help teams apply it, rather than produce the data yourself.\n\nYour day-to-day work\n\n• Oversee study GCP compliance, manage deviations and corrective and preventive actions (CAPAs), and conduct quality and Trial Master File (TMF) reviews.\n• Maintain inspection readiness and support CRO oversight in line with ICH E6(R3).\n• Qualify systems, assess test environments and review data extractions, audit trails and Data Management Plans.\n• Work with Data and Clinical teams to build compliance into data workflows from the outset.\n• Maintain clinical quality procedures, train teams and monitor regulatory developments.\n\nThis is not a site-monitoring, data-engineering, study-project-management or routine clinical data-production role.\n\n✨ Your Team\n\nHere, we don’t work in silos. You’ll join an agile structure where compliance is truly a team sport:\n\n• Your Manager: Yasmine, the guardian of regulatory compliance for our medical devices. She will share her strategic vision of the healthcare sector with you and will be your go-to for the most sensitive decisions.\n• Your core team: A trio of passionate experts. They’re your daily contacts for everything related to the quality management system, technical files, and audit preparation.\n• The team’s little extra: A unique context where safety, clinical, and regulatory aspects come together to better serve patients, led by a team that combines rigor and kindness.\n\nYou join QARA and report directly to Yasmine. You work with Clinical Operations, Clinical Scientists, Data and Translational Research, as well as the DPO, CROs and pharmaceutical partners.\n\n👤 Candidate Profile\n\n⚙️ You are the right person if you know how to\n\n• Apply ICH E6(R3), Annex 11 and 21 CFR Part 11 to clinical studies and systems.\n• Manage deviations, CAPAs, audits and inspection preparation, beyond data cleaning alone.\n• Qualify systems using CSV/CSQ approaches and apply ALCOA+ principles.\n• Work with EDC systems and ePRO/eCOA solutions, translating their requirements into practical controls.\n• Communicate and write fluently in English.\n\n🙂 You are the right person if you have\n\n• A rigorous approach that takes operational constraints into account.\n• Practical judgement to turn requirements into workable processes.\n• The ability to influence and train colleagues rather than impose rules.\n• Confidence working across clinical and technical teams and with external partners.\n\n📃 You are the right person if you have already\n\n• Gained at least five years of relevant experience in Clinical Data Management and GCP compliance within a pharmaceutical company or CRO.\n• Handled clinical quality topics such as deviations, audits, inspections or procedures.\n• Contributed to computerised system qualification.\n• Worked with EDC systems, such as Medidata Rave, Veeva or Oracle, and ePRO/eCOA solutions.\n\nIt’s a plus if you\n\n• Understand pipelines, ETL and databases, without needing to be a developer.\n• Know CDISC standards for regulatory submissions.\n• Want to move from data production to compliance oversight and help build quality practices.\n\n💛 Why join us?\n\n• Contribute to reliable studies and data that support clinical research in oncology.\n• Combine clinical quality, data integrity and collaboration with technical teams.\n• Work remotely",
+   "liens": [
+    {
+     "source": "LinkedIn",
+     "url": "https://fr.linkedin.com/jobs/view/clinical-data-quality-manager-cdd-12-18-mois-at-resilience-care-4492948829"
+    }
+   ],
+   "premiere_vue": "2026-12-07",
    "derniere_vue": "2026-12-07",
    "agro": false,
    "lat": 43.61,
