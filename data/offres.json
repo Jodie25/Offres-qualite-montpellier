@@ -1,11 +1,34 @@
 {
- "maj": "2026-12-08T00:00+00:00",
+ "maj": "2026-12-08T05:22+00:00",
  "centre": [
   43.5732,
   3.8329
  ],
  "rayon_km": 50,
  "offres": [
+  {
+   "id": "23866e3f613e",
+   "titre": "Assistant(e) qualité et gestion des risques H/F",
+   "entreprise": "GROUPE PROSENIORS",
+   "lieu": "Montpellier",
+   "contrat": "",
+   "salaire": "",
+   "date_pub": "2026-12-07",
+   "extrait": "",
+   "description": "Mission\n\nLe Groupe PROSENIORS est une entreprise spécialisée dans le maintien à domicile des personnes âgées et/ou en situation de handicap. Fondée en 2008, l’entreprise n’a eu de cesse de grandir et compte aujourd’hui 2500 salariés répartis dans une quarantaine d’agences et dans plus de 30 communes.\n\nRejoindre le Groupe PROSENIORS , c'est rejoindre une entreprise : Ambitieuse, Engagée et Humaine.\n\nSous la responsabilité de la Responsable qualité et gestion des risques du Groupe, vous assurez le support administratif, documentaire et opérationnel de la démarche qualité et gestion des risques, fiabilisez les données de pilotage et facilitez la coordination entre la direction qualité et les agences.\n\nGestion Documentaire\n\nVos missions principales seront :\n\n• Mettre en œuvre le projet de refonte de la base documentaire institutionnelle : Administrer la GED (indexation, classement, diffusion, archivage et suivi des versions), Mettre en forme les procédures, formulaires, comptes rendus, supports et organisations.\n• Apporter un appui documentaire aux évaluations HAS et aux audits internes ;\n• Participer à la rédaction des procédures spécifiques à la démarche qualité et gestion des risques.\n\nIndicateurs Qualité Et Gestion Des Risques\n\n• Assurer, en lien avec les agences, un suivi hebdomadaire des événements indésirables (EIG, EI) ;\n• Assurer un suivi de la traçabilité et du suivi des actions liées aux remontées terrains, en lien avec les agences ;\n• Mettre à jour les tableaux de bord des indicateurs trimestriels (EIG, EI, réclamations, indicateurs qualité, HAS, …) ;\n• Actualiser et suivre les bilans annuels de la qualité et gestion des risques ;\n• Réaliser les déclarations NOVA (indicateurs de performance).\n\nEnquêtes De Satisfaction\n\n• Assurer la mise en place des enquêtes annuelles de satisfaction (Satisfaction clients et QVCT)\n• Communiquer et suivre les résultats avec les agences\n\nAnimation Et Communication Qualité\n\n• Animation et pilotage de l’outil Qualité « Qualineo » (formation et accompagnement des équipes, veille règlementaire, …) ;\n• Assurer des formations qualité des nouveaux arrivants ;\n• Contribuer aux actions de communication du service qualité : créer les supports de sensibilisation, flash qualité, lettre d’information... ;\n• Participer aux audits qualité ;\n• En lien avec le chargé de missions, contribuer au suivi des évaluations HAS et des plans d’actions.\n\nPourquoi nous rejoindre ?\n\n• Une équipe bienveillante et accessible.\n• Un environnement de travail simple, direct et sans superflu.\n• Un cadre de travail sain et équilibré.\n\nDes avantages concrets au quotidien :\n\n• Tickets restaurant.\n• Une mutuelle rapide, accessible et très efficace.\n• Prévoyance.\n\nProfil\n\nDe formation supérieure en management de la qualité, gestion des risques ou équivalent, vous justifiez d’une première expérience réussie dans une fonction qualité, de coordination ou de gestion documentaire.\n\nLa connaissance de Qualineo et/ou d’un logiciel métier tel que Ximi constitue un atout apprécié.\n\nVous êtes reconnu pour votre sens de l’organisation, votre méthodologie de travail et votre capacité à gérer efficacement les priorités dans un environnement exigeant.\n\nVous faites preuve d’un bon esprit d’analyse et de synthèse, vous permettant d’identifier les axes d’amélioration et de contribuer activement à la démarche qualité.\n\nVous êtes également reconnu pour votre écoute, votre disponibilité et votre capacité à collaborer avec des interlocuteurs variés.\n\nInfos pratiques\n\nNotre siège social est située à Rueil-Malmaison, en bord de Seine. Parfait pour une petite promenade ou courir pendant la pause déjeuner. Au siège sont réunis les fonctions supports de l'entreprise (Ressources Humaines, Marketing & Communication, Comptabilité, le Services Qualité et le Recouvrement).\n\nMot du recruteur\n\nRejoindre PROSENIORS, c'est choisir une entreprise ambitieuse qui place ses collaborateurs au centre de ses préoccupations.\n\nArnaud CHARRIER\n\nDirecteur des Ressources Humaines",
+   "liens": [
+    {
+     "source": "LinkedIn",
+     "url": "https://fr.linkedin.com/jobs/view/assistant-e-qualit%C3%A9-et-gestion-des-risques-h-f-at-groupe-proseniors-4499476719"
+    }
+   ],
+   "premiere_vue": "2026-12-08",
+   "derniere_vue": "2026-12-08",
+   "agro": false,
+   "lat": 43.61,
+   "lon": 3.8742,
+   "commune": "Montpellier"
+  },
   {
    "id": "b0ed9d013bbb",
    "titre": "Aide laboratoire - Gestionnaire d'échantillons chimique H/F",
@@ -23,7 +46,7 @@
     }
    ],
    "premiere_vue": "2026-12-07",
-   "derniere_vue": "2026-12-07",
+   "derniere_vue": "2026-12-08",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -115,7 +138,7 @@
     }
    ],
    "premiere_vue": "2026-12-02",
-   "derniere_vue": "2026-12-07",
+   "derniere_vue": "2026-12-08",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -138,7 +161,7 @@
     }
    ],
    "premiere_vue": "2026-12-04",
-   "derniere_vue": "2026-12-07",
+   "derniere_vue": "2026-12-08",
    "agro": true,
    "lat": 43.61,
    "lon": 3.8742,
@@ -161,7 +184,7 @@
     }
    ],
    "premiere_vue": "2026-12-04",
-   "derniere_vue": "2026-12-07",
+   "derniere_vue": "2026-12-08",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -184,11 +207,34 @@
     }
    ],
    "premiere_vue": "2026-12-04",
-   "derniere_vue": "2026-12-07",
+   "derniere_vue": "2026-12-08",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
    "commune": "Montpellier"
+  },
+  {
+   "id": "8b966e84e61a",
+   "titre": "Global Quality and Food Safety Specialist H/F/X",
+   "entreprise": "Mars",
+   "lieu": "Nîmes",
+   "contrat": "",
+   "salaire": "",
+   "date_pub": "2026-12-03",
+   "extrait": "",
+   "description": "Job Description\n\nGlobal Quality and Food Safety Specialist (H/F/X)\n\nLocation: Aimargues (near Montpellier)\n\nType of contract: Permanent (CDI)\n\nJoin Royal Canin as a Global Quality and Food Safety ! Drive excellence in distribution quality and traceability across our global network. In this role, you’ll lead compliance initiatives, standardize processes, and enhance end-to-end traceability capabilities—ensuring our products meet the highest standards from plant to pet.\n\nWhat are we looking for?\n\n• B.S. or M.S. in Food Science, Quality, or Supply Chain.\n• 5-10 years of experience in Quality and Food Safety Management or Supply Chain, with strong knowledge of distribution quality and traceability standards.\n• Familiarity with ISO 9001, ISO 22000/FSSC, or BRC Storage & Distribution standards.\n• Proficiency in IT systems such as WMS, Agnostic, and SAP.\n• Excellent communication skills (oral and written).\n• Proven ability to lead and influence across regions and functions.\n• Strong understanding of business processes, systems, and change management.\n• Excellent networking skills and ability to deliver projects through others remotely.\n\nWhat will be your key responsibilities?\n\n• Act as the global Quality &Food Safety Specialist for standards and procedures related to Distribution Quality Management, Traceability, Hold & Release, and Product Disposal.\n• Lead global compliance roadmaps for these standards across the distribution network and manufacturing sites where applicable.\n• Ensure calibration and efficiency of gap assessments and define concession needs.\n• Facilitate the RC QiD/QiM Community of Practice (COP), driving collaboration, knowledge sharing, training, and continuous improvement.\n• Provide functional expertise in market traceability IT systems (e.g., Agnostic Corp system) and support global deployment.\n• Offer technical guidance for risk assessments, development, evaluation, and validation of new requirements and capabilities.\n• Serve as the key liaison with Petcare and corporate teams on distribution quality and traceability matters.\n• Maintain regular communication with VCO and R&D/QFS leadership teams and manage escalations when necessary.\n\nWhat can you expect from Mars?\n\n• You will work in a unique campus, which gathers more than 800 Associates working for: the international HQ, the French subsidiary, two laboratories, a kennel and a cattery with more than 200 cats & dogs, and finally the most important factory of the Royal Canin group.\n• Flexible working opportunities.\n• Join a purpose driven company, where we’re striving to build the world we want tomorrow, today.\n• Best-in-class learning and development support from day one, including access to our in-house Mars University.\n\n#mars #royalcanin #bettertogether",
+   "liens": [
+    {
+     "source": "LinkedIn",
+     "url": "https://fr.linkedin.com/jobs/view/global-quality-and-food-safety-specialist-h-f-x-at-mars-4454463487"
+    }
+   ],
+   "premiere_vue": "2026-12-03",
+   "derniere_vue": "2026-12-08",
+   "agro": true,
+   "lat": 43.8322,
+   "lon": 4.3429,
+   "commune": "Nîmes"
   },
   {
    "id": "debfbb5b43c0",
@@ -207,7 +253,7 @@
     }
    ],
    "premiere_vue": "2026-12-03",
-   "derniere_vue": "2026-12-07",
+   "derniere_vue": "2026-12-08",
    "agro": true,
    "lat": 43.61,
    "lon": 3.8742,
@@ -230,34 +276,11 @@
     }
    ],
    "premiere_vue": "2026-12-03",
-   "derniere_vue": "2026-12-07",
+   "derniere_vue": "2026-12-08",
    "agro": true,
    "lat": 43.6667,
    "lon": 4.201,
    "commune": "Aimargues"
-  },
-  {
-   "id": "8b966e84e61a",
-   "titre": "Global Quality and Food Safety Specialist H/F/X",
-   "entreprise": "Mars",
-   "lieu": "Nîmes",
-   "contrat": "",
-   "salaire": "",
-   "date_pub": "2026-12-03",
-   "extrait": "",
-   "description": "Job Description\n\nGlobal Quality and Food Safety Specialist (H/F/X)\n\nLocation: Aimargues (near Montpellier)\n\nType of contract: Permanent (CDI)\n\nJoin Royal Canin as a Global Quality and Food Safety ! Drive excellence in distribution quality and traceability across our global network. In this role, you’ll lead compliance initiatives, standardize processes, and enhance end-to-end traceability capabilities—ensuring our products meet the highest standards from plant to pet.\n\nWhat are we looking for?\n\n• B.S. or M.S. in Food Science, Quality, or Supply Chain.\n• 5-10 years of experience in Quality and Food Safety Management or Supply Chain, with strong knowledge of distribution quality and traceability standards.\n• Familiarity with ISO 9001, ISO 22000/FSSC, or BRC Storage & Distribution standards.\n• Proficiency in IT systems such as WMS, Agnostic, and SAP.\n• Excellent communication skills (oral and written).\n• Proven ability to lead and influence across regions and functions.\n• Strong understanding of business processes, systems, and change management.\n• Excellent networking skills and ability to deliver projects through others remotely.\n\nWhat will be your key responsibilities?\n\n• Act as the global Quality &Food Safety Specialist for standards and procedures related to Distribution Quality Management, Traceability, Hold & Release, and Product Disposal.\n• Lead global compliance roadmaps for these standards across the distribution network and manufacturing sites where applicable.\n• Ensure calibration and efficiency of gap assessments and define concession needs.\n• Facilitate the RC QiD/QiM Community of Practice (COP), driving collaboration, knowledge sharing, training, and continuous improvement.\n• Provide functional expertise in market traceability IT systems (e.g., Agnostic Corp system) and support global deployment.\n• Offer technical guidance for risk assessments, development, evaluation, and validation of new requirements and capabilities.\n• Serve as the key liaison with Petcare and corporate teams on distribution quality and traceability matters.\n• Maintain regular communication with VCO and R&D/QFS leadership teams and manage escalations when necessary.\n\nWhat can you expect from Mars?\n\n• You will work in a unique campus, which gathers more than 800 Associates working for: the international HQ, the French subsidiary, two laboratories, a kennel and a cattery with more than 200 cats & dogs, and finally the most important factory of the Royal Canin group.\n• Flexible working opportunities.\n• Join a purpose driven company, where we’re striving to build the world we want tomorrow, today.\n• Best-in-class learning and development support from day one, including access to our in-house Mars University.\n\n#mars #royalcanin #bettertogether",
-   "liens": [
-    {
-     "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/global-quality-and-food-safety-specialist-h-f-x-at-mars-4454463487"
-    }
-   ],
-   "premiere_vue": "2026-12-03",
-   "derniere_vue": "2026-12-07",
-   "agro": true,
-   "lat": 43.8322,
-   "lon": 4.3429,
-   "commune": "Nîmes"
   },
   {
    "id": "3d4548e578b6",
@@ -276,7 +299,7 @@
     }
    ],
    "premiere_vue": "2026-12-02",
-   "derniere_vue": "2026-12-07",
+   "derniere_vue": "2026-12-08",
    "agro": false,
    "lat": 43.719,
    "lon": 4.3587,
@@ -322,7 +345,7 @@
     }
    ],
    "premiere_vue": "2026-12-02",
-   "derniere_vue": "2026-12-07",
+   "derniere_vue": "2026-12-08",
    "agro": false,
    "lat": 43.6905,
    "lon": 3.9853,
@@ -345,7 +368,7 @@
     }
    ],
    "premiere_vue": "2026-12-02",
-   "derniere_vue": "2026-12-07",
+   "derniere_vue": "2026-12-08",
    "agro": false,
    "lat": 43.719,
    "lon": 4.3587,
@@ -391,7 +414,7 @@
     }
    ],
    "premiere_vue": "2026-12-02",
-   "derniere_vue": "2026-12-07",
+   "derniere_vue": "2026-12-08",
    "agro": true,
    "lat": 43.61,
    "lon": 3.8742,
@@ -414,11 +437,34 @@
     }
    ],
    "premiere_vue": "2026-12-02",
-   "derniere_vue": "2026-12-07",
+   "derniere_vue": "2026-12-08",
    "agro": false,
    "lat": 43.6831,
    "lon": 3.8447,
    "commune": "Saint-Clément-de-Rivière"
+  },
+  {
+   "id": "f28462b0cca8",
+   "titre": "Technicien de laboratoire Sète multi-sites F/H",
+   "entreprise": "EFS",
+   "lieu": "Sète",
+   "contrat": "",
+   "salaire": "",
+   "date_pub": "2026-12-01",
+   "extrait": "",
+   "description": "Vous êtes technicien de laboratoire et souhaitez exercer différemment votre métier ?\n\nParticiper à une mission de santé publique vitale au service des patients est important pour vous ?\n\nA l’EFS, sauver des vies, c’est la raison pour laquelle nous nous levons tous les matins !\n\nEt nous avons la chance de compter sur la générosité de plus d’un million de donneurs de sang et sur le professionnalisme de 10 000 collaborateurs formant une chaîne solidaire.\n\nEn tant que technicien de laboratoire (en immuno-hématologie (IH) / délivrance (DEL) / distribution de produits sanguins labiles), votre rôle sera essentiel : mettre tout votre savoir-faire technique pour répondre aux besoin des patients, des prescripteurs et des établissements de santé.\n\nAu sein de nos laboratoires d’IH-Del, vous réaliserez des examens IH de laboratoire et vous effectuerez la distribution/délivrance des produits sanguins labiles à nos partenaires, les établissements de santé.\n\nEt concrètement, quel sera votre quotidien ?\n\n🩸 Assurer la conformité des tubes et prescriptions\n\n🩸 Réaliser les examens et contrôles qualité\n\n🩸 Assurer la transmission des résultats\n\n🩸 Participer à la gestion des réactifs et du matériel ainsi qu’au suivi des procédures\n\n🩸 Délivrer les produits sanguins labiles\n\nPour en savoir davantage, découvrez les témoignages de nos ambassadeurs.\n\nEn nous rejoignant, vous prendrez part à une véritable aventure collective ✨\n\nDéposez votre candidature, nous l’étudierons avec autant de soin que celui que nos équipes apportent aux poches de sang que nous prélevons chez les donneurs !\n\n• L’activité fonctionne de manière planifiée sur 8 semaines, ce qui vous permet d’anticiper votre organisation, tant professionnelle que personnelle.\n• La délivrance de produits sanguins aux malades se fait 7J/7 et 24H/24. Les horaires de travail sont planifiés en gardes et en astreintes pour assurer la continuité de notre mission de service public (travail de nuit, week-ends, jours fériés).\n• Dans le cadre des astreintes, obligation de pouvoir délivrer en moins de 30 minutes sur le site de Sète.\n• Vous travaillez au sein d’une équipe avec la possibilité de solliciter un conseil biologique sur site ou à distance.\n• Poste de technicien de laboratoire multi-sites : le site de rattachement est l'EFS de Sète mais des déplacements sur les sites de Béziers et Montpellier pourront être demandés en fonction des nécessités de la planification.\n\n• Vous êtes titulaire d'un diplôme autorisant l'exercice de technicien de laboratoire médical (article L.4352-2 à L.4352-3-2 du code de la santé publique + arrêté du 04/11/1976).\n• Vaccination hépatite B à jour.\n• Rigueur, sens du travail d'équipe tout en cultivant l’autonomie.",
+   "liens": [
+    {
+     "source": "LinkedIn",
+     "url": "https://fr.linkedin.com/jobs/view/technicien-de-laboratoire-s%C3%A8te-multi-sites-f-h-at-efs-4494624341"
+    }
+   ],
+   "premiere_vue": "2026-11-25",
+   "derniere_vue": "2026-12-08",
+   "agro": false,
+   "lat": 43.3844,
+   "lon": 3.6441,
+   "commune": "Sète"
   },
   {
    "id": "d538bd86b546",
@@ -442,29 +488,6 @@
    "lat": 43.6167,
    "lon": 3.775,
    "commune": "Saint-Georges-d'Orques"
-  },
-  {
-   "id": "f28462b0cca8",
-   "titre": "Technicien de laboratoire Sète multi-sites F/H",
-   "entreprise": "EFS",
-   "lieu": "Sète",
-   "contrat": "",
-   "salaire": "",
-   "date_pub": "2026-12-01",
-   "extrait": "",
-   "description": "Vous êtes technicien de laboratoire et souhaitez exercer différemment votre métier ?\n\nParticiper à une mission de santé publique vitale au service des patients est important pour vous ?\n\nA l’EFS, sauver des vies, c’est la raison pour laquelle nous nous levons tous les matins !\n\nEt nous avons la chance de compter sur la générosité de plus d’un million de donneurs de sang et sur le professionnalisme de 10 000 collaborateurs formant une chaîne solidaire.\n\nEn tant que technicien de laboratoire (en immuno-hématologie (IH) / délivrance (DEL) / distribution de produits sanguins labiles), votre rôle sera essentiel : mettre tout votre savoir-faire technique pour répondre aux besoin des patients, des prescripteurs et des établissements de santé.\n\nAu sein de nos laboratoires d’IH-Del, vous réaliserez des examens IH de laboratoire et vous effectuerez la distribution/délivrance des produits sanguins labiles à nos partenaires, les établissements de santé.\n\nEt concrètement, quel sera votre quotidien ?\n\n🩸 Assurer la conformité des tubes et prescriptions\n\n🩸 Réaliser les examens et contrôles qualité\n\n🩸 Assurer la transmission des résultats\n\n🩸 Participer à la gestion des réactifs et du matériel ainsi qu’au suivi des procédures\n\n🩸 Délivrer les produits sanguins labiles\n\nPour en savoir davantage, découvrez les témoignages de nos ambassadeurs.\n\nEn nous rejoignant, vous prendrez part à une véritable aventure collective ✨\n\nDéposez votre candidature, nous l’étudierons avec autant de soin que celui que nos équipes apportent aux poches de sang que nous prélevons chez les donneurs !\n\n• L’activité fonctionne de manière planifiée sur 8 semaines, ce qui vous permet d’anticiper votre organisation, tant professionnelle que personnelle.\n• La délivrance de produits sanguins aux malades se fait 7J/7 et 24H/24. Les horaires de travail sont planifiés en gardes et en astreintes pour assurer la continuité de notre mission de service public (travail de nuit, week-ends, jours fériés).\n• Dans le cadre des astreintes, obligation de pouvoir délivrer en moins de 30 minutes sur le site de Sète.\n• Vous travaillez au sein d’une équipe avec la possibilité de solliciter un conseil biologique sur site ou à distance.\n• Poste de technicien de laboratoire multi-sites : le site de rattachement est l'EFS de Sète mais des déplacements sur les sites de Béziers et Montpellier pourront être demandés en fonction des nécessités de la planification.\n\n• Vous êtes titulaire d'un diplôme autorisant l'exercice de technicien de laboratoire médical (article L.4352-2 à L.4352-3-2 du code de la santé publique + arrêté du 04/11/1976).\n• Vaccination hépatite B à jour.\n• Rigueur, sens du travail d'équipe tout en cultivant l’autonomie.",
-   "liens": [
-    {
-     "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/technicien-de-laboratoire-s%C3%A8te-multi-sites-f-h-at-efs-4494624341"
-    }
-   ],
-   "premiere_vue": "2026-11-25",
-   "derniere_vue": "2026-12-07",
-   "agro": false,
-   "lat": 43.3844,
-   "lon": 3.6441,
-   "commune": "Sète"
   },
   {
    "id": "2beb240bd260",
@@ -506,7 +529,7 @@
     }
    ],
    "premiere_vue": "2026-11-30",
-   "derniere_vue": "2026-12-07",
+   "derniere_vue": "2026-12-08",
    "agro": false,
    "lat": 43.7343,
    "lon": 4.193,
@@ -552,7 +575,7 @@
     }
    ],
    "premiere_vue": "2026-11-29",
-   "derniere_vue": "2026-12-07",
+   "derniere_vue": "2026-12-08",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -644,7 +667,7 @@
     }
    ],
    "premiere_vue": "2026-11-25",
-   "derniere_vue": "2026-12-07",
+   "derniere_vue": "2026-12-08",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -667,7 +690,7 @@
     }
    ],
    "premiere_vue": "2026-11-25",
-   "derniere_vue": "2026-12-07",
+   "derniere_vue": "2026-12-08",
    "agro": false,
    "lat": 43.7341,
    "lon": 4.2332,
@@ -874,53 +897,7 @@
     }
    ],
    "premiere_vue": "2026-11-23",
-   "derniere_vue": "2026-12-07",
-   "agro": false,
-   "lat": 43.61,
-   "lon": 3.8742,
-   "commune": "Montpellier"
-  },
-  {
-   "id": "68e13066de12",
-   "titre": "Ingénieure / Ingénieure Assurance Qualité - Industrie Pharmaceutique",
-   "entreprise": "Capgemini Engineering",
-   "lieu": "Montpellier",
-   "contrat": "",
-   "salaire": "",
-   "date_pub": "2026-11-20",
-   "extrait": "",
-   "description": "Capgemini Engineering, leader mondial des services d'ingénierie, rassemble des équipes d'ingénieurs, de scientifiques et d'architectes pour aider les entreprises les plus innovantes dans le monde à libérer leur potentiel. Des voitures autonomes aux robots qui sauvent des vies, nos experts en technologies digitales et logicielles sortent des sentiers battus en fournissant des services uniques de R&D et d'ingénierie dans tous les secteurs d'activité. Rejoignez-nous pour une carrière pleine d'opportunités, où vous pouvez faire la différence et où aucun jour ne se ressemble.\n\nVos missions\n\nVous faites partie d’une équipe composée d’ingénieures/ingénieurs qualité, vous interviendrez dans le déploiement des processus et outils, afin de garantir la conformité avec le Système de Management de la Qualité (SMQ) en vigueur et vos responsabilités principales seront les suivantes\n\n• Recueillir et analyser les données qualité sur les sites de production.\n• Préparer et suivre les audits et auto-inspections de conformité aux BPF et normes applicables.\n• Prendre en charge les déviations, mettre en place les CAPA et assurer les change control.\n• Effectuer la revue des dossiers de lot, vérifier les protocoles et participer à la libération des lots.\n• Résoudre toutes les non conformités et préparer le suivi des audits clients.\n\nVotre profil :\n\n• Diplôme d’ingénieur ou Bac + 5 dans le domaine de la qualité en santé.\n• Expérience professionnelle de 3 ans minimum dans le domaine de la santé.\n• Maitrise des normes réglementaires (FDA CFR, GAMP 5, BPF, ICH, ISPE Baseline guide vol 5…)\n• Maitrise des outils de la qualité.\n• Anglais niveau courant/B2\n\nQuelques raisons de nous rejoindre :\n\nExpertise de pointe : contribuez des projets stratégiques aux côtés des plus grands innovateurs mondiaux dans des secteurs à fort impact (énergies du futur, biotechnologies, IA, 5G/6G, véhicules autonomes). Grâce à l’ingénierie augmentée, vous concevez des solutions plus intelligentes, durables et connectées à la croisée des technologies digitales et physiques. L’innovation et la R&D sont au cœur des missions vous offrant l’opportunité de contribuer à des avancées technologiques majeures.\n\nEnvironnement inclusif : rejoignez des réseaux engagés comme Women@Capgemini, Parents@Capgemini, OUTfront ou CapAbility, et évoluez dans un cadre certifié EDGE+ et reconnu par le Bloomberg Gender Equality Index.\n\nDéveloppement de carrière : construisez votre parcours grâce à de nombreux leviers pensés pour vous (parcours de formations, certifications, mobilité, masterclasses, etc..)\n\narifs préférentiels, remboursement partiel vacances, remboursement de votre abonnement sportif ou culturel\n\nNos engagements et priorités :\n\nLe groupe Capgemini encourage une culture inclusive dans un cadre multiculturel et handi-accueillant. En nous rejoignant, vous intégrez un collectif qui valorise la diversité, développe le potentiel de ses talents, s’engage dans des initiatives solidaires avec ses partenaires, et se mobilise pour réduire son impact environnemental sur tous ses sites et auprès de ses clients.\n\nCapgemini est un leader mondial, responsable et multiculturel, regroupant près de 350 000 personnes dans plus de 50 pays. Fort de 55 ans d’expérience, nous sommes un partenaire stratégique des entreprises pour la transformation de leurs activités en tirant profit de toute la puissance de la technologie et des innovations dans les domaines en perpétuelle évolution tels que le cloud, la data, l’Intelligence Artificielle, la connectivité, les logiciels, l’ingénierie digitale ou les plateformes.",
-   "liens": [
-    {
-     "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/ing%C3%A9nieure-ing%C3%A9nieure-assurance-qualit%C3%A9-industrie-pharmaceutique-at-capgemini-engineering-4468236295"
-    }
-   ],
-   "premiere_vue": "2026-10-19",
-   "derniere_vue": "2026-12-07",
-   "agro": false,
-   "lat": 43.61,
-   "lon": 3.8742,
-   "commune": "Montpellier"
-  },
-  {
-   "id": "422e2b61b208",
-   "titre": "Quality Assurance Engineer",
-   "entreprise": "Matooma",
-   "lieu": "Montpellier",
-   "contrat": "",
-   "salaire": "",
-   "date_pub": "2026-11-20",
-   "extrait": "",
-   "description": "QA Engineer\n\nWho are we?\n\n👋 Founded in June 2012, Matooma is a company based in Montpellier that provides SIM card connectivity services and IoT (Internet of Things) management solutions.\n\nToday, we serve over 10,000 customers worldwide and manage more than one million SIM cards.\n\nSince July 2019, we have been part of the Wireless Logic Ltd group, forming the European market leader.\n\nWith 60 employees, Matooma places great importance on customer and employee satisfaction, teamwork, and embraces values such as simplicity, integrity, and collaboration.\n\nMatooma is an equal opportunity employer and actively encourages applications from qualified candidates regardless of gender, ethnicity, disability, age, marital status, or pregnancy and maternity.\n\nJoining Matooma Means\n\n🤝 Joining Matooma means:\n\n• Becoming part of a supportive and caring team that listens and believes in you\n• Working with clear processes and a variety of digital tools\n• Enjoying hybrid remote work options\n• Taking part in regular after-work events and team-building activities\n• Benefiting from a pleasant working environment with great office spaces\n\n👉 Meet the team → https://www.matooma.com/fr/qui-sommes-nous/matooteam\n\nThe Role\n\n🎯 You will join a 20-person IT team and be part of the QA (testing) team, currently composed of two testers.\n\nOur information system is composed of around ten microservices using different programming languages, high-volume databases (ElasticSearch and PostgreSQL), two front-end applications (Angular), and an API available to our clients. Each microservice is deployed using a continuous integration process (CI/CD, automated testing) on an AWS-based ecosystem (Terraform, K8S).\n\nAs a QA Engineer, you will be responsible for ensuring the quality and reliability of our applications. You will work closely with the development and product teams to design, execute, and automate tests while ensuring an optimal user experience.\n\nMain Responsibilities\n\n📌 Main Responsibilities\n\n• Design and execute test plans (manual and automated) for web applications\n• Identify, document, and track bugs through to resolution\n• Develop and maintain automated test scripts (Playwright and Claude AI)\n• Contribute to the continuous improvement of QA processes and testing methodologies\n• Collaborate with developers to embed quality best practices from the earliest stages of development\n\nDesired Profile\n\n• Education: Ideally a Bachelor's or Master's degree in Computer Science or equivalent (Bac+3 to Bac+5)\n• Experience: Ideally 2 years in software quality assurance or a similar position\n\nTechnical Skills\n\n🔧 Technical Skills\n\n• Knowledge of Agile/Scrum methodologies\n• Familiarity with test management tools (JIRA or similar)\n• Proficiency with Playwright and Claude AI automated testing tools\n• Scripting skills (JavaScript, or another relevant language)\n• Knowledge of databases (SQL) and APIs (Postman, REST, etc.)\n• Professional working proficiency in English\n\nSoft Skills\n\n💡 Soft Skills\n\n• Detail-oriented, rigorous, and analytical mindset\n• Strong communication and teamwork skills\n• Adaptability to a fast-paced environment\n• Eagerness to learn and share knowledge\n• Proactive and open to constructive feedback\n• Team spirit: ready to support your colleagues and be supported in return\n• Comfortable taking initiatives and executing independently\n\nWhat We Offer\n\n🔥 What We Offer\n\n• A collaborative and innovative work environment\n• Ongoing training and professional development opportunities\n• Company profit-sharing\n• Meal vouchers (SWILE)\n• Health insurance (ALAN)\n• Sustainable mobility allowance\n• Employee perks via Leeto\n\nJob Details\n\n💼 Job Details\n\n• Contract Type: Permanent (CDI)\n• Location: Montpellier, France\n• Start Date: As soon as possible\n\nJoin us and help shape the future of technology!\n\nWe value diversity and encourage all qualified candidates to apply, regardless of background, gender, or disability.\n\nSee you soon? 😁",
-   "liens": [
-    {
-     "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/quality-assurance-engineer-at-matooma-4491939319"
-    }
-   ],
-   "premiere_vue": "2026-11-20",
-   "derniere_vue": "2026-12-07",
+   "derniere_vue": "2026-12-08",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -943,7 +920,53 @@
     }
    ],
    "premiere_vue": "2026-12-07",
-   "derniere_vue": "2026-12-07",
+   "derniere_vue": "2026-12-08",
+   "agro": false,
+   "lat": 43.61,
+   "lon": 3.8742,
+   "commune": "Montpellier"
+  },
+  {
+   "id": "68e13066de12",
+   "titre": "Ingénieure / Ingénieure Assurance Qualité - Industrie Pharmaceutique",
+   "entreprise": "Capgemini Engineering",
+   "lieu": "Montpellier",
+   "contrat": "",
+   "salaire": "",
+   "date_pub": "2026-11-20",
+   "extrait": "",
+   "description": "Capgemini Engineering, leader mondial des services d'ingénierie, rassemble des équipes d'ingénieurs, de scientifiques et d'architectes pour aider les entreprises les plus innovantes dans le monde à libérer leur potentiel. Des voitures autonomes aux robots qui sauvent des vies, nos experts en technologies digitales et logicielles sortent des sentiers battus en fournissant des services uniques de R&D et d'ingénierie dans tous les secteurs d'activité. Rejoignez-nous pour une carrière pleine d'opportunités, où vous pouvez faire la différence et où aucun jour ne se ressemble.\n\nVos missions\n\nVous faites partie d’une équipe composée d’ingénieures/ingénieurs qualité, vous interviendrez dans le déploiement des processus et outils, afin de garantir la conformité avec le Système de Management de la Qualité (SMQ) en vigueur et vos responsabilités principales seront les suivantes\n\n• Recueillir et analyser les données qualité sur les sites de production.\n• Préparer et suivre les audits et auto-inspections de conformité aux BPF et normes applicables.\n• Prendre en charge les déviations, mettre en place les CAPA et assurer les change control.\n• Effectuer la revue des dossiers de lot, vérifier les protocoles et participer à la libération des lots.\n• Résoudre toutes les non conformités et préparer le suivi des audits clients.\n\nVotre profil :\n\n• Diplôme d’ingénieur ou Bac + 5 dans le domaine de la qualité en santé.\n• Expérience professionnelle de 3 ans minimum dans le domaine de la santé.\n• Maitrise des normes réglementaires (FDA CFR, GAMP 5, BPF, ICH, ISPE Baseline guide vol 5…)\n• Maitrise des outils de la qualité.\n• Anglais niveau courant/B2\n\nQuelques raisons de nous rejoindre :\n\nExpertise de pointe : contribuez des projets stratégiques aux côtés des plus grands innovateurs mondiaux dans des secteurs à fort impact (énergies du futur, biotechnologies, IA, 5G/6G, véhicules autonomes). Grâce à l’ingénierie augmentée, vous concevez des solutions plus intelligentes, durables et connectées à la croisée des technologies digitales et physiques. L’innovation et la R&D sont au cœur des missions vous offrant l’opportunité de contribuer à des avancées technologiques majeures.\n\nEnvironnement inclusif : rejoignez des réseaux engagés comme Women@Capgemini, Parents@Capgemini, OUTfront ou CapAbility, et évoluez dans un cadre certifié EDGE+ et reconnu par le Bloomberg Gender Equality Index.\n\nDéveloppement de carrière : construisez votre parcours grâce à de nombreux leviers pensés pour vous (parcours de formations, certifications, mobilité, masterclasses, etc..)\n\narifs préférentiels, remboursement partiel vacances, remboursement de votre abonnement sportif ou culturel\n\nNos engagements et priorités :\n\nLe groupe Capgemini encourage une culture inclusive dans un cadre multiculturel et handi-accueillant. En nous rejoignant, vous intégrez un collectif qui valorise la diversité, développe le potentiel de ses talents, s’engage dans des initiatives solidaires avec ses partenaires, et se mobilise pour réduire son impact environnemental sur tous ses sites et auprès de ses clients.\n\nCapgemini est un leader mondial, responsable et multiculturel, regroupant près de 350 000 personnes dans plus de 50 pays. Fort de 55 ans d’expérience, nous sommes un partenaire stratégique des entreprises pour la transformation de leurs activités en tirant profit de toute la puissance de la technologie et des innovations dans les domaines en perpétuelle évolution tels que le cloud, la data, l’Intelligence Artificielle, la connectivité, les logiciels, l’ingénierie digitale ou les plateformes.",
+   "liens": [
+    {
+     "source": "LinkedIn",
+     "url": "https://fr.linkedin.com/jobs/view/ing%C3%A9nieure-ing%C3%A9nieure-assurance-qualit%C3%A9-industrie-pharmaceutique-at-capgemini-engineering-4468236295"
+    }
+   ],
+   "premiere_vue": "2026-10-19",
+   "derniere_vue": "2026-12-08",
+   "agro": false,
+   "lat": 43.61,
+   "lon": 3.8742,
+   "commune": "Montpellier"
+  },
+  {
+   "id": "422e2b61b208",
+   "titre": "Quality Assurance Engineer",
+   "entreprise": "Matooma",
+   "lieu": "Montpellier",
+   "contrat": "",
+   "salaire": "",
+   "date_pub": "2026-11-20",
+   "extrait": "",
+   "description": "QA Engineer\n\nWho are we?\n\n👋 Founded in June 2012, Matooma is a company based in Montpellier that provides SIM card connectivity services and IoT (Internet of Things) management solutions.\n\nToday, we serve over 10,000 customers worldwide and manage more than one million SIM cards.\n\nSince July 2019, we have been part of the Wireless Logic Ltd group, forming the European market leader.\n\nWith 60 employees, Matooma places great importance on customer and employee satisfaction, teamwork, and embraces values such as simplicity, integrity, and collaboration.\n\nMatooma is an equal opportunity employer and actively encourages applications from qualified candidates regardless of gender, ethnicity, disability, age, marital status, or pregnancy and maternity.\n\nJoining Matooma Means\n\n🤝 Joining Matooma means:\n\n• Becoming part of a supportive and caring team that listens and believes in you\n• Working with clear processes and a variety of digital tools\n• Enjoying hybrid remote work options\n• Taking part in regular after-work events and team-building activities\n• Benefiting from a pleasant working environment with great office spaces\n\n👉 Meet the team → https://www.matooma.com/fr/qui-sommes-nous/matooteam\n\nThe Role\n\n🎯 You will join a 20-person IT team and be part of the QA (testing) team, currently composed of two testers.\n\nOur information system is composed of around ten microservices using different programming languages, high-volume databases (ElasticSearch and PostgreSQL), two front-end applications (Angular), and an API available to our clients. Each microservice is deployed using a continuous integration process (CI/CD, automated testing) on an AWS-based ecosystem (Terraform, K8S).\n\nAs a QA Engineer, you will be responsible for ensuring the quality and reliability of our applications. You will work closely with the development and product teams to design, execute, and automate tests while ensuring an optimal user experience.\n\nMain Responsibilities\n\n📌 Main Responsibilities\n\n• Design and execute test plans (manual and automated) for web applications\n• Identify, document, and track bugs through to resolution\n• Develop and maintain automated test scripts (Playwright and Claude AI)\n• Contribute to the continuous improvement of QA processes and testing methodologies\n• Collaborate with developers to embed quality best practices from the earliest stages of development\n\nDesired Profile\n\n• Education: Ideally a Bachelor's or Master's degree in Computer Science or equivalent (Bac+3 to Bac+5)\n• Experience: Ideally 2 years in software quality assurance or a similar position\n\nTechnical Skills\n\n🔧 Technical Skills\n\n• Knowledge of Agile/Scrum methodologies\n• Familiarity with test management tools (JIRA or similar)\n• Proficiency with Playwright and Claude AI automated testing tools\n• Scripting skills (JavaScript, or another relevant language)\n• Knowledge of databases (SQL) and APIs (Postman, REST, etc.)\n• Professional working proficiency in English\n\nSoft Skills\n\n💡 Soft Skills\n\n• Detail-oriented, rigorous, and analytical mindset\n• Strong communication and teamwork skills\n• Adaptability to a fast-paced environment\n• Eagerness to learn and share knowledge\n• Proactive and open to constructive feedback\n• Team spirit: ready to support your colleagues and be supported in return\n• Comfortable taking initiatives and executing independently\n\nWhat We Offer\n\n🔥 What We Offer\n\n• A collaborative and innovative work environment\n• Ongoing training and professional development opportunities\n• Company profit-sharing\n• Meal vouchers (SWILE)\n• Health insurance (ALAN)\n• Sustainable mobility allowance\n• Employee perks via Leeto\n\nJob Details\n\n💼 Job Details\n\n• Contract Type: Permanent (CDI)\n• Location: Montpellier, France\n• Start Date: As soon as possible\n\nJoin us and help shape the future of technology!\n\nWe value diversity and encourage all qualified candidates to apply, regardless of background, gender, or disability.\n\nSee you soon? 😁",
+   "liens": [
+    {
+     "source": "LinkedIn",
+     "url": "https://fr.linkedin.com/jobs/view/quality-assurance-engineer-at-matooma-4491939319"
+    }
+   ],
+   "premiere_vue": "2026-11-20",
+   "derniere_vue": "2026-12-08",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -989,7 +1012,7 @@
     }
    ],
    "premiere_vue": "2026-11-19",
-   "derniere_vue": "2026-12-07",
+   "derniere_vue": "2026-12-08",
    "agro": false,
    "lat": 43.6341,
    "lon": 3.97,
@@ -1012,7 +1035,7 @@
     }
    ],
    "premiere_vue": "2026-11-19",
-   "derniere_vue": "2026-12-07",
+   "derniere_vue": "2026-12-08",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -1035,7 +1058,7 @@
     }
    ],
    "premiere_vue": "2026-11-24",
-   "derniere_vue": "2026-12-07",
+   "derniere_vue": "2026-12-08",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
