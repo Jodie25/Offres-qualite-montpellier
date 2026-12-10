@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-10T01:06+00:00",
+ "maj": "2026-12-10T06:25+00:00",
  "centre": [
   43.5732,
   3.8329
@@ -214,6 +214,29 @@
    "commune": "Vergèze"
   },
   {
+   "id": "1ac633935c1f",
+   "titre": "Intership - Software Quality Assurance Engineer M/F",
+   "entreprise": "Sim&Cure",
+   "lieu": "Montpellier",
+   "contrat": "",
+   "salaire": "",
+   "date_pub": "2026-12-04",
+   "extrait": "",
+   "description": "Description\n\nFondée en 2014 et située dans le dynamique écosystème des technologies médicales à Montpellier, en France, Sim&Cure est une start-up numérique axée sur l'amélioration des traitements neurovasculaires des anévrysmes cérébraux avec une suite logicielle propriétaire (dispositif médical de classe IIa avec marquage CE et FDA 510k), qui a déjà été utilisée pour traiter 10000+ patients dans 500+ hôpitaux. Sim&Cure a remporté le prestigieux contexte national i-Lab deux fois en 2014 et 2015, i-Nov en 2020, et I-Demo en 2023. La Start-Up est soutenue par les fonds IT-Translation et Elaia Partners.\n\nMissions\n\nRattaché(e) à l’équipe Qualité Logiciel, vous interviendrez sur les activités suivantes :\n\n• Suivi, implémentation et évolution des tests automatiques (tests fonctionnels, de non-régression, de performance).\n• Maintenance et optimisation des infrastructures de tests.\n• Administration et amélioration de la plateforme d’intégration continue (Jenkins).\n• Gestion et maintenance des environnements de tests (VMWare, Parallels Desktop).\n• Maintenance et développement d’outils d’automatisation à la demande.\n• Participation active aux campagnes de vérification des différentes versions de nos produits.\n• Analyse, suivi et gestion des anomalies en lien avec les équipes de développement.\n\nProfil\n\nProfil recherché\n\n• Formation supérieure en informatique, génie logiciel ou équivalent.\n• Connaissances en programmation Python, de préférence avec le framework SquishQt.\n• Capacité à travailler en équipe dans un environnement technique exigeant.\n• Rigoureux·se, proactif·ve et pouvant faire preuve d'autonomie dans vos tâches, vous montrez de l'intérêt pour le secteur médical.\n\nCompétences techniques\n\n• Outils d’intégration continue : Jenkins.\n• Virtualisation et gestion d’environnements : VMWare, Parallels Desktop.\n• Bon niveau de programmation en Python.\n• Bonnes connaissances de Git\n• Anglais écrit, lu et parlé.\n\nQualités attendues\n\n• Rigueur et sens de la qualité.\n• Esprit d’analyse et de synthèse.\n• Autonomie et proactivité.\n• Bon relationnel et capacité à collaborer avec des équipes pluridisciplinaires.\n\nPostuler",
+   "liens": [
+    {
+     "source": "LinkedIn",
+     "url": "https://fr.linkedin.com/jobs/view/intership-software-quality-assurance-engineer-m-f-at-sim-cure-4496129206"
+    }
+   ],
+   "premiere_vue": "2026-12-02",
+   "derniere_vue": "2026-12-10",
+   "agro": false,
+   "lat": 43.61,
+   "lon": 3.8742,
+   "commune": "Montpellier"
+  },
+  {
    "id": "e983afc0140d",
    "titre": "Employé de production laboratoire alimentaire F/H",
    "entreprise": "Areas France",
@@ -277,29 +300,6 @@
    ],
    "premiere_vue": "2026-12-04",
    "derniere_vue": "2026-12-10",
-   "agro": false,
-   "lat": 43.61,
-   "lon": 3.8742,
-   "commune": "Montpellier"
-  },
-  {
-   "id": "1ac633935c1f",
-   "titre": "Intership - Software Quality Assurance Engineer M/F",
-   "entreprise": "Sim&Cure",
-   "lieu": "Montpellier",
-   "contrat": "",
-   "salaire": "",
-   "date_pub": "2026-12-04",
-   "extrait": "",
-   "description": "Description\n\nFondée en 2014 et située dans le dynamique écosystème des technologies médicales à Montpellier, en France, Sim&Cure est une start-up numérique axée sur l'amélioration des traitements neurovasculaires des anévrysmes cérébraux avec une suite logicielle propriétaire (dispositif médical de classe IIa avec marquage CE et FDA 510k), qui a déjà été utilisée pour traiter 10000+ patients dans 500+ hôpitaux. Sim&Cure a remporté le prestigieux contexte national i-Lab deux fois en 2014 et 2015, i-Nov en 2020, et I-Demo en 2023. La Start-Up est soutenue par les fonds IT-Translation et Elaia Partners.\n\nMissions\n\nRattaché(e) à l’équipe Qualité Logiciel, vous interviendrez sur les activités suivantes :\n\n• Suivi, implémentation et évolution des tests automatiques (tests fonctionnels, de non-régression, de performance).\n• Maintenance et optimisation des infrastructures de tests.\n• Administration et amélioration de la plateforme d’intégration continue (Jenkins).\n• Gestion et maintenance des environnements de tests (VMWare, Parallels Desktop).\n• Maintenance et développement d’outils d’automatisation à la demande.\n• Participation active aux campagnes de vérification des différentes versions de nos produits.\n• Analyse, suivi et gestion des anomalies en lien avec les équipes de développement.\n\nProfil\n\nProfil recherché\n\n• Formation supérieure en informatique, génie logiciel ou équivalent.\n• Connaissances en programmation Python, de préférence avec le framework SquishQt.\n• Capacité à travailler en équipe dans un environnement technique exigeant.\n• Rigoureux·se, proactif·ve et pouvant faire preuve d'autonomie dans vos tâches, vous montrez de l'intérêt pour le secteur médical.\n\nCompétences techniques\n\n• Outils d’intégration continue : Jenkins.\n• Virtualisation et gestion d’environnements : VMWare, Parallels Desktop.\n• Bon niveau de programmation en Python.\n• Bonnes connaissances de Git\n• Anglais écrit, lu et parlé.\n\nQualités attendues\n\n• Rigueur et sens de la qualité.\n• Esprit d’analyse et de synthèse.\n• Autonomie et proactivité.\n• Bon relationnel et capacité à collaborer avec des équipes pluridisciplinaires.\n\nPostuler",
-   "liens": [
-    {
-     "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/intership-software-quality-assurance-engineer-m-f-at-sim-cure-4496129206"
-    }
-   ],
-   "premiere_vue": "2026-12-02",
-   "derniere_vue": "2026-12-09",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -421,29 +421,6 @@
    "commune": "Saint-Félix-de-Lodez"
   },
   {
-   "id": "7982969750ee",
-   "titre": "CHARGE QHSE (H/F)",
-   "entreprise": "ECM Technologies - Fours Industriels",
-   "lieu": "Castries",
-   "contrat": "",
-   "salaire": "",
-   "date_pub": "2026-12-02",
-   "extrait": "",
-   "description": "Le groupe ECM, leader international des solutions industrielles de haute performance, est un groupe familial indépendant présent dans plus de 30 pays. Le groupe ECM conçoit et réalise des équipements, des procédés et des composants de haute technologie pour la transformation des matériaux, dont l'efficience énergétique participe à la transition écologique de l'industrie.\nAnimés par une vision à long terme, nous avons su nous diversifier en nous positionnant sur différents secteurs industriels (e-mobilité, semi-conducteur, photovoltaïque, aéronautique...) et sommes présents sur l'ensemble des marchés internationaux afin d'assurer notre croissance et notre pérennité. Nos compétences techniques pluridisciplinaires nous permettent de concevoir et de fabriquer des solutions standards, modulables ou sur mesure répondant aux enjeux de performance et de productivité de nos clients.\nActeur engagé dans la transformation de l'industrie, nous innovons constamment pour répondre aux enjeux sociétaux et environnementaux par la réduction de l'empreinte carbone de nos solutions et par une participation active dans le tissu économique local.\nPassionnées par les défis techniques, les équipes du groupe ECM font preuve de créativité et se dépassent au quotidien pour proposer les solutions technologiques les plus avancées du marché.\nRejoindre ECM, c'est rejoindre un leader mondial, qui poursuit des objectifs ambitieux de croissance à l'international. La polyvalence des métiers et la diversité des marchés permettent aux collaborateurs d'ECM de développer fortement leurs potentiels.\nMisant sur l'esprit d'entreprendre et l'autonomie de ses employés, ECM est un véritable accélérateur de carrière pour ses salariés. Entreprise multiculturelle, en fort développement à l'international, ECM permet de construire une carrière riche grâce à la mobilité possible entre les différentes filiales du groupe et les différents pays dans lesquels ECM est implanté.\n\nEnvie de participer à une nouvelle dynamique et de construire avec nous ?\nDans le cadre de notre développement, nous souhaitons donner une nouvelle impulsion à notre organisation QHSE et engager la structuration d'un système de management intégré.\nPour accompagner cette évolution, nous recherchons un(e) Chargé(e) de missions QHSE qui aura envie de s'investir dans ce projet, d'apporter ses idées et de contribuer concrètement à faire évoluer nos pratiques.\n\nRattaché(e) au service QHSE, vous interviendrez sur un périmètre varié et transversal, en lien avec les équipes opérationnelles.\nVos missions s'articuleront notamment autour des domaines suivants :\nManagement QHSE : participer à la structuration et au déploiement de notre démarche, à l'amélioration de nos procédures et à l'harmonisation de nos pratiques.\nRéglementation et conformité : assurer la veille réglementaire et contribuer au suivi des obligations et dossiers associés (ICPE, DREAL, contrôles réglementaires...).\nSanté et sécurité : participer à l'évaluation et à la prévention des risques professionnels (DUERP, risques chimiques, plans de prévention, accidents du travail...).\nEnvironnement et RSE : contribuer au suivi des déchets, des rejets, des consommations énergétiques et au développement de nos actions environnementales.\nAmélioration continue : assurer le suivi des plans d'actions, participer aux audits et développer les indicateurs de performance QHSE.\n\nDe formation Bac +3 à Bac +5 en QHSE, HSE, qualité ou environnement, vous disposez idéalement d'une expérience en milieu industriel.\nAutonome, rigoureux(se) et organisé(e), vous avez une bonne culture réglementaire, le goût du travail en équipe et une réelle capacité à prendre des initiatives.\nNous recherchons surtout une personne curieuse, polyvalente et force de proposition, qui aime les environnements en mouvement et souhaite s'investir dans un projet collectif.\n\nRef : 31824303",
-   "liens": [
-    {
-     "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/charge-qhse-h-f-at-ecm-technologies-industrial-furnaces-4496699713"
-    }
-   ],
-   "premiere_vue": "2026-12-02",
-   "derniere_vue": "2026-12-10",
-   "agro": false,
-   "lat": 43.6905,
-   "lon": 3.9853,
-   "commune": "Castries"
-  },
-  {
    "id": "b60fd06f3acf",
    "titre": "Technicien(ne) laboratoire - analyses chimie des eaux (H/F)",
    "entreprise": "",
@@ -465,6 +442,29 @@
    "lat": 43.719,
    "lon": 4.3587,
    "commune": "Générac"
+  },
+  {
+   "id": "7982969750ee",
+   "titre": "CHARGE QHSE (H/F)",
+   "entreprise": "ECM Technologies - Fours Industriels",
+   "lieu": "Castries",
+   "contrat": "",
+   "salaire": "",
+   "date_pub": "2026-12-02",
+   "extrait": "",
+   "description": "Le groupe ECM, leader international des solutions industrielles de haute performance, est un groupe familial indépendant présent dans plus de 30 pays. Le groupe ECM conçoit et réalise des équipements, des procédés et des composants de haute technologie pour la transformation des matériaux, dont l'efficience énergétique participe à la transition écologique de l'industrie.\nAnimés par une vision à long terme, nous avons su nous diversifier en nous positionnant sur différents secteurs industriels (e-mobilité, semi-conducteur, photovoltaïque, aéronautique...) et sommes présents sur l'ensemble des marchés internationaux afin d'assurer notre croissance et notre pérennité. Nos compétences techniques pluridisciplinaires nous permettent de concevoir et de fabriquer des solutions standards, modulables ou sur mesure répondant aux enjeux de performance et de productivité de nos clients.\nActeur engagé dans la transformation de l'industrie, nous innovons constamment pour répondre aux enjeux sociétaux et environnementaux par la réduction de l'empreinte carbone de nos solutions et par une participation active dans le tissu économique local.\nPassionnées par les défis techniques, les équipes du groupe ECM font preuve de créativité et se dépassent au quotidien pour proposer les solutions technologiques les plus avancées du marché.\nRejoindre ECM, c'est rejoindre un leader mondial, qui poursuit des objectifs ambitieux de croissance à l'international. La polyvalence des métiers et la diversité des marchés permettent aux collaborateurs d'ECM de développer fortement leurs potentiels.\nMisant sur l'esprit d'entreprendre et l'autonomie de ses employés, ECM est un véritable accélérateur de carrière pour ses salariés. Entreprise multiculturelle, en fort développement à l'international, ECM permet de construire une carrière riche grâce à la mobilité possible entre les différentes filiales du groupe et les différents pays dans lesquels ECM est implanté.\n\nEnvie de participer à une nouvelle dynamique et de construire avec nous ?\nDans le cadre de notre développement, nous souhaitons donner une nouvelle impulsion à notre organisation QHSE et engager la structuration d'un système de management intégré.\nPour accompagner cette évolution, nous recherchons un(e) Chargé(e) de missions QHSE qui aura envie de s'investir dans ce projet, d'apporter ses idées et de contribuer concrètement à faire évoluer nos pratiques.\n\nRattaché(e) au service QHSE, vous interviendrez sur un périmètre varié et transversal, en lien avec les équipes opérationnelles.\nVos missions s'articuleront notamment autour des domaines suivants :\nManagement QHSE : participer à la structuration et au déploiement de notre démarche, à l'amélioration de nos procédures et à l'harmonisation de nos pratiques.\nRéglementation et conformité : assurer la veille réglementaire et contribuer au suivi des obligations et dossiers associés (ICPE, DREAL, contrôles réglementaires...).\nSanté et sécurité : participer à l'évaluation et à la prévention des risques professionnels (DUERP, risques chimiques, plans de prévention, accidents du travail...).\nEnvironnement et RSE : contribuer au suivi des déchets, des rejets, des consommations énergétiques et au développement de nos actions environnementales.\nAmélioration continue : assurer le suivi des plans d'actions, participer aux audits et développer les indicateurs de performance QHSE.\n\nDe formation Bac +3 à Bac +5 en QHSE, HSE, qualité ou environnement, vous disposez idéalement d'une expérience en milieu industriel.\nAutonome, rigoureux(se) et organisé(e), vous avez une bonne culture réglementaire, le goût du travail en équipe et une réelle capacité à prendre des initiatives.\nNous recherchons surtout une personne curieuse, polyvalente et force de proposition, qui aime les environnements en mouvement et souhaite s'investir dans un projet collectif.\n\nRef : 31824303",
+   "liens": [
+    {
+     "source": "LinkedIn",
+     "url": "https://fr.linkedin.com/jobs/view/charge-qhse-h-f-at-ecm-technologies-industrial-furnaces-4496699713"
+    }
+   ],
+   "premiere_vue": "2026-12-02",
+   "derniere_vue": "2026-12-10",
+   "agro": false,
+   "lat": 43.6905,
+   "lon": 3.9853,
+   "commune": "Castries"
   },
   {
    "id": "e603b88cc1d1",
@@ -644,7 +644,7 @@
     }
    ],
    "premiere_vue": "2026-11-29",
-   "derniere_vue": "2026-12-09",
+   "derniere_vue": "2026-12-10",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
