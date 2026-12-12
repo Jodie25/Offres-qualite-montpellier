@@ -1,11 +1,34 @@
 {
- "maj": "2026-12-12T08:25+00:00",
+ "maj": "2026-12-12T21:00+00:00",
  "centre": [
   43.5732,
   3.8329
  ],
  "rayon_km": 50,
  "offres": [
+  {
+   "id": "422e2b61b208",
+   "titre": "Quality Assurance Engineer",
+   "entreprise": "Matooma",
+   "lieu": "Montpellier",
+   "contrat": "",
+   "salaire": "",
+   "date_pub": "2026-12-12",
+   "extrait": "",
+   "description": "QA Engineer\n\nWho are we?\n\n👋 Founded in June 2012, Matooma is a company based in Montpellier that provides SIM card connectivity services and IoT (Internet of Things) management solutions.\n\nToday, we serve over 10,000 customers worldwide and manage more than one million SIM cards.\n\nSince July 2019, we have been part of the Wireless Logic Ltd group, forming the European market leader.\n\nWith 60 employees, Matooma places great importance on customer and employee satisfaction, teamwork, and embraces values such as simplicity, integrity, and collaboration.\n\nMatooma is an equal opportunity employer and actively encourages applications from qualified candidates regardless of gender, ethnicity, disability, age, marital status, or pregnancy and maternity.\n\nJoining Matooma Means\n\n🤝 Joining Matooma means:\n\n• Becoming part of a supportive and caring team that listens and believes in you\n• Working with clear processes and a variety of digital tools\n• Enjoying hybrid remote work options\n• Taking part in regular after-work events and team-building activities\n• Benefiting from a pleasant working environment with great office spaces\n\n👉 Meet the team → https://www.matooma.com/fr/qui-sommes-nous/matooteam\n\nThe Role\n\n🎯 You will join a 20-person IT team and be part of the QA (testing) team, currently composed of two testers.\n\nOur information system is composed of around ten microservices using different programming languages, high-volume databases (ElasticSearch and PostgreSQL), two front-end applications (Angular), and an API available to our clients. Each microservice is deployed using a continuous integration process (CI/CD, automated testing) on an AWS-based ecosystem (Terraform, K8S).\n\nAs a QA Engineer, you will be responsible for ensuring the quality and reliability of our applications. You will work closely with the development and product teams to design, execute, and automate tests while ensuring an optimal user experience.\n\nMain Responsibilities\n\n📌 Main Responsibilities\n\n• Design and execute test plans (manual and automated) for web applications\n• Identify, document, and track bugs through to resolution\n• Develop and maintain automated test scripts (Playwright and Claude AI)\n• Contribute to the continuous improvement of QA processes and testing methodologies\n• Collaborate with developers to embed quality best practices from the earliest stages of development\n\nDesired Profile\n\n• Education: Ideally a Bachelor's or Master's degree in Computer Science or equivalent (Bac+3 to Bac+5)\n• Experience: Ideally 2 years in software quality assurance or a similar position\n\nTechnical Skills\n\n🔧 Technical Skills\n\n• Knowledge of Agile/Scrum methodologies\n• Familiarity with test management tools (JIRA or similar)\n• Proficiency with Playwright and Claude AI automated testing tools\n• Scripting skills (JavaScript, or another relevant language)\n• Knowledge of databases (SQL) and APIs (Postman, REST, etc.)\n• Professional working proficiency in English\n\nSoft Skills\n\n💡 Soft Skills\n\n• Detail-oriented, rigorous, and analytical mindset\n• Strong communication and teamwork skills\n• Adaptability to a fast-paced environment\n• Eagerness to learn and share knowledge\n• Proactive and open to constructive feedback\n• Team spirit: ready to support your colleagues and be supported in return\n• Comfortable taking initiatives and executing independently\n\nWhat We Offer\n\n🔥 What We Offer\n\n• A collaborative and innovative work environment\n• Ongoing training and professional development opportunities\n• Company profit-sharing\n• Meal vouchers (SWILE)\n• Health insurance (ALAN)\n• Sustainable mobility allowance\n• Employee perks via Leeto\n\nJob Details\n\n💼 Job Details\n\n• Contract Type: Permanent (CDI)\n• Location: Montpellier, France\n• Start Date: As soon as possible\n\nJoin us and help shape the future of technology!\n\nWe value diversity and encourage all qualified candidates to apply, regardless of background, gender, or disability.\n\nSee you soon? 😁",
+   "liens": [
+    {
+     "source": "LinkedIn",
+     "url": "https://fr.linkedin.com/jobs/view/quality-assurance-engineer-at-matooma-4491939319"
+    }
+   ],
+   "premiere_vue": "2026-12-12",
+   "derniere_vue": "2026-12-12",
+   "agro": false,
+   "lat": 43.61,
+   "lon": 3.8742,
+   "commune": "Montpellier"
+  },
   {
    "id": "3753f4018ed4",
    "titre": "Ingénieur Assurance Qualité Pharmaceutique (H/F)",
@@ -53,29 +76,6 @@
    "commune": "Montpellier"
   },
   {
-   "id": "23866e3f613e",
-   "titre": "Assistant(e) qualité et gestion des risques H/F",
-   "entreprise": "GROUPE PROSENIORS",
-   "lieu": "Montpellier",
-   "contrat": "",
-   "salaire": "",
-   "date_pub": "2026-12-11",
-   "extrait": "",
-   "description": "Mission\n\nLe Groupe PROSENIORS est une entreprise spécialisée dans le maintien à domicile des personnes âgées et/ou en situation de handicap. Fondée en 2008, l’entreprise n’a eu de cesse de grandir et compte aujourd’hui 2500 salariés répartis dans une quarantaine d’agences et dans plus de 30 communes.\n\nRejoindre le Groupe PROSENIORS , c'est rejoindre une entreprise : Ambitieuse, Engagée et Humaine.\n\nSous la responsabilité de la Responsable qualité et gestion des risques du Groupe, vous assurez le support administratif, documentaire et opérationnel de la démarche qualité et gestion des risques, fiabilisez les données de pilotage et facilitez la coordination entre la direction qualité et les agences.\n\nGestion Documentaire\n\nVos missions principales seront :\n\n• Mettre en œuvre le projet de refonte de la base documentaire institutionnelle : Administrer la GED (indexation, classement, diffusion, archivage et suivi des versions), Mettre en forme les procédures, formulaires, comptes rendus, supports et organisations.\n• Apporter un appui documentaire aux évaluations HAS et aux audits internes ;\n• Participer à la rédaction des procédures spécifiques à la démarche qualité et gestion des risques.\n\nIndicateurs Qualité Et Gestion Des Risques\n\n• Assurer, en lien avec les agences, un suivi hebdomadaire des événements indésirables (EIG, EI) ;\n• Assurer un suivi de la traçabilité et du suivi des actions liées aux remontées terrains, en lien avec les agences ;\n• Mettre à jour les tableaux de bord des indicateurs trimestriels (EIG, EI, réclamations, indicateurs qualité, HAS, …) ;\n• Actualiser et suivre les bilans annuels de la qualité et gestion des risques ;\n• Réaliser les déclarations NOVA (indicateurs de performance).\n\nEnquêtes De Satisfaction\n\n• Assurer la mise en place des enquêtes annuelles de satisfaction (Satisfaction clients et QVCT)\n• Communiquer et suivre les résultats avec les agences\n\nAnimation Et Communication Qualité\n\n• Animation et pilotage de l’outil Qualité « Qualineo » (formation et accompagnement des équipes, veille règlementaire, …) ;\n• Assurer des formations qualité des nouveaux arrivants ;\n• Contribuer aux actions de communication du service qualité : créer les supports de sensibilisation, flash qualité, lettre d’information... ;\n• Participer aux audits qualité ;\n• En lien avec le chargé de missions, contribuer au suivi des évaluations HAS et des plans d’actions.\n\nPourquoi nous rejoindre ?\n\n• Une équipe bienveillante et accessible.\n• Un environnement de travail simple, direct et sans superflu.\n• Un cadre de travail sain et équilibré.\n\nDes avantages concrets au quotidien :\n\n• Tickets restaurant.\n• Une mutuelle rapide, accessible et très efficace.\n• Prévoyance.\n\nProfil\n\nDe formation supérieure en management de la qualité, gestion des risques ou équivalent, vous justifiez d’une première expérience réussie dans une fonction qualité, de coordination ou de gestion documentaire.\n\nLa connaissance de Qualineo et/ou d’un logiciel métier tel que Ximi constitue un atout apprécié.\n\nVous êtes reconnu pour votre sens de l’organisation, votre méthodologie de travail et votre capacité à gérer efficacement les priorités dans un environnement exigeant.\n\nVous faites preuve d’un bon esprit d’analyse et de synthèse, vous permettant d’identifier les axes d’amélioration et de contribuer activement à la démarche qualité.\n\nVous êtes également reconnu pour votre écoute, votre disponibilité et votre capacité à collaborer avec des interlocuteurs variés.\n\nInfos pratiques\n\nNotre siège social est située à Rueil-Malmaison, en bord de Seine. Parfait pour une petite promenade ou courir pendant la pause déjeuner. Au siège sont réunis les fonctions supports de l'entreprise (Ressources Humaines, Marketing & Communication, Comptabilité, le Services Qualité et le Recouvrement).\n\nMot du recruteur\n\nRejoindre PROSENIORS, c'est choisir une entreprise ambitieuse qui place ses collaborateurs au centre de ses préoccupations.\n\nArnaud CHARRIER\n\nDirecteur des Ressources Humaines",
-   "liens": [
-    {
-     "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/assistant-e-qualit%C3%A9-et-gestion-des-risques-h-f-at-groupe-proseniors-4501561831"
-    }
-   ],
-   "premiere_vue": "2026-12-08",
-   "derniere_vue": "2026-12-12",
-   "agro": false,
-   "lat": 43.61,
-   "lon": 3.8742,
-   "commune": "Montpellier"
-  },
-  {
    "id": "5089211e9f6a",
    "titre": "Technicien(ne) qualité (H/F) CDD",
    "entreprise": "FORCE SUD",
@@ -97,6 +97,29 @@
    "lat": 43.3931,
    "lon": 3.3939,
    "commune": "Saint-Thibéry"
+  },
+  {
+   "id": "23866e3f613e",
+   "titre": "Assistant(e) qualité et gestion des risques H/F",
+   "entreprise": "GROUPE PROSENIORS",
+   "lieu": "Montpellier",
+   "contrat": "",
+   "salaire": "",
+   "date_pub": "2026-12-11",
+   "extrait": "",
+   "description": "Mission\n\nLe Groupe PROSENIORS est une entreprise spécialisée dans le maintien à domicile des personnes âgées et/ou en situation de handicap. Fondée en 2008, l’entreprise n’a eu de cesse de grandir et compte aujourd’hui 2500 salariés répartis dans une quarantaine d’agences et dans plus de 30 communes.\n\nRejoindre le Groupe PROSENIORS , c'est rejoindre une entreprise : Ambitieuse, Engagée et Humaine.\n\nSous la responsabilité de la Responsable qualité et gestion des risques du Groupe, vous assurez le support administratif, documentaire et opérationnel de la démarche qualité et gestion des risques, fiabilisez les données de pilotage et facilitez la coordination entre la direction qualité et les agences.\n\nGestion Documentaire\n\nVos missions principales seront :\n\n• Mettre en œuvre le projet de refonte de la base documentaire institutionnelle : Administrer la GED (indexation, classement, diffusion, archivage et suivi des versions), Mettre en forme les procédures, formulaires, comptes rendus, supports et organisations.\n• Apporter un appui documentaire aux évaluations HAS et aux audits internes ;\n• Participer à la rédaction des procédures spécifiques à la démarche qualité et gestion des risques.\n\nIndicateurs Qualité Et Gestion Des Risques\n\n• Assurer, en lien avec les agences, un suivi hebdomadaire des événements indésirables (EIG, EI) ;\n• Assurer un suivi de la traçabilité et du suivi des actions liées aux remontées terrains, en lien avec les agences ;\n• Mettre à jour les tableaux de bord des indicateurs trimestriels (EIG, EI, réclamations, indicateurs qualité, HAS, …) ;\n• Actualiser et suivre les bilans annuels de la qualité et gestion des risques ;\n• Réaliser les déclarations NOVA (indicateurs de performance).\n\nEnquêtes De Satisfaction\n\n• Assurer la mise en place des enquêtes annuelles de satisfaction (Satisfaction clients et QVCT)\n• Communiquer et suivre les résultats avec les agences\n\nAnimation Et Communication Qualité\n\n• Animation et pilotage de l’outil Qualité « Qualineo » (formation et accompagnement des équipes, veille règlementaire, …) ;\n• Assurer des formations qualité des nouveaux arrivants ;\n• Contribuer aux actions de communication du service qualité : créer les supports de sensibilisation, flash qualité, lettre d’information... ;\n• Participer aux audits qualité ;\n• En lien avec le chargé de missions, contribuer au suivi des évaluations HAS et des plans d’actions.\n\nPourquoi nous rejoindre ?\n\n• Une équipe bienveillante et accessible.\n• Un environnement de travail simple, direct et sans superflu.\n• Un cadre de travail sain et équilibré.\n\nDes avantages concrets au quotidien :\n\n• Tickets restaurant.\n• Une mutuelle rapide, accessible et très efficace.\n• Prévoyance.\n\nProfil\n\nDe formation supérieure en management de la qualité, gestion des risques ou équivalent, vous justifiez d’une première expérience réussie dans une fonction qualité, de coordination ou de gestion documentaire.\n\nLa connaissance de Qualineo et/ou d’un logiciel métier tel que Ximi constitue un atout apprécié.\n\nVous êtes reconnu pour votre sens de l’organisation, votre méthodologie de travail et votre capacité à gérer efficacement les priorités dans un environnement exigeant.\n\nVous faites preuve d’un bon esprit d’analyse et de synthèse, vous permettant d’identifier les axes d’amélioration et de contribuer activement à la démarche qualité.\n\nVous êtes également reconnu pour votre écoute, votre disponibilité et votre capacité à collaborer avec des interlocuteurs variés.\n\nInfos pratiques\n\nNotre siège social est située à Rueil-Malmaison, en bord de Seine. Parfait pour une petite promenade ou courir pendant la pause déjeuner. Au siège sont réunis les fonctions supports de l'entreprise (Ressources Humaines, Marketing & Communication, Comptabilité, le Services Qualité et le Recouvrement).\n\nMot du recruteur\n\nRejoindre PROSENIORS, c'est choisir une entreprise ambitieuse qui place ses collaborateurs au centre de ses préoccupations.\n\nArnaud CHARRIER\n\nDirecteur des Ressources Humaines",
+   "liens": [
+    {
+     "source": "LinkedIn",
+     "url": "https://fr.linkedin.com/jobs/view/assistant-e-qualit%C3%A9-et-gestion-des-risques-h-f-at-groupe-proseniors-4501561831"
+    }
+   ],
+   "premiere_vue": "2026-12-08",
+   "derniere_vue": "2026-12-12",
+   "agro": false,
+   "lat": 43.61,
+   "lon": 3.8742,
+   "commune": "Montpellier"
   },
   {
    "id": "3d4548e578b6",
@@ -168,29 +191,6 @@
    "commune": "Montpellier"
   },
   {
-   "id": "c71d50e94de4",
-   "titre": "Responsable QHSE en secteur industriel (F/H)",
-   "entreprise": "DMS Imaging | DMS Group",
-   "lieu": "Gallargues-le-Montueux",
-   "contrat": "",
-   "salaire": "",
-   "date_pub": "2026-12-09",
-   "extrait": "",
-   "description": "Le rôle\nAPELEM / DMS Group recrute un(e) Responsable QHSE , rattaché(e) directement au Directeur des Opérations .\nUn poste clé au cœur des opérations , avec une forte proximité terrain et un impact direct sur la performance , dans un environnement industriel exigeant et engagé dans une démarche de progrès durable.\nVotre rôle\nLe Responsable QHSE définit, pilote et fait évoluer la politique et le système de management QHSE afin de garantir la conformité des produits, des processus et des activités de l'entreprise aux exigences applicables et de contribuer durablement à sa performance.\nIl assure le management et développe le pôle QHSE, structure les démarches de maîtrise des risques et d'amélioration continue et accompagne les métiers dans le développement de processus robustes et performants.\nIl conseille et alerte la Direction sur les enjeux, risques et opportunités QHSE et représente l'entreprise auprès des organismes et autorités relevant de son domaine.\nVos missions :\nPilotage du système QHSE\n• Définir et déployer les orientations QHSE en cohérence avec les objectifs de l'entreprise\n\n• Garantir la conformité et l'efficacité du système de management\n\n• Piloter les certifications, audits et inspections\n\n• Organiser l'évaluation de la performance QHSE et proposer les évolutions nécessaires\n\nMaîtrise des risques et conformité\n• Garantir l'identification et la maîtrise des risques QHSE\n\n• Assurer la veille et la prise en compte des exigences applicables\n\n• Arbitrer les situations présentant des enjeux significatifs de conformité ou de sécurité\n\n• Exercer un rôle d'alerte auprès de la Direction\n\nPerformance et amélioration continue\n• Exploiter les données, événements et retours d'expérience pour définir les priorités d'amélioration\n\n• Piloter les démarches d'amélioration à enjeux significatifs\n\n• Promouvoir la résolution structurée des problèmes et la maîtrise des causes racines\n\n• Évaluer l'efficacité des dispositifs QHSE\n\nManagement du pôle QHSE\n• Organiser et piloter l'activité du pôle\n\n• Définir les priorités et répartir les responsabilités\n\n• Manager les collaborateurs et développer leurs compétences et leur autonomie\n\n• Assurer la cohérence et la complémentarité des différents domaines du pôle\n\nAccompagnement et représentation\n• Conseiller la Direction et les responsables opérationnels\n\n• Accompagner les pilotes de processus dans la maîtrise de leurs enjeux QHSE\n\n• Représenter l'entreprise auprès des organismes, autorités et parties prenantes relevant de son domaine\n\n• Développer une culture QHSE partagée dans l'entreprise\n\nExpérience :\nVous justifiez de 5 ans d’expérience minimum sur un poste similaire dans l’industrie médicale, pharmaceutique ou technologique, avec une expertise avérée en management de la qualité et en conformité réglementaire.\nFormation :\nVous bénéficiez d'une formation Bac +5 ou équivalent en sciences de l’ingénieur ou QHSE.\nQualification :\nCompétences techniques\n• Connaissances approfondies des normes de Management de la Qualité et de l’Environnement : ISO 13485, ISO 9001, 21 CFR 820 (USA) et du règlement européen 2017/745\n\n• Connaissances générales des référentiels qualité : audit (ISO 19011), gestion des risques (ISO 14971), ISO 14001 et 45001…\n\n• Solide culture QHSE\n\n• Maîtrise des outils et méthodes de résolution de problèmes et d’amélioration continue.\n\n• Bonne compréhension des processus industriels et opérationnels.\n\n• Connaissances générales du fonctionnement des dispositifs à rayon X\n\n• Maîtrise de l'anglais professionnel.\n\n• Bonnes connaissances de l'ERP\n\n• Compétences managériales confirmées\n\nCompétences comportementales\n• Forte orientation terrain et résultats.\n\n• Capacité d’écoute d’analyse et de synthèse.\n\n• Leadership d’influence et posture de partenaire des opérationnels.\n\n• Esprit critique, pragmatisme et pédagogie.\n\n• Capacité à fédérer durablement autour de l’amélioration continue.\n\nDéroulement des entretiens\n• Etude de votre CV - la Lettre de motivation est facultative\n\n• Entretien téléphonique (ou via teams) pour en savoir plus sur vous et en dire plus sur nous\n\n• Entretien avec le Directeur des Opérations et membres de l’équipe, visite du site\n\n• Entretien pour rencontrer la DRH",
-   "liens": [
-    {
-     "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/responsable-qhse-en-secteur-industriel-f-h-at-dms-imaging-dms-group-4499353980"
-    }
-   ],
-   "premiere_vue": "2026-12-09",
-   "derniere_vue": "2026-12-12",
-   "agro": false,
-   "lat": 43.7137,
-   "lon": 4.1708,
-   "commune": "Gallargues-le-Montueux"
-  },
-  {
    "id": "3bf6f53fde4f",
    "titre": "Technicien Production Contrôle Qualité - Région Sud Est (H/F)",
    "entreprise": "Curium Pharma",
@@ -212,6 +212,29 @@
    "lat": 43.8322,
    "lon": 4.3429,
    "commune": "Nîmes"
+  },
+  {
+   "id": "c71d50e94de4",
+   "titre": "Responsable QHSE en secteur industriel (F/H)",
+   "entreprise": "DMS Imaging | DMS Group",
+   "lieu": "Gallargues-le-Montueux",
+   "contrat": "",
+   "salaire": "",
+   "date_pub": "2026-12-09",
+   "extrait": "",
+   "description": "Le rôle\nAPELEM / DMS Group recrute un(e) Responsable QHSE , rattaché(e) directement au Directeur des Opérations .\nUn poste clé au cœur des opérations , avec une forte proximité terrain et un impact direct sur la performance , dans un environnement industriel exigeant et engagé dans une démarche de progrès durable.\nVotre rôle\nLe Responsable QHSE définit, pilote et fait évoluer la politique et le système de management QHSE afin de garantir la conformité des produits, des processus et des activités de l'entreprise aux exigences applicables et de contribuer durablement à sa performance.\nIl assure le management et développe le pôle QHSE, structure les démarches de maîtrise des risques et d'amélioration continue et accompagne les métiers dans le développement de processus robustes et performants.\nIl conseille et alerte la Direction sur les enjeux, risques et opportunités QHSE et représente l'entreprise auprès des organismes et autorités relevant de son domaine.\nVos missions :\nPilotage du système QHSE\n• Définir et déployer les orientations QHSE en cohérence avec les objectifs de l'entreprise\n\n• Garantir la conformité et l'efficacité du système de management\n\n• Piloter les certifications, audits et inspections\n\n• Organiser l'évaluation de la performance QHSE et proposer les évolutions nécessaires\n\nMaîtrise des risques et conformité\n• Garantir l'identification et la maîtrise des risques QHSE\n\n• Assurer la veille et la prise en compte des exigences applicables\n\n• Arbitrer les situations présentant des enjeux significatifs de conformité ou de sécurité\n\n• Exercer un rôle d'alerte auprès de la Direction\n\nPerformance et amélioration continue\n• Exploiter les données, événements et retours d'expérience pour définir les priorités d'amélioration\n\n• Piloter les démarches d'amélioration à enjeux significatifs\n\n• Promouvoir la résolution structurée des problèmes et la maîtrise des causes racines\n\n• Évaluer l'efficacité des dispositifs QHSE\n\nManagement du pôle QHSE\n• Organiser et piloter l'activité du pôle\n\n• Définir les priorités et répartir les responsabilités\n\n• Manager les collaborateurs et développer leurs compétences et leur autonomie\n\n• Assurer la cohérence et la complémentarité des différents domaines du pôle\n\nAccompagnement et représentation\n• Conseiller la Direction et les responsables opérationnels\n\n• Accompagner les pilotes de processus dans la maîtrise de leurs enjeux QHSE\n\n• Représenter l'entreprise auprès des organismes, autorités et parties prenantes relevant de son domaine\n\n• Développer une culture QHSE partagée dans l'entreprise\n\nExpérience :\nVous justifiez de 5 ans d’expérience minimum sur un poste similaire dans l’industrie médicale, pharmaceutique ou technologique, avec une expertise avérée en management de la qualité et en conformité réglementaire.\nFormation :\nVous bénéficiez d'une formation Bac +5 ou équivalent en sciences de l’ingénieur ou QHSE.\nQualification :\nCompétences techniques\n• Connaissances approfondies des normes de Management de la Qualité et de l’Environnement : ISO 13485, ISO 9001, 21 CFR 820 (USA) et du règlement européen 2017/745\n\n• Connaissances générales des référentiels qualité : audit (ISO 19011), gestion des risques (ISO 14971), ISO 14001 et 45001…\n\n• Solide culture QHSE\n\n• Maîtrise des outils et méthodes de résolution de problèmes et d’amélioration continue.\n\n• Bonne compréhension des processus industriels et opérationnels.\n\n• Connaissances générales du fonctionnement des dispositifs à rayon X\n\n• Maîtrise de l'anglais professionnel.\n\n• Bonnes connaissances de l'ERP\n\n• Compétences managériales confirmées\n\nCompétences comportementales\n• Forte orientation terrain et résultats.\n\n• Capacité d’écoute d’analyse et de synthèse.\n\n• Leadership d’influence et posture de partenaire des opérationnels.\n\n• Esprit critique, pragmatisme et pédagogie.\n\n• Capacité à fédérer durablement autour de l’amélioration continue.\n\nDéroulement des entretiens\n• Etude de votre CV - la Lettre de motivation est facultative\n\n• Entretien téléphonique (ou via teams) pour en savoir plus sur vous et en dire plus sur nous\n\n• Entretien avec le Directeur des Opérations et membres de l’équipe, visite du site\n\n• Entretien pour rencontrer la DRH",
+   "liens": [
+    {
+     "source": "LinkedIn",
+     "url": "https://fr.linkedin.com/jobs/view/responsable-qhse-en-secteur-industriel-f-h-at-dms-imaging-dms-group-4499353980"
+    }
+   ],
+   "premiere_vue": "2026-12-09",
+   "derniere_vue": "2026-12-12",
+   "agro": false,
+   "lat": 43.7137,
+   "lon": 4.1708,
+   "commune": "Gallargues-le-Montueux"
   },
   {
    "id": "f28462b0cca8",
@@ -536,6 +559,29 @@
    "commune": "Saint-Félix-de-Lodez"
   },
   {
+   "id": "b60fd06f3acf",
+   "titre": "Technicien(ne) laboratoire - analyses chimie des eaux (H/F)",
+   "entreprise": "",
+   "lieu": "30 - Générac",
+   "contrat": "CDI",
+   "salaire": "",
+   "date_pub": "2026-12-02",
+   "extrait": "Dans le cadre de son développement, le laboratoire CERECO SUD (accrédité COFRAC) spécialiste des analyses environnementales et agroalimentaires recherche un(e) Technicien(ne) de laboratoire - analyses physico-chimiques environnementales. Rattaché(e) à la Responsable Technique, vos principales responsabilités consisteront à : - Préparer les échantillons et réaliser des analyses dans les différentes",
+   "description": "Dans le cadre de son développement, le laboratoire CERECO SUD (accrédité COFRAC) spécialiste des analyses environnementales et agroalimentaires recherche un(e) Technicien(ne) de laboratoire - analyses physico-chimiques environnementales.\n\nRattaché(e) à la Responsable Technique, vos principales responsabilités consisteront à :\n\n- Préparer les échantillons et réaliser des analyses dans les différentes matrices des eaux (eaux de process , eaux de ressource , eaux de distribution ,eaux de rejets industriels...).\n\n- Collecter les résultats d'analyse et vérifier les données.\n\n- Appliquer les règles d'hygiène, de sécurité et de qualité laboratoire ISO 17025 .\n\n- Participer à la maintenance des appareils de mesures et à la mise en application du système qualité.\n\nVous êtes titulaire d'un Bac + 2/3 en chimie analytique avec idéalement 1 à 2 ans d'expérience dans les secteurs des laboratoires. Vous maîtrisez l'outil informatique (World et Excel).\n\nLocalisation : Garons\n\nDémarrage souhaité : dès que possible\n\nRémunération : selon profil et expérience\n\nAvantages :\n* RTT\n\nLieu du poste : En présentiel",
+   "liens": [
+    {
+     "source": "France Travail",
+     "url": "https://candidat.francetravail.fr/offres/recherche/detail/9741782"
+    }
+   ],
+   "premiere_vue": "2026-12-02",
+   "derniere_vue": "2026-12-12",
+   "agro": false,
+   "lat": 43.719,
+   "lon": 4.3587,
+   "commune": "Générac"
+  },
+  {
    "id": "7982969750ee",
    "titre": "CHARGE QHSE (H/F)",
    "entreprise": "ECM Technologies - Fours Industriels",
@@ -557,29 +603,6 @@
    "lat": 43.6905,
    "lon": 3.9853,
    "commune": "Castries"
-  },
-  {
-   "id": "b60fd06f3acf",
-   "titre": "Technicien(ne) laboratoire - analyses chimie des eaux H/F",
-   "entreprise": "",
-   "lieu": "30 - Garons",
-   "contrat": "CDD - 6 Mois",
-   "salaire": "",
-   "date_pub": "2026-12-02",
-   "extrait": "Dans le cadre de son développement, le laboratoire CERECO SUD (accrédité COFRAC) spécialiste des analyses environnementales et agroalimentaires recherche un(e) Technicien(ne) de laboratoire - analyses physico-chimiques environnementales. Rattaché(e) à la Responsable Technique, vos principales responsabilités consisteront à : - Préparer les échantillons et réaliser des analyses dans les différentes",
-   "description": "Dans le cadre de son développement, le laboratoire CERECO SUD (accrédité COFRAC) spécialiste des analyses environnementales et agroalimentaires recherche un(e) Technicien(ne) de laboratoire - analyses physico-chimiques environnementales.\nRattaché(e) à la Responsable Technique, vos principales responsabilités consisteront à :\n- Préparer les échantillons et réaliser des analyses dans les différentes matrices des eaux (eaux de process , eaux de ressource , eaux de distribution ,eaux de rejets industriels...).\n- Collecter les résultats d'analyse et vérifier les données.\n- Appliquer les règles d'hygiène, de sécurité et de qualité laboratoire ISO 17025 .\n- Participer à la maintenance des appareils de mesures et à la mise en application du système qualité.",
-   "liens": [
-    {
-     "source": "France Travail",
-     "url": "https://candidat.francetravail.fr/offres/recherche/detail/9418909"
-    }
-   ],
-   "premiere_vue": "2026-12-02",
-   "derniere_vue": "2026-12-12",
-   "agro": false,
-   "lat": 43.7706,
-   "lon": 4.4397,
-   "commune": "Garons"
   },
   {
    "id": "e603b88cc1d1",
