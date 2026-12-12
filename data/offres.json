@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-12T03:41+00:00",
+ "maj": "2026-12-12T08:25+00:00",
  "centre": [
   43.5732,
   3.8329
@@ -53,29 +53,6 @@
    "commune": "Montpellier"
   },
   {
-   "id": "5089211e9f6a",
-   "titre": "Technicien(ne) qualité (H/F) CDD",
-   "entreprise": "FORCE SUD",
-   "lieu": "Saint-Thibéry",
-   "contrat": "",
-   "salaire": "",
-   "date_pub": "2026-12-11",
-   "extrait": "",
-   "description": "📢 FORCE SUD RECRUTE !\n\n🌱 Vous êtes passionné(e) par la qualité et le secteur agroalimentaire ? Vous aimez le terrain, le contact avec les producteurs et les produits frais ?\nNous recherchons notre futur(e) Technicien(ne) Qualité (H/F) pour rejoindre nos équipes à Saint-Thibéry (34) !\n\n🍈 Au cœur de notre activité, vous participerez au suivi qualité de nos productions, du champ à la station de conditionnement, sur nos filières melon, pastèque et fraise.\n\nVos principales activités :\n✅ Suivre les procédures et les enregistrements en exploitation et en station,\n✅ Préparer et Passer les audits : GlobalG.A.P., HVE, agriculture biologique, , Label Rouge, IFS Food ainsi que GGP COC et IFS BROKER\n✅ Superviser les agréages en station sur les melons/PASTEQUES/FRAISE Goût du Sud et organiser les tests de dégustation.\n✅ Mettre en œuvre le plan de prélèvement pour les analyses.\n✅ Traiter les réclamations clients et les non-conformités.\n✅ Assurer la traçabilité, les bilans matières et les bilans de fin de saison.\n✅ Participer à la gestion qualité de l' ODG Goût du Sud (Label Rouge melon).\n\n📍 Le poste en quelques mots :\n• CDD de janvier/février à septembre 2027\n• Poste basé à Saint-Thibéry (34)\n• Rémunération : 32 à 37 K€ brut annuel\n• Possibilité d'évolution vers un CDI\n\n🎯 Nous recherchons une personne rigoureuse, autonome, à l'aise sur le terrain et disposant d'une première expérience en qualité agroalimentaire.\nEnvie de rejoindre une équipe engagée au cœur des filières fruits et légumes ?\n📩 N'hésitez pas à nous contacter ou à partager cette offre autour de vous !\n#Recrutement #Emploi #Qualité #Agroalimentaire #FruitsEtLégumes #Melon #Pastèque #Fraise #ForceSud #GoutDuSud",
-   "liens": [
-    {
-     "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/technicien-ne-qualit%C3%A9-h-f-cdd-at-force-sud-4501323956"
-    }
-   ],
-   "premiere_vue": "2026-12-11",
-   "derniere_vue": "2026-12-12",
-   "agro": false,
-   "lat": 43.3931,
-   "lon": 3.3939,
-   "commune": "Saint-Thibéry"
-  },
-  {
    "id": "23866e3f613e",
    "titre": "Assistant(e) qualité et gestion des risques H/F",
    "entreprise": "GROUPE PROSENIORS",
@@ -97,6 +74,29 @@
    "lat": 43.61,
    "lon": 3.8742,
    "commune": "Montpellier"
+  },
+  {
+   "id": "5089211e9f6a",
+   "titre": "Technicien(ne) qualité (H/F) CDD",
+   "entreprise": "FORCE SUD",
+   "lieu": "Saint-Thibéry",
+   "contrat": "",
+   "salaire": "",
+   "date_pub": "2026-12-11",
+   "extrait": "",
+   "description": "📢 FORCE SUD RECRUTE !\n\n🌱 Vous êtes passionné(e) par la qualité et le secteur agroalimentaire ? Vous aimez le terrain, le contact avec les producteurs et les produits frais ?\nNous recherchons notre futur(e) Technicien(ne) Qualité (H/F) pour rejoindre nos équipes à Saint-Thibéry (34) !\n\n🍈 Au cœur de notre activité, vous participerez au suivi qualité de nos productions, du champ à la station de conditionnement, sur nos filières melon, pastèque et fraise.\n\nVos principales activités :\n✅ Suivre les procédures et les enregistrements en exploitation et en station,\n✅ Préparer et Passer les audits : GlobalG.A.P., HVE, agriculture biologique, , Label Rouge, IFS Food ainsi que GGP COC et IFS BROKER\n✅ Superviser les agréages en station sur les melons/PASTEQUES/FRAISE Goût du Sud et organiser les tests de dégustation.\n✅ Mettre en œuvre le plan de prélèvement pour les analyses.\n✅ Traiter les réclamations clients et les non-conformités.\n✅ Assurer la traçabilité, les bilans matières et les bilans de fin de saison.\n✅ Participer à la gestion qualité de l' ODG Goût du Sud (Label Rouge melon).\n\n📍 Le poste en quelques mots :\n• CDD de janvier/février à septembre 2027\n• Poste basé à Saint-Thibéry (34)\n• Rémunération : 32 à 37 K€ brut annuel\n• Possibilité d'évolution vers un CDI\n\n🎯 Nous recherchons une personne rigoureuse, autonome, à l'aise sur le terrain et disposant d'une première expérience en qualité agroalimentaire.\nEnvie de rejoindre une équipe engagée au cœur des filières fruits et légumes ?\n📩 N'hésitez pas à nous contacter ou à partager cette offre autour de vous !\n#Recrutement #Emploi #Qualité #Agroalimentaire #FruitsEtLégumes #Melon #Pastèque #Fraise #ForceSud #GoutDuSud",
+   "liens": [
+    {
+     "source": "LinkedIn",
+     "url": "https://fr.linkedin.com/jobs/view/technicien-ne-qualit%C3%A9-h-f-cdd-at-force-sud-4501323956"
+    }
+   ],
+   "premiere_vue": "2026-12-11",
+   "derniere_vue": "2026-12-12",
+   "agro": false,
+   "lat": 43.3931,
+   "lon": 3.3939,
+   "commune": "Saint-Thibéry"
   },
   {
    "id": "3d4548e578b6",
@@ -168,29 +168,6 @@
    "commune": "Montpellier"
   },
   {
-   "id": "3bf6f53fde4f",
-   "titre": "Technicien Production Contrôle Qualité - Région Sud Est (H/F)",
-   "entreprise": "Curium Pharma",
-   "lieu": "Nîmes",
-   "contrat": "",
-   "salaire": "",
-   "date_pub": "2026-12-09",
-   "extrait": "",
-   "description": "Curium est le leader mondial de la médecine nucléaire, acteur intégré du diagnostic et de la thérapie, présent dans plus de 70 pays et jouant un rôle stratégique dans l’accès des patients à des solutions génériques et innovantes en oncologie, neurologie et cardiologie.\n\nRejoindre Curium, c’est intégrer un acteur industriel en pleine transformation, avec des enjeux scientifiques, opérationnels et technologiques de premier plan.\n\nLa Business Unit CURIUM PET France est spécialisée dans la production et la distribution de radiopharmaceutiques à courte demi-vie pour l’imagerie en oncologie et neurologie. Avec notre réseau de 12 sites en France et plus de 200 collaborateurs, nous garantissons une couverture optimale pour répondre aux besoins des professionnels de santé. Rattaché(e) au Pharmacien Délégué du site, votre rôle au sein de la production quotidienne de doses radiopharmaceutiques sur le terrain est essentiel tout en garantissant le respect des normes pharmaceutiques et réglementaires en place.\n\nVous aurez en charge de :\n\n• Produire des doses radiopharmaceutiques en coordination avec l’équipe.\n• Réaliser le Contrôle Qualité des produits et gérer les matières premières et articles de conditionnement.\n• Assurer les expéditions et l’entretien des équipements.\n• Documenter chaque étape en respectant les procédures qualité.\n• Participer aux inspections et aux audits internes.\n• Contribuer à la formation des nouveaux collaborateurs et aux qualifications du matériel.\n• Soutenir la maintenance courante (selon l’organisation du site).\n\nVous êtes diplômé d’un Bac +2 dans un domaine scientifique ou industriel (production, microbiologie, chimie analytique…).\n\nVous disposez d’une première expérience en production industrielle est requise, idéalement en Contrôle Qualité analytique.\n\nVous avez déjà fait preuve de polyvalence dans un environnement sur site de production précédemment (procédure, traçabilité…).\n\nEn complément, vous disposez des compétences clés suivantes :\n\n• Esprit d’équipe,\n• Flexibilité et autonomie,\n• Réactivité et rigueur,\n• Capacité à gérer les imprévus.\n• Postes basés sur les sites de production de Rennes et Tours.\n• Postes non-cadre, 35h hebdomadaires. Horaires en 2x8, incluant le travail en décalé :\n• Cycle 1 : Horaire du matin,\n• Cycle 2 : Horaire de nuit selon l’organisation d’équipe.",
-   "liens": [
-    {
-     "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/technicien-production-contr%C3%B4le-qualit%C3%A9-r%C3%A9gion-sud-est-h-f-at-curium-pharma-4497963016"
-    }
-   ],
-   "premiere_vue": "2026-12-09",
-   "derniere_vue": "2026-12-12",
-   "agro": false,
-   "lat": 43.8322,
-   "lon": 4.3429,
-   "commune": "Nîmes"
-  },
-  {
    "id": "c71d50e94de4",
    "titre": "Responsable QHSE en secteur industriel (F/H)",
    "entreprise": "DMS Imaging | DMS Group",
@@ -212,6 +189,29 @@
    "lat": 43.7137,
    "lon": 4.1708,
    "commune": "Gallargues-le-Montueux"
+  },
+  {
+   "id": "3bf6f53fde4f",
+   "titre": "Technicien Production Contrôle Qualité - Région Sud Est (H/F)",
+   "entreprise": "Curium Pharma",
+   "lieu": "Nîmes",
+   "contrat": "",
+   "salaire": "",
+   "date_pub": "2026-12-09",
+   "extrait": "",
+   "description": "Curium est le leader mondial de la médecine nucléaire, acteur intégré du diagnostic et de la thérapie, présent dans plus de 70 pays et jouant un rôle stratégique dans l’accès des patients à des solutions génériques et innovantes en oncologie, neurologie et cardiologie.\n\nRejoindre Curium, c’est intégrer un acteur industriel en pleine transformation, avec des enjeux scientifiques, opérationnels et technologiques de premier plan.\n\nLa Business Unit CURIUM PET France est spécialisée dans la production et la distribution de radiopharmaceutiques à courte demi-vie pour l’imagerie en oncologie et neurologie. Avec notre réseau de 12 sites en France et plus de 200 collaborateurs, nous garantissons une couverture optimale pour répondre aux besoins des professionnels de santé. Rattaché(e) au Pharmacien Délégué du site, votre rôle au sein de la production quotidienne de doses radiopharmaceutiques sur le terrain est essentiel tout en garantissant le respect des normes pharmaceutiques et réglementaires en place.\n\nVous aurez en charge de :\n\n• Produire des doses radiopharmaceutiques en coordination avec l’équipe.\n• Réaliser le Contrôle Qualité des produits et gérer les matières premières et articles de conditionnement.\n• Assurer les expéditions et l’entretien des équipements.\n• Documenter chaque étape en respectant les procédures qualité.\n• Participer aux inspections et aux audits internes.\n• Contribuer à la formation des nouveaux collaborateurs et aux qualifications du matériel.\n• Soutenir la maintenance courante (selon l’organisation du site).\n\nVous êtes diplômé d’un Bac +2 dans un domaine scientifique ou industriel (production, microbiologie, chimie analytique…).\n\nVous disposez d’une première expérience en production industrielle est requise, idéalement en Contrôle Qualité analytique.\n\nVous avez déjà fait preuve de polyvalence dans un environnement sur site de production précédemment (procédure, traçabilité…).\n\nEn complément, vous disposez des compétences clés suivantes :\n\n• Esprit d’équipe,\n• Flexibilité et autonomie,\n• Réactivité et rigueur,\n• Capacité à gérer les imprévus.\n• Postes basés sur les sites de production de Rennes et Tours.\n• Postes non-cadre, 35h hebdomadaires. Horaires en 2x8, incluant le travail en décalé :\n• Cycle 1 : Horaire du matin,\n• Cycle 2 : Horaire de nuit selon l’organisation d’équipe.",
+   "liens": [
+    {
+     "source": "LinkedIn",
+     "url": "https://fr.linkedin.com/jobs/view/technicien-production-contr%C3%B4le-qualit%C3%A9-r%C3%A9gion-sud-est-h-f-at-curium-pharma-4497963016"
+    }
+   ],
+   "premiere_vue": "2026-12-09",
+   "derniere_vue": "2026-12-12",
+   "agro": false,
+   "lat": 43.8322,
+   "lon": 4.3429,
+   "commune": "Nîmes"
   },
   {
    "id": "f28462b0cca8",
@@ -352,6 +352,29 @@
    "commune": "Vergèze"
   },
   {
+   "id": "1ac633935c1f",
+   "titre": "Intership - Software Quality Assurance Engineer M/F",
+   "entreprise": "Sim&Cure",
+   "lieu": "Montpellier",
+   "contrat": "",
+   "salaire": "",
+   "date_pub": "2026-12-04",
+   "extrait": "",
+   "description": "Description\n\nFondée en 2014 et située dans le dynamique écosystème des technologies médicales à Montpellier, en France, Sim&Cure est une start-up numérique axée sur l'amélioration des traitements neurovasculaires des anévrysmes cérébraux avec une suite logicielle propriétaire (dispositif médical de classe IIa avec marquage CE et FDA 510k), qui a déjà été utilisée pour traiter 10000+ patients dans 500+ hôpitaux. Sim&Cure a remporté le prestigieux contexte national i-Lab deux fois en 2014 et 2015, i-Nov en 2020, et I-Demo en 2023. La Start-Up est soutenue par les fonds IT-Translation et Elaia Partners.\n\nMissions\n\nRattaché(e) à l’équipe Qualité Logiciel, vous interviendrez sur les activités suivantes :\n\n• Suivi, implémentation et évolution des tests automatiques (tests fonctionnels, de non-régression, de performance).\n• Maintenance et optimisation des infrastructures de tests.\n• Administration et amélioration de la plateforme d’intégration continue (Jenkins).\n• Gestion et maintenance des environnements de tests (VMWare, Parallels Desktop).\n• Maintenance et développement d’outils d’automatisation à la demande.\n• Participation active aux campagnes de vérification des différentes versions de nos produits.\n• Analyse, suivi et gestion des anomalies en lien avec les équipes de développement.\n\nProfil\n\nProfil recherché\n\n• Formation supérieure en informatique, génie logiciel ou équivalent.\n• Connaissances en programmation Python, de préférence avec le framework SquishQt.\n• Capacité à travailler en équipe dans un environnement technique exigeant.\n• Rigoureux·se, proactif·ve et pouvant faire preuve d'autonomie dans vos tâches, vous montrez de l'intérêt pour le secteur médical.\n\nCompétences techniques\n\n• Outils d’intégration continue : Jenkins.\n• Virtualisation et gestion d’environnements : VMWare, Parallels Desktop.\n• Bon niveau de programmation en Python.\n• Bonnes connaissances de Git\n• Anglais écrit, lu et parlé.\n\nQualités attendues\n\n• Rigueur et sens de la qualité.\n• Esprit d’analyse et de synthèse.\n• Autonomie et proactivité.\n• Bon relationnel et capacité à collaborer avec des équipes pluridisciplinaires.\n\nPostuler",
+   "liens": [
+    {
+     "source": "LinkedIn",
+     "url": "https://fr.linkedin.com/jobs/view/intership-software-quality-assurance-engineer-m-f-at-sim-cure-4496129206"
+    }
+   ],
+   "premiere_vue": "2026-12-02",
+   "derniere_vue": "2026-12-12",
+   "agro": false,
+   "lat": 43.61,
+   "lon": 3.8742,
+   "commune": "Montpellier"
+  },
+  {
    "id": "e983afc0140d",
    "titre": "Employé de production laboratoire alimentaire F/H",
    "entreprise": "Areas France",
@@ -421,29 +444,6 @@
    "commune": "Montpellier"
   },
   {
-   "id": "1ac633935c1f",
-   "titre": "Intership - Software Quality Assurance Engineer M/F",
-   "entreprise": "Sim&Cure",
-   "lieu": "Montpellier",
-   "contrat": "",
-   "salaire": "",
-   "date_pub": "2026-12-04",
-   "extrait": "",
-   "description": "Description\n\nFondée en 2014 et située dans le dynamique écosystème des technologies médicales à Montpellier, en France, Sim&Cure est une start-up numérique axée sur l'amélioration des traitements neurovasculaires des anévrysmes cérébraux avec une suite logicielle propriétaire (dispositif médical de classe IIa avec marquage CE et FDA 510k), qui a déjà été utilisée pour traiter 10000+ patients dans 500+ hôpitaux. Sim&Cure a remporté le prestigieux contexte national i-Lab deux fois en 2014 et 2015, i-Nov en 2020, et I-Demo en 2023. La Start-Up est soutenue par les fonds IT-Translation et Elaia Partners.\n\nMissions\n\nRattaché(e) à l’équipe Qualité Logiciel, vous interviendrez sur les activités suivantes :\n\n• Suivi, implémentation et évolution des tests automatiques (tests fonctionnels, de non-régression, de performance).\n• Maintenance et optimisation des infrastructures de tests.\n• Administration et amélioration de la plateforme d’intégration continue (Jenkins).\n• Gestion et maintenance des environnements de tests (VMWare, Parallels Desktop).\n• Maintenance et développement d’outils d’automatisation à la demande.\n• Participation active aux campagnes de vérification des différentes versions de nos produits.\n• Analyse, suivi et gestion des anomalies en lien avec les équipes de développement.\n\nProfil\n\nProfil recherché\n\n• Formation supérieure en informatique, génie logiciel ou équivalent.\n• Connaissances en programmation Python, de préférence avec le framework SquishQt.\n• Capacité à travailler en équipe dans un environnement technique exigeant.\n• Rigoureux·se, proactif·ve et pouvant faire preuve d'autonomie dans vos tâches, vous montrez de l'intérêt pour le secteur médical.\n\nCompétences techniques\n\n• Outils d’intégration continue : Jenkins.\n• Virtualisation et gestion d’environnements : VMWare, Parallels Desktop.\n• Bon niveau de programmation en Python.\n• Bonnes connaissances de Git\n• Anglais écrit, lu et parlé.\n\nQualités attendues\n\n• Rigueur et sens de la qualité.\n• Esprit d’analyse et de synthèse.\n• Autonomie et proactivité.\n• Bon relationnel et capacité à collaborer avec des équipes pluridisciplinaires.\n\nPostuler",
-   "liens": [
-    {
-     "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/intership-software-quality-assurance-engineer-m-f-at-sim-cure-4496129206"
-    }
-   ],
-   "premiere_vue": "2026-12-02",
-   "derniere_vue": "2026-12-11",
-   "agro": false,
-   "lat": 43.61,
-   "lon": 3.8742,
-   "commune": "Montpellier"
-  },
-  {
    "id": "debfbb5b43c0",
    "titre": "Global Quality and Food Safety Specialist H/F/X",
    "entreprise": "Mars",
@@ -467,29 +467,6 @@
    "commune": "Montpellier"
   },
   {
-   "id": "8b966e84e61a",
-   "titre": "Global Quality and Food Safety Specialist H/F/X",
-   "entreprise": "Mars",
-   "lieu": "Nîmes",
-   "contrat": "",
-   "salaire": "",
-   "date_pub": "2026-12-03",
-   "extrait": "",
-   "description": "Job Description\n\nGlobal Quality and Food Safety Specialist (H/F/X)\n\nLocation: Aimargues (near Montpellier)\n\nType of contract: Permanent (CDI)\n\nJoin Royal Canin as a Global Quality and Food Safety ! Drive excellence in distribution quality and traceability across our global network. In this role, you’ll lead compliance initiatives, standardize processes, and enhance end-to-end traceability capabilities—ensuring our products meet the highest standards from plant to pet.\n\nWhat are we looking for?\n\n• B.S. or M.S. in Food Science, Quality, or Supply Chain.\n• 5-10 years of experience in Quality and Food Safety Management or Supply Chain, with strong knowledge of distribution quality and traceability standards.\n• Familiarity with ISO 9001, ISO 22000/FSSC, or BRC Storage & Distribution standards.\n• Proficiency in IT systems such as WMS, Agnostic, and SAP.\n• Excellent communication skills (oral and written).\n• Proven ability to lead and influence across regions and functions.\n• Strong understanding of business processes, systems, and change management.\n• Excellent networking skills and ability to deliver projects through others remotely.\n\nWhat will be your key responsibilities?\n\n• Act as the global Quality &Food Safety Specialist for standards and procedures related to Distribution Quality Management, Traceability, Hold & Release, and Product Disposal.\n• Lead global compliance roadmaps for these standards across the distribution network and manufacturing sites where applicable.\n• Ensure calibration and efficiency of gap assessments and define concession needs.\n• Facilitate the RC QiD/QiM Community of Practice (COP), driving collaboration, knowledge sharing, training, and continuous improvement.\n• Provide functional expertise in market traceability IT systems (e.g., Agnostic Corp system) and support global deployment.\n• Offer technical guidance for risk assessments, development, evaluation, and validation of new requirements and capabilities.\n• Serve as the key liaison with Petcare and corporate teams on distribution quality and traceability matters.\n• Maintain regular communication with VCO and R&D/QFS leadership teams and manage escalations when necessary.\n\nWhat can you expect from Mars?\n\n• You will work in a unique campus, which gathers more than 800 Associates working for: the international HQ, the French subsidiary, two laboratories, a kennel and a cattery with more than 200 cats & dogs, and finally the most important factory of the Royal Canin group.\n• Flexible working opportunities.\n• Join a purpose driven company, where we’re striving to build the world we want tomorrow, today.\n• Best-in-class learning and development support from day one, including access to our in-house Mars University.\n\n#mars #royalcanin #bettertogether",
-   "liens": [
-    {
-     "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/global-quality-and-food-safety-specialist-h-f-x-at-mars-4454463487"
-    }
-   ],
-   "premiere_vue": "2026-12-03",
-   "derniere_vue": "2026-12-12",
-   "agro": true,
-   "lat": 43.8322,
-   "lon": 4.3429,
-   "commune": "Nîmes"
-  },
-  {
    "id": "910443fb37e3",
    "titre": "Global Quality and Food Safety Specialist H/F/X",
    "entreprise": "Mars",
@@ -511,6 +488,29 @@
    "lat": 43.6667,
    "lon": 4.201,
    "commune": "Aimargues"
+  },
+  {
+   "id": "8b966e84e61a",
+   "titre": "Global Quality and Food Safety Specialist H/F/X",
+   "entreprise": "Mars",
+   "lieu": "Nîmes",
+   "contrat": "",
+   "salaire": "",
+   "date_pub": "2026-12-03",
+   "extrait": "",
+   "description": "Job Description\n\nGlobal Quality and Food Safety Specialist (H/F/X)\n\nLocation: Aimargues (near Montpellier)\n\nType of contract: Permanent (CDI)\n\nJoin Royal Canin as a Global Quality and Food Safety ! Drive excellence in distribution quality and traceability across our global network. In this role, you’ll lead compliance initiatives, standardize processes, and enhance end-to-end traceability capabilities—ensuring our products meet the highest standards from plant to pet.\n\nWhat are we looking for?\n\n• B.S. or M.S. in Food Science, Quality, or Supply Chain.\n• 5-10 years of experience in Quality and Food Safety Management or Supply Chain, with strong knowledge of distribution quality and traceability standards.\n• Familiarity with ISO 9001, ISO 22000/FSSC, or BRC Storage & Distribution standards.\n• Proficiency in IT systems such as WMS, Agnostic, and SAP.\n• Excellent communication skills (oral and written).\n• Proven ability to lead and influence across regions and functions.\n• Strong understanding of business processes, systems, and change management.\n• Excellent networking skills and ability to deliver projects through others remotely.\n\nWhat will be your key responsibilities?\n\n• Act as the global Quality &Food Safety Specialist for standards and procedures related to Distribution Quality Management, Traceability, Hold & Release, and Product Disposal.\n• Lead global compliance roadmaps for these standards across the distribution network and manufacturing sites where applicable.\n• Ensure calibration and efficiency of gap assessments and define concession needs.\n• Facilitate the RC QiD/QiM Community of Practice (COP), driving collaboration, knowledge sharing, training, and continuous improvement.\n• Provide functional expertise in market traceability IT systems (e.g., Agnostic Corp system) and support global deployment.\n• Offer technical guidance for risk assessments, development, evaluation, and validation of new requirements and capabilities.\n• Serve as the key liaison with Petcare and corporate teams on distribution quality and traceability matters.\n• Maintain regular communication with VCO and R&D/QFS leadership teams and manage escalations when necessary.\n\nWhat can you expect from Mars?\n\n• You will work in a unique campus, which gathers more than 800 Associates working for: the international HQ, the French subsidiary, two laboratories, a kennel and a cattery with more than 200 cats & dogs, and finally the most important factory of the Royal Canin group.\n• Flexible working opportunities.\n• Join a purpose driven company, where we’re striving to build the world we want tomorrow, today.\n• Best-in-class learning and development support from day one, including access to our in-house Mars University.\n\n#mars #royalcanin #bettertogether",
+   "liens": [
+    {
+     "source": "LinkedIn",
+     "url": "https://fr.linkedin.com/jobs/view/global-quality-and-food-safety-specialist-h-f-x-at-mars-4454463487"
+    }
+   ],
+   "premiere_vue": "2026-12-03",
+   "derniere_vue": "2026-12-12",
+   "agro": true,
+   "lat": 43.8322,
+   "lon": 4.3429,
+   "commune": "Nîmes"
   },
   {
    "id": "1294806d97b8",
@@ -759,7 +759,7 @@
     }
    ],
    "premiere_vue": "2026-11-29",
-   "derniere_vue": "2026-12-11",
+   "derniere_vue": "2026-12-12",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -835,29 +835,6 @@
    "commune": "Béziers"
   },
   {
-   "id": "d9dc886f3358",
-   "titre": "Aide de Laboratoire - Laboratoire Contaminants",
-   "entreprise": "Eurofins",
-   "lieu": "Vergèze",
-   "contrat": "",
-   "salaire": "",
-   "date_pub": "2026-11-25",
-   "extrait": "",
-   "description": "Description de l'entreprise\n\nAvec plus de 55 000 collaborateurs dans 50 pays, Eurofins fournit des prestations d'analyses aux industries pharmaceutiques, alimentaires et dans le domaine de l'environnement. A la pointe des derniers développements en biotechnologies, en très forte croissance et leader dans son domaine d'activité, Eurofins est une société dynamique et ambitieuse avec la vision de devenir le leader mondial du marché de la bio-analyse.\n\nDescription du poste\n\nBasé(e) à Vergèze (Gard), vous renforcerez notre équipe dans l'unité Pesticides pour l'analyse des fruits et légumes.\n\nSous la responsabilité du responsable de laboratoire, l'aide de laboratoire :\n\n• Assure l'homogénéisation et le broyage des échantillons de fruits et légumes\n• Gère l'expédition des échantillons en sous traitance\n• Respecte et applique le système de management de la qualité\n\nAu sein d'une petite structure en pleine expansion, vous faites preuve de polyvalence et d'esprit d'initiatives. Organisé(e), autonome et rigoureux (se), vous souhaitez mettre votre professionnalisme et vos aptitudes au service d'un groupe moderne en développement rapide\n\nQualifications\n\nVous êtes titulaire d'un BAC ou expérience équivalente,\n\nInformations complémentaires\n\nContrat en CDD à 50 % du 1 juillet jusqu'au 28 août sur 5 jours semaine (de 11H30 à 15H environ)",
-   "liens": [
-    {
-     "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/aide-de-laboratoire-laboratoire-contaminants-at-eurofins-4494668785"
-    }
-   ],
-   "premiere_vue": "2026-11-25",
-   "derniere_vue": "2026-12-12",
-   "agro": false,
-   "lat": 43.7341,
-   "lon": 4.2332,
-   "commune": "Vergèze"
-  },
-  {
    "id": "b563f9b370d7",
    "titre": "stage 6 mois assurance qualité conditionnement clinique",
    "entreprise": "Sanofi",
@@ -879,6 +856,29 @@
    "lat": 43.61,
    "lon": 3.8742,
    "commune": "Montpellier"
+  },
+  {
+   "id": "d9dc886f3358",
+   "titre": "Aide de Laboratoire - Laboratoire Contaminants",
+   "entreprise": "Eurofins",
+   "lieu": "Vergèze",
+   "contrat": "",
+   "salaire": "",
+   "date_pub": "2026-11-25",
+   "extrait": "",
+   "description": "Description de l'entreprise\n\nAvec plus de 55 000 collaborateurs dans 50 pays, Eurofins fournit des prestations d'analyses aux industries pharmaceutiques, alimentaires et dans le domaine de l'environnement. A la pointe des derniers développements en biotechnologies, en très forte croissance et leader dans son domaine d'activité, Eurofins est une société dynamique et ambitieuse avec la vision de devenir le leader mondial du marché de la bio-analyse.\n\nDescription du poste\n\nBasé(e) à Vergèze (Gard), vous renforcerez notre équipe dans l'unité Pesticides pour l'analyse des fruits et légumes.\n\nSous la responsabilité du responsable de laboratoire, l'aide de laboratoire :\n\n• Assure l'homogénéisation et le broyage des échantillons de fruits et légumes\n• Gère l'expédition des échantillons en sous traitance\n• Respecte et applique le système de management de la qualité\n\nAu sein d'une petite structure en pleine expansion, vous faites preuve de polyvalence et d'esprit d'initiatives. Organisé(e), autonome et rigoureux (se), vous souhaitez mettre votre professionnalisme et vos aptitudes au service d'un groupe moderne en développement rapide\n\nQualifications\n\nVous êtes titulaire d'un BAC ou expérience équivalente,\n\nInformations complémentaires\n\nContrat en CDD à 50 % du 1 juillet jusqu'au 28 août sur 5 jours semaine (de 11H30 à 15H environ)",
+   "liens": [
+    {
+     "source": "LinkedIn",
+     "url": "https://fr.linkedin.com/jobs/view/aide-de-laboratoire-laboratoire-contaminants-at-eurofins-4494668785"
+    }
+   ],
+   "premiere_vue": "2026-11-25",
+   "derniere_vue": "2026-12-12",
+   "agro": false,
+   "lat": 43.7341,
+   "lon": 4.2332,
+   "commune": "Vergèze"
   },
   {
    "id": "e8135e47a49c",
