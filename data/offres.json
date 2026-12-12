@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-11T22:19+00:00",
+ "maj": "2026-12-12T03:41+00:00",
  "centre": [
   43.5732,
   3.8329
@@ -23,7 +23,7 @@
     }
    ],
    "premiere_vue": "2026-12-11",
-   "derniere_vue": "2026-12-11",
+   "derniere_vue": "2026-12-12",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -46,7 +46,7 @@
     }
    ],
    "premiere_vue": "2026-12-11",
-   "derniere_vue": "2026-12-11",
+   "derniere_vue": "2026-12-12",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -69,11 +69,34 @@
     }
    ],
    "premiere_vue": "2026-12-11",
-   "derniere_vue": "2026-12-11",
+   "derniere_vue": "2026-12-12",
    "agro": false,
    "lat": 43.3931,
    "lon": 3.3939,
    "commune": "Saint-Thibéry"
+  },
+  {
+   "id": "23866e3f613e",
+   "titre": "Assistant(e) qualité et gestion des risques H/F",
+   "entreprise": "GROUPE PROSENIORS",
+   "lieu": "Montpellier",
+   "contrat": "",
+   "salaire": "",
+   "date_pub": "2026-12-11",
+   "extrait": "",
+   "description": "Mission\n\nLe Groupe PROSENIORS est une entreprise spécialisée dans le maintien à domicile des personnes âgées et/ou en situation de handicap. Fondée en 2008, l’entreprise n’a eu de cesse de grandir et compte aujourd’hui 2500 salariés répartis dans une quarantaine d’agences et dans plus de 30 communes.\n\nRejoindre le Groupe PROSENIORS , c'est rejoindre une entreprise : Ambitieuse, Engagée et Humaine.\n\nSous la responsabilité de la Responsable qualité et gestion des risques du Groupe, vous assurez le support administratif, documentaire et opérationnel de la démarche qualité et gestion des risques, fiabilisez les données de pilotage et facilitez la coordination entre la direction qualité et les agences.\n\nGestion Documentaire\n\nVos missions principales seront :\n\n• Mettre en œuvre le projet de refonte de la base documentaire institutionnelle : Administrer la GED (indexation, classement, diffusion, archivage et suivi des versions), Mettre en forme les procédures, formulaires, comptes rendus, supports et organisations.\n• Apporter un appui documentaire aux évaluations HAS et aux audits internes ;\n• Participer à la rédaction des procédures spécifiques à la démarche qualité et gestion des risques.\n\nIndicateurs Qualité Et Gestion Des Risques\n\n• Assurer, en lien avec les agences, un suivi hebdomadaire des événements indésirables (EIG, EI) ;\n• Assurer un suivi de la traçabilité et du suivi des actions liées aux remontées terrains, en lien avec les agences ;\n• Mettre à jour les tableaux de bord des indicateurs trimestriels (EIG, EI, réclamations, indicateurs qualité, HAS, …) ;\n• Actualiser et suivre les bilans annuels de la qualité et gestion des risques ;\n• Réaliser les déclarations NOVA (indicateurs de performance).\n\nEnquêtes De Satisfaction\n\n• Assurer la mise en place des enquêtes annuelles de satisfaction (Satisfaction clients et QVCT)\n• Communiquer et suivre les résultats avec les agences\n\nAnimation Et Communication Qualité\n\n• Animation et pilotage de l’outil Qualité « Qualineo » (formation et accompagnement des équipes, veille règlementaire, …) ;\n• Assurer des formations qualité des nouveaux arrivants ;\n• Contribuer aux actions de communication du service qualité : créer les supports de sensibilisation, flash qualité, lettre d’information... ;\n• Participer aux audits qualité ;\n• En lien avec le chargé de missions, contribuer au suivi des évaluations HAS et des plans d’actions.\n\nPourquoi nous rejoindre ?\n\n• Une équipe bienveillante et accessible.\n• Un environnement de travail simple, direct et sans superflu.\n• Un cadre de travail sain et équilibré.\n\nDes avantages concrets au quotidien :\n\n• Tickets restaurant.\n• Une mutuelle rapide, accessible et très efficace.\n• Prévoyance.\n\nProfil\n\nDe formation supérieure en management de la qualité, gestion des risques ou équivalent, vous justifiez d’une première expérience réussie dans une fonction qualité, de coordination ou de gestion documentaire.\n\nLa connaissance de Qualineo et/ou d’un logiciel métier tel que Ximi constitue un atout apprécié.\n\nVous êtes reconnu pour votre sens de l’organisation, votre méthodologie de travail et votre capacité à gérer efficacement les priorités dans un environnement exigeant.\n\nVous faites preuve d’un bon esprit d’analyse et de synthèse, vous permettant d’identifier les axes d’amélioration et de contribuer activement à la démarche qualité.\n\nVous êtes également reconnu pour votre écoute, votre disponibilité et votre capacité à collaborer avec des interlocuteurs variés.\n\nInfos pratiques\n\nNotre siège social est située à Rueil-Malmaison, en bord de Seine. Parfait pour une petite promenade ou courir pendant la pause déjeuner. Au siège sont réunis les fonctions supports de l'entreprise (Ressources Humaines, Marketing & Communication, Comptabilité, le Services Qualité et le Recouvrement).\n\nMot du recruteur\n\nRejoindre PROSENIORS, c'est choisir une entreprise ambitieuse qui place ses collaborateurs au centre de ses préoccupations.\n\nArnaud CHARRIER\n\nDirecteur des Ressources Humaines",
+   "liens": [
+    {
+     "source": "LinkedIn",
+     "url": "https://fr.linkedin.com/jobs/view/assistant-e-qualit%C3%A9-et-gestion-des-risques-h-f-at-groupe-proseniors-4501561831"
+    }
+   ],
+   "premiere_vue": "2026-12-08",
+   "derniere_vue": "2026-12-12",
+   "agro": false,
+   "lat": 43.61,
+   "lon": 3.8742,
+   "commune": "Montpellier"
   },
   {
    "id": "3d4548e578b6",
@@ -92,7 +115,7 @@
     }
    ],
    "premiere_vue": "2026-12-02",
-   "derniere_vue": "2026-12-11",
+   "derniere_vue": "2026-12-12",
    "agro": false,
    "lat": 43.719,
    "lon": 4.3587,
@@ -115,7 +138,7 @@
     }
    ],
    "premiere_vue": "2026-12-10",
-   "derniere_vue": "2026-12-11",
+   "derniere_vue": "2026-12-12",
    "agro": false,
    "lat": 43.7343,
    "lon": 4.193,
@@ -161,7 +184,7 @@
     }
    ],
    "premiere_vue": "2026-12-09",
-   "derniere_vue": "2026-12-11",
+   "derniere_vue": "2026-12-12",
    "agro": false,
    "lat": 43.8322,
    "lon": 4.3429,
@@ -184,7 +207,7 @@
     }
    ],
    "premiere_vue": "2026-12-09",
-   "derniere_vue": "2026-12-11",
+   "derniere_vue": "2026-12-12",
    "agro": false,
    "lat": 43.7137,
    "lon": 4.1708,
@@ -207,7 +230,7 @@
     }
    ],
    "premiere_vue": "2026-11-25",
-   "derniere_vue": "2026-12-11",
+   "derniere_vue": "2026-12-12",
    "agro": false,
    "lat": 43.3844,
    "lon": 3.6441,
@@ -230,30 +253,7 @@
     }
    ],
    "premiere_vue": "2026-12-08",
-   "derniere_vue": "2026-12-11",
-   "agro": false,
-   "lat": 43.61,
-   "lon": 3.8742,
-   "commune": "Montpellier"
-  },
-  {
-   "id": "23866e3f613e",
-   "titre": "Assistant(e) qualité et gestion des risques H/F",
-   "entreprise": "GROUPE PROSENIORS",
-   "lieu": "Montpellier",
-   "contrat": "",
-   "salaire": "",
-   "date_pub": "2026-12-07",
-   "extrait": "",
-   "description": "Mission\n\nLe Groupe PROSENIORS est une entreprise spécialisée dans le maintien à domicile des personnes âgées et/ou en situation de handicap. Fondée en 2008, l’entreprise n’a eu de cesse de grandir et compte aujourd’hui 2500 salariés répartis dans une quarantaine d’agences et dans plus de 30 communes.\n\nRejoindre le Groupe PROSENIORS , c'est rejoindre une entreprise : Ambitieuse, Engagée et Humaine.\n\nSous la responsabilité de la Responsable qualité et gestion des risques du Groupe, vous assurez le support administratif, documentaire et opérationnel de la démarche qualité et gestion des risques, fiabilisez les données de pilotage et facilitez la coordination entre la direction qualité et les agences.\n\nGestion Documentaire\n\nVos missions principales seront :\n\n• Mettre en œuvre le projet de refonte de la base documentaire institutionnelle : Administrer la GED (indexation, classement, diffusion, archivage et suivi des versions), Mettre en forme les procédures, formulaires, comptes rendus, supports et organisations.\n• Apporter un appui documentaire aux évaluations HAS et aux audits internes ;\n• Participer à la rédaction des procédures spécifiques à la démarche qualité et gestion des risques.\n\nIndicateurs Qualité Et Gestion Des Risques\n\n• Assurer, en lien avec les agences, un suivi hebdomadaire des événements indésirables (EIG, EI) ;\n• Assurer un suivi de la traçabilité et du suivi des actions liées aux remontées terrains, en lien avec les agences ;\n• Mettre à jour les tableaux de bord des indicateurs trimestriels (EIG, EI, réclamations, indicateurs qualité, HAS, …) ;\n• Actualiser et suivre les bilans annuels de la qualité et gestion des risques ;\n• Réaliser les déclarations NOVA (indicateurs de performance).\n\nEnquêtes De Satisfaction\n\n• Assurer la mise en place des enquêtes annuelles de satisfaction (Satisfaction clients et QVCT)\n• Communiquer et suivre les résultats avec les agences\n\nAnimation Et Communication Qualité\n\n• Animation et pilotage de l’outil Qualité « Qualineo » (formation et accompagnement des équipes, veille règlementaire, …) ;\n• Assurer des formations qualité des nouveaux arrivants ;\n• Contribuer aux actions de communication du service qualité : créer les supports de sensibilisation, flash qualité, lettre d’information... ;\n• Participer aux audits qualité ;\n• En lien avec le chargé de missions, contribuer au suivi des évaluations HAS et des plans d’actions.\n\nPourquoi nous rejoindre ?\n\n• Une équipe bienveillante et accessible.\n• Un environnement de travail simple, direct et sans superflu.\n• Un cadre de travail sain et équilibré.\n\nDes avantages concrets au quotidien :\n\n• Tickets restaurant.\n• Une mutuelle rapide, accessible et très efficace.\n• Prévoyance.\n\nProfil\n\nDe formation supérieure en management de la qualité, gestion des risques ou équivalent, vous justifiez d’une première expérience réussie dans une fonction qualité, de coordination ou de gestion documentaire.\n\nLa connaissance de Qualineo et/ou d’un logiciel métier tel que Ximi constitue un atout apprécié.\n\nVous êtes reconnu pour votre sens de l’organisation, votre méthodologie de travail et votre capacité à gérer efficacement les priorités dans un environnement exigeant.\n\nVous faites preuve d’un bon esprit d’analyse et de synthèse, vous permettant d’identifier les axes d’amélioration et de contribuer activement à la démarche qualité.\n\nVous êtes également reconnu pour votre écoute, votre disponibilité et votre capacité à collaborer avec des interlocuteurs variés.\n\nInfos pratiques\n\nNotre siège social est située à Rueil-Malmaison, en bord de Seine. Parfait pour une petite promenade ou courir pendant la pause déjeuner. Au siège sont réunis les fonctions supports de l'entreprise (Ressources Humaines, Marketing & Communication, Comptabilité, le Services Qualité et le Recouvrement).\n\nMot du recruteur\n\nRejoindre PROSENIORS, c'est choisir une entreprise ambitieuse qui place ses collaborateurs au centre de ses préoccupations.\n\nArnaud CHARRIER\n\nDirecteur des Ressources Humaines",
-   "liens": [
-    {
-     "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/assistant-e-qualit%C3%A9-et-gestion-des-risques-h-f-at-groupe-proseniors-4499476719"
-    }
-   ],
-   "premiere_vue": "2026-12-08",
-   "derniere_vue": "2026-12-11",
+   "derniere_vue": "2026-12-12",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -352,6 +352,75 @@
    "commune": "Vergèze"
   },
   {
+   "id": "e983afc0140d",
+   "titre": "Employé de production laboratoire alimentaire F/H",
+   "entreprise": "Areas France",
+   "lieu": "Montpellier",
+   "contrat": "",
+   "salaire": "",
+   "date_pub": "2026-12-04",
+   "extrait": "",
+   "description": "Areas est la référence n°1 en France de la restauration de voyage. Présents dans les gares, autoroutes, aéroports et centres de loisirs, nous collaborons avec des enseignes renommées comme McDonald's, Starbucks, Paul, Maison Pradier et bien d'autres. Rejoindre notre groupe, c'est accéder à plus de 90 enseignes réparties dans 600 points de vente en France, tout en intégrant un acteur international présent dans 11 pays.\n\nAu menu... des missions qui mêlent esprit d'équipe et qualités\n\n- La préparation d'une gamme diversifiée de produits, allant des viennoiseries, aux pains et sandwichs appétissants. En plus de cela, vous maintiendrez un laboratoire impeccable grâce à vos compétences de nettoyage.\n- L'approvisionnement en matières premières nécessaires pour la journée, signalant toute pénurie de produits.\n- L'inspection minutieuse des produits utilisés, en garantissant leur conformité et en vérifiant leurs dates de péremption.\n- L'entretien de l'équipement et du matériel, en veillant à ce qu'ils soient toujours impeccables et prêts à l'emploi.\n\nAreas t'apporte sur un plateau\n- Des formations à chaque étape de ton parcours.\n- Des opportunités d'évolution et de mobilité dans toute la France et au sein de différentes enseignes.\n- Un 13ème mois au bout d'un an d'ancienneté versé en 2 fois en mai et novembre au prorata du temps de présence.\n- Des majorations pour les horaires de soirée dès 19h et pour les dimanches travaillés.\n- Une prime de transport annuelle de 200EUR net maximum.\n- Une prime de blanchissage mensuelle selon l'uniforme\n- Une prime liée à l'ancienneté et une prime d'intéressement selon des critères et une clé de déclenchement.\n- Un avantage en repas nature par journée travaillée.\n- De 3 à 10 jours pour enfant malade par an.\n- 2 jours de repos hebdomadaire et horaires continues.\n- Un CSE actif avec des activités sociales type chèques cadeaux\n- Une mutuelle d'entreprise et prévoyance obligatoire.\n\nPour nous rejoindre, l'envie d'apprendre suffit. Dès ton arrivée, tu seras formé à nos métiers et tu pourras même obtenir une certification qualifiante.\n\nLes ingrédients indispensables pour ce poste\n- Convivial\n- Organisé(e)\n- Rigoureux\n\nAu regard de la diversité de nos métiers et de nos enseignes, cette annonce peut correspondre au sein d'AREAS à différents intitulés de postes.\n\nAreas s'engage ...\nDans notre engagement en faveur de l'inclusion et de l'égalité en France, nous accueillons avec bienveillance toutes les candidatures, indépendamment de l'âge, du milieu social, du genre, de l'orientation ou des croyances. Nous favorisons un environnement de travail inclusif, adapté aux personnes en situation de handicap.\n\nAie le goût de l'aventure et rejoins nos 6000 collaborateurs en France !",
+   "liens": [
+    {
+     "source": "LinkedIn",
+     "url": "https://fr.linkedin.com/jobs/view/employ%C3%A9-de-production-laboratoire-alimentaire-f-h-at-areas-france-4497574447"
+    }
+   ],
+   "premiere_vue": "2026-12-04",
+   "derniere_vue": "2026-12-12",
+   "agro": true,
+   "lat": 43.61,
+   "lon": 3.8742,
+   "commune": "Montpellier"
+  },
+  {
+   "id": "f006edf94098",
+   "titre": "Technicien de laboratoire Polyvalent Montpellier F/H",
+   "entreprise": "Eurofins",
+   "lieu": "Montpellier",
+   "contrat": "",
+   "salaire": "",
+   "date_pub": "2026-12-04",
+   "extrait": "",
+   "description": "Description de l'entreprise\n\nLe Groupe EUROFINS (7,296 milliards d’euros de chiffre d’affaires en 2025 et figurant parmi les valeurs les plus performantes d’Europe depuis 20 ans, avec plus de 950 laboratoires répartis dans 59 pays et 65 000 collaborateurs) est l’un des leaders mondiaux sur le marché des services bio-analytiques. La division ‘‘Clinical Diagnostics’’ d’EUROFINS contribue au bien-être et à la santé de tous en fournissant à ses clients des services d'analyse et de conseil de haute qualité.\n\nDans un contexte marqué par l’accélération de notre développement dans la région du Languedoc Roussillon, nous recherchons un(e) Technicien(ne) de laboratoire polyvalent(e) pour notre plateau technique situé à Montpellier .\n\nDans une organisation en mode start-up, vous ferez partie d’une nouvelle équipe dans des locaux neufs.\n\nDynamisme, organisation, travail en équipe et polyvalence sont les maîtres mots pour vous lancer dans l’aventure et pour accompagner nos patients dans leur parcours de soins.\n\nAu cœur de l’action, vous rejoignez une structure en plein essor et une équipe dynamique. Prêt à relever le défi ?\n\nDescription du poste\n\nNous recherchons dans le cadre d'un CDI à temps plein un(e) Technicien(ne) de laboratoire Polyvalent(e) au sein de notre laboratoire à partir de février 2027\n\nMissions\n\n• Pilotage de la phase analytique : avec la réalisation et la validation technique des analyses automatisées (biochimie, sérologie, hémostase, hématologie, électrophorèses…), ainsi que la réception et préparation des prélèvements de microbiologie (lecture microscopique des examens directs, mise en culture).\n• Participation à la démarche qualité : Contribuer à la mise en œuvre et à l'amélioration continue du système qualité du laboratoire.\n• Gestion du stock de consommables : Commander, réceptionner et vérifier les stocks.\n• Tri des échantillons : Centrifuger, décanter et coliser les échantillons\n• Prélèvements : Réaliser des prélèvements sanguins au sein du laboratoire, en respectant les protocoles en vigueur et en assurant une prise en charge bienveillante et sécurisée des patients.\n• Accueil : assurer un accueil chaleureux, informer les patients sur le déroulement des prélèvements et répondre à leurs questions.\n• Administratif : Réaliser l'enregistrement et le suivi des dossiers patients.\n• Participation à la phase pré-analytique : en assurant le fonctionnement/ la maintenance des automates, la réception et la préparation des échantillons.\n• Entretien : Préparer et maintenir en bon état les salles de prélèvements.\n• Délai : Information des patients sur le délai de rendu des résultats.\n\nEurofins est engagé dans une politique en faveur de l'insertion des travailleurs handicapés. Une adaptation au poste selon les profils sera étudiée.\n\nQualifications\n\nPrérequis indispensables :\n\n• Être titulaire d’un diplôme de technicien de laboratoire de biologie médicale\n• Obtention du Certificat de Capacité à Effectuer des Prélèvements Sanguins (CCEPS)\n• Numéro RPPS obligatoire.\n\nVous avez idéalement une expérience en laboratoire d’analyses médicales et une connaissance des logiciels de gestion de laboratoire. Toutefois, les débutants sont également les bienvenus : une formation est prévue à l'embauche.\n\nQualités Requises\n\n• Rigueur et sens de l'organisation\n• Esprit d'équipe et bon relationnel\n• Capacité à travailler avec précision et autonomie\n• Sens du service rendu aux patients et du respect des procédures\n\nInformations complémentaires\n\nConditions Salariales\n\nRémunération : selon profil\n\nTemps de travail annualisé.\n\nPoste à pourvoir : à partir de février 2027\n\nHoraires\n\n• 35 heures hebdomadaires en moyenne (annualisation), avec des horaires variables selon les horaires d’ouvertures et de fermeture du laboratoire.\n\nAvantages\n\n• Mobilité verte : 10 € NET /mois (en cas de déplacement principalement à vélo)\n• La prise en charge à 50% des abonnements de transports en commun\n• Mutuelle : prise en charge à hauteur de 50% par l'employeur\n• Tickets restaurants pris en charge à 50% par l’employeur\n• Actions de développement et d’habilitation au poste\n• Congés exceptionnels\n• Mise à disposition d’une salle de repas sur place\n• Équipement fourni : Blouse, gants, masques\n\nÊtes-vous prêt à retrousser vos manches de blouse ? Postulez dès maintenant\n\nJe suis intéressé(e)",
+   "liens": [
+    {
+     "source": "LinkedIn",
+     "url": "https://fr.linkedin.com/jobs/view/technicien-de-laboratoire-polyvalent-montpellier-f-h-at-eurofins-4498583004"
+    }
+   ],
+   "premiere_vue": "2026-12-04",
+   "derniere_vue": "2026-12-12",
+   "agro": false,
+   "lat": 43.61,
+   "lon": 3.8742,
+   "commune": "Montpellier"
+  },
+  {
+   "id": "dab9e5892ad5",
+   "titre": "Technicien de laboratoire Polyvalent Montpellier F/H",
+   "entreprise": "Eurofins Biologie Médicale",
+   "lieu": "Montpellier",
+   "contrat": "",
+   "salaire": "",
+   "date_pub": "2026-12-04",
+   "extrait": "",
+   "description": "Le Groupe EUROFINS (7,296 milliards d’euros de chiffre d’affaires en 2025 et figurant parmi les valeurs les plus performantes d’Europe depuis 20 ans, avec plus de 950 laboratoires répartis dans 59 pays et 65 000 collaborateurs) est l’un des leaders mondiaux sur le marché des services bio-analytiques. La division ‘‘Clinical Diagnostics’’ d’EUROFINS contribue au bien-être et à la santé de tous en fournissant à ses clients des services d'analyse et de conseil de haute qualité.\n\nDans un contexte marqué par l’accélération de notre développement dans la région du Languedoc Roussillon, nous recherchons un(e) Technicien(ne) de laboratoire polyvalent(e) pour notre plateau technique situé à Montpellier .\n\nDans une organisation en mode start-up, vous ferez partie d’une nouvelle équipe dans des locaux neufs.\n\nDynamisme, organisation, travail en équipe et polyvalence sont les maîtres mots pour vous lancer dans l’aventure et pour accompagner nos patients dans leur parcours de soins.\n\nAu cœur de l’action, vous rejoignez une structure en plein essor et une équipe dynamique. Prêt à relever le défi ?\n\nDescription du poste\n\nNous recherchons dans le cadre d'un CDI à temps plein un(e) Technicien(ne) de laboratoire Polyvalent(e) au sein de notre laboratoire à partir de février 2027\n\nMissions :\n\n• Pilotage de la phase analytique : avec la réalisation et la validation technique des analyses automatisées (biochimie, sérologie, hémostase, hématologie, électrophorèses…), ainsi que la réception et préparation des prélèvements de microbiologie (lecture microscopique des examens directs, mise en culture).\n• Participation à la démarche qualité : Contribuer à la mise en œuvre et à l'amélioration continue du système qualité du laboratoire.\n• Gestion du stock de consommables : Commander, réceptionner et vérifier les stocks.\n• Tri des échantillons : Centrifuger, décanter et coliser les échantillons\n• Prélèvements : Réaliser des prélèvements sanguins au sein du laboratoire, en respectant les protocoles en vigueur et en assurant une prise en charge bienveillante et sécurisée des patients.\n• Accueil : assurer un accueil chaleureux, informer les patients sur le déroulement des prélèvements et répondre à leurs questions.\n• Administratif : Réaliser l'enregistrement et le suivi des dossiers patients.\n• Participation à la phase pré-analytique : en assurant le fonctionnement/ la maintenance des automates, la réception et la préparation des échantillons.\n• Entretien : Préparer et maintenir en bon état les salles de prélèvements.\n• Délai : Information des patients sur le délai de rendu des résultats.\nEurofins est engagé dans une politique en faveur de l'insertion des travailleurs handicapés. Une adaptation au poste selon les profils sera étudiée.\n\nQualifications\n\nPrérequis indispensables :\n\n• Être titulaire d’un diplôme de technicien de laboratoire de biologie médicale\n• Obtention du Certificat de Capacité à Effectuer des Prélèvements Sanguins (CCEPS)\n• Numéro RPPS obligatoire.\nVous avez idéalement une expérience en laboratoire d’analyses médicales et une connaissance des logiciels de gestion de laboratoire. Toutefois, les débutants sont également les bienvenus : une formation est prévue à l'embauche.\n\nQualités requises :\n\n• Rigueur et sens de l'organisation\n• Esprit d'équipe et bon relationnel\n• Capacité à travailler avec précision et autonomie\n• Sens du service rendu aux patients et du respect des procédures\n\nInformations supplémentaires\n\nConditions salariales :\n\nRémunération : selon profil\n\nTemps de travail annualisé.\n\nPoste à pourvoir : à partir de février 2027\n\nHoraires :\n\n- 35 heures hebdomadaires en moyenne (annualisation), avec des horaires variables selon les horaires d’ouvertures et de fermeture du laboratoire.\n\nAvantages :\n\n• Mobilité verte : 10 € NET /mois (en cas de déplacement principalement à vélo)\n• La prise en charge à 50% des abonnements de transports en commun\n• Mutuelle : prise en charge à hauteur de 50% par l'employeur\n• Tickets restaurants pris en charge à 50% par l’employeur\n• Actions de développement et d’habilitation au poste\n• Congés exceptionnels\n• Mise à disposition d’une salle de repas sur place\n• Équipement fourni : Blouse, gants, masques\nÊtes-vous prêt à retrousser vos manches de blouse ? Postulez dès maintenant\n\nJe suis intéressé(e)",
+   "liens": [
+    {
+     "source": "LinkedIn",
+     "url": "https://fr.linkedin.com/jobs/view/technicien-de-laboratoire-polyvalent-montpellier-f-h-at-eurofins-biologie-m%C3%A9dicale-4498557175"
+    }
+   ],
+   "premiere_vue": "2026-12-04",
+   "derniere_vue": "2026-12-12",
+   "agro": false,
+   "lat": 43.61,
+   "lon": 3.8742,
+   "commune": "Montpellier"
+  },
+  {
    "id": "1ac633935c1f",
    "titre": "Intership - Software Quality Assurance Engineer M/F",
    "entreprise": "Sim&Cure",
@@ -375,75 +444,6 @@
    "commune": "Montpellier"
   },
   {
-   "id": "e983afc0140d",
-   "titre": "Employé de production laboratoire alimentaire F/H",
-   "entreprise": "Areas France",
-   "lieu": "Montpellier",
-   "contrat": "",
-   "salaire": "",
-   "date_pub": "2026-12-04",
-   "extrait": "",
-   "description": "Areas est la référence n°1 en France de la restauration de voyage. Présents dans les gares, autoroutes, aéroports et centres de loisirs, nous collaborons avec des enseignes renommées comme McDonald's, Starbucks, Paul, Maison Pradier et bien d'autres. Rejoindre notre groupe, c'est accéder à plus de 90 enseignes réparties dans 600 points de vente en France, tout en intégrant un acteur international présent dans 11 pays.\n\nAu menu... des missions qui mêlent esprit d'équipe et qualités\n\n- La préparation d'une gamme diversifiée de produits, allant des viennoiseries, aux pains et sandwichs appétissants. En plus de cela, vous maintiendrez un laboratoire impeccable grâce à vos compétences de nettoyage.\n- L'approvisionnement en matières premières nécessaires pour la journée, signalant toute pénurie de produits.\n- L'inspection minutieuse des produits utilisés, en garantissant leur conformité et en vérifiant leurs dates de péremption.\n- L'entretien de l'équipement et du matériel, en veillant à ce qu'ils soient toujours impeccables et prêts à l'emploi.\n\nAreas t'apporte sur un plateau\n- Des formations à chaque étape de ton parcours.\n- Des opportunités d'évolution et de mobilité dans toute la France et au sein de différentes enseignes.\n- Un 13ème mois au bout d'un an d'ancienneté versé en 2 fois en mai et novembre au prorata du temps de présence.\n- Des majorations pour les horaires de soirée dès 19h et pour les dimanches travaillés.\n- Une prime de transport annuelle de 200EUR net maximum.\n- Une prime de blanchissage mensuelle selon l'uniforme\n- Une prime liée à l'ancienneté et une prime d'intéressement selon des critères et une clé de déclenchement.\n- Un avantage en repas nature par journée travaillée.\n- De 3 à 10 jours pour enfant malade par an.\n- 2 jours de repos hebdomadaire et horaires continues.\n- Un CSE actif avec des activités sociales type chèques cadeaux\n- Une mutuelle d'entreprise et prévoyance obligatoire.\n\nPour nous rejoindre, l'envie d'apprendre suffit. Dès ton arrivée, tu seras formé à nos métiers et tu pourras même obtenir une certification qualifiante.\n\nLes ingrédients indispensables pour ce poste\n- Convivial\n- Organisé(e)\n- Rigoureux\n\nAu regard de la diversité de nos métiers et de nos enseignes, cette annonce peut correspondre au sein d'AREAS à différents intitulés de postes.\n\nAreas s'engage ...\nDans notre engagement en faveur de l'inclusion et de l'égalité en France, nous accueillons avec bienveillance toutes les candidatures, indépendamment de l'âge, du milieu social, du genre, de l'orientation ou des croyances. Nous favorisons un environnement de travail inclusif, adapté aux personnes en situation de handicap.\n\nAie le goût de l'aventure et rejoins nos 6000 collaborateurs en France !",
-   "liens": [
-    {
-     "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/employ%C3%A9-de-production-laboratoire-alimentaire-f-h-at-areas-france-4497574447"
-    }
-   ],
-   "premiere_vue": "2026-12-04",
-   "derniere_vue": "2026-12-11",
-   "agro": true,
-   "lat": 43.61,
-   "lon": 3.8742,
-   "commune": "Montpellier"
-  },
-  {
-   "id": "f006edf94098",
-   "titre": "Technicien de laboratoire Polyvalent Montpellier F/H",
-   "entreprise": "Eurofins",
-   "lieu": "Montpellier",
-   "contrat": "",
-   "salaire": "",
-   "date_pub": "2026-12-04",
-   "extrait": "",
-   "description": "Description de l'entreprise\n\nLe Groupe EUROFINS (7,296 milliards d’euros de chiffre d’affaires en 2025 et figurant parmi les valeurs les plus performantes d’Europe depuis 20 ans, avec plus de 950 laboratoires répartis dans 59 pays et 65 000 collaborateurs) est l’un des leaders mondiaux sur le marché des services bio-analytiques. La division ‘‘Clinical Diagnostics’’ d’EUROFINS contribue au bien-être et à la santé de tous en fournissant à ses clients des services d'analyse et de conseil de haute qualité.\n\nDans un contexte marqué par l’accélération de notre développement dans la région du Languedoc Roussillon, nous recherchons un(e) Technicien(ne) de laboratoire polyvalent(e) pour notre plateau technique situé à Montpellier .\n\nDans une organisation en mode start-up, vous ferez partie d’une nouvelle équipe dans des locaux neufs.\n\nDynamisme, organisation, travail en équipe et polyvalence sont les maîtres mots pour vous lancer dans l’aventure et pour accompagner nos patients dans leur parcours de soins.\n\nAu cœur de l’action, vous rejoignez une structure en plein essor et une équipe dynamique. Prêt à relever le défi ?\n\nDescription du poste\n\nNous recherchons dans le cadre d'un CDI à temps plein un(e) Technicien(ne) de laboratoire Polyvalent(e) au sein de notre laboratoire à partir de février 2027\n\nMissions\n\n• Pilotage de la phase analytique : avec la réalisation et la validation technique des analyses automatisées (biochimie, sérologie, hémostase, hématologie, électrophorèses…), ainsi que la réception et préparation des prélèvements de microbiologie (lecture microscopique des examens directs, mise en culture).\n• Participation à la démarche qualité : Contribuer à la mise en œuvre et à l'amélioration continue du système qualité du laboratoire.\n• Gestion du stock de consommables : Commander, réceptionner et vérifier les stocks.\n• Tri des échantillons : Centrifuger, décanter et coliser les échantillons\n• Prélèvements : Réaliser des prélèvements sanguins au sein du laboratoire, en respectant les protocoles en vigueur et en assurant une prise en charge bienveillante et sécurisée des patients.\n• Accueil : assurer un accueil chaleureux, informer les patients sur le déroulement des prélèvements et répondre à leurs questions.\n• Administratif : Réaliser l'enregistrement et le suivi des dossiers patients.\n• Participation à la phase pré-analytique : en assurant le fonctionnement/ la maintenance des automates, la réception et la préparation des échantillons.\n• Entretien : Préparer et maintenir en bon état les salles de prélèvements.\n• Délai : Information des patients sur le délai de rendu des résultats.\n\nEurofins est engagé dans une politique en faveur de l'insertion des travailleurs handicapés. Une adaptation au poste selon les profils sera étudiée.\n\nQualifications\n\nPrérequis indispensables :\n\n• Être titulaire d’un diplôme de technicien de laboratoire de biologie médicale\n• Obtention du Certificat de Capacité à Effectuer des Prélèvements Sanguins (CCEPS)\n• Numéro RPPS obligatoire.\n\nVous avez idéalement une expérience en laboratoire d’analyses médicales et une connaissance des logiciels de gestion de laboratoire. Toutefois, les débutants sont également les bienvenus : une formation est prévue à l'embauche.\n\nQualités Requises\n\n• Rigueur et sens de l'organisation\n• Esprit d'équipe et bon relationnel\n• Capacité à travailler avec précision et autonomie\n• Sens du service rendu aux patients et du respect des procédures\n\nInformations complémentaires\n\nConditions Salariales\n\nRémunération : selon profil\n\nTemps de travail annualisé.\n\nPoste à pourvoir : à partir de février 2027\n\nHoraires\n\n• 35 heures hebdomadaires en moyenne (annualisation), avec des horaires variables selon les horaires d’ouvertures et de fermeture du laboratoire.\n\nAvantages\n\n• Mobilité verte : 10 € NET /mois (en cas de déplacement principalement à vélo)\n• La prise en charge à 50% des abonnements de transports en commun\n• Mutuelle : prise en charge à hauteur de 50% par l'employeur\n• Tickets restaurants pris en charge à 50% par l’employeur\n• Actions de développement et d’habilitation au poste\n• Congés exceptionnels\n• Mise à disposition d’une salle de repas sur place\n• Équipement fourni : Blouse, gants, masques\n\nÊtes-vous prêt à retrousser vos manches de blouse ? Postulez dès maintenant\n\nJe suis intéressé(e)",
-   "liens": [
-    {
-     "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/technicien-de-laboratoire-polyvalent-montpellier-f-h-at-eurofins-4498583004"
-    }
-   ],
-   "premiere_vue": "2026-12-04",
-   "derniere_vue": "2026-12-11",
-   "agro": false,
-   "lat": 43.61,
-   "lon": 3.8742,
-   "commune": "Montpellier"
-  },
-  {
-   "id": "dab9e5892ad5",
-   "titre": "Technicien de laboratoire Polyvalent Montpellier F/H",
-   "entreprise": "Eurofins Biologie Médicale",
-   "lieu": "Montpellier",
-   "contrat": "",
-   "salaire": "",
-   "date_pub": "2026-12-04",
-   "extrait": "",
-   "description": "Le Groupe EUROFINS (7,296 milliards d’euros de chiffre d’affaires en 2025 et figurant parmi les valeurs les plus performantes d’Europe depuis 20 ans, avec plus de 950 laboratoires répartis dans 59 pays et 65 000 collaborateurs) est l’un des leaders mondiaux sur le marché des services bio-analytiques. La division ‘‘Clinical Diagnostics’’ d’EUROFINS contribue au bien-être et à la santé de tous en fournissant à ses clients des services d'analyse et de conseil de haute qualité.\n\nDans un contexte marqué par l’accélération de notre développement dans la région du Languedoc Roussillon, nous recherchons un(e) Technicien(ne) de laboratoire polyvalent(e) pour notre plateau technique situé à Montpellier .\n\nDans une organisation en mode start-up, vous ferez partie d’une nouvelle équipe dans des locaux neufs.\n\nDynamisme, organisation, travail en équipe et polyvalence sont les maîtres mots pour vous lancer dans l’aventure et pour accompagner nos patients dans leur parcours de soins.\n\nAu cœur de l’action, vous rejoignez une structure en plein essor et une équipe dynamique. Prêt à relever le défi ?\n\nDescription du poste\n\nNous recherchons dans le cadre d'un CDI à temps plein un(e) Technicien(ne) de laboratoire Polyvalent(e) au sein de notre laboratoire à partir de février 2027\n\nMissions :\n\n• Pilotage de la phase analytique : avec la réalisation et la validation technique des analyses automatisées (biochimie, sérologie, hémostase, hématologie, électrophorèses…), ainsi que la réception et préparation des prélèvements de microbiologie (lecture microscopique des examens directs, mise en culture).\n• Participation à la démarche qualité : Contribuer à la mise en œuvre et à l'amélioration continue du système qualité du laboratoire.\n• Gestion du stock de consommables : Commander, réceptionner et vérifier les stocks.\n• Tri des échantillons : Centrifuger, décanter et coliser les échantillons\n• Prélèvements : Réaliser des prélèvements sanguins au sein du laboratoire, en respectant les protocoles en vigueur et en assurant une prise en charge bienveillante et sécurisée des patients.\n• Accueil : assurer un accueil chaleureux, informer les patients sur le déroulement des prélèvements et répondre à leurs questions.\n• Administratif : Réaliser l'enregistrement et le suivi des dossiers patients.\n• Participation à la phase pré-analytique : en assurant le fonctionnement/ la maintenance des automates, la réception et la préparation des échantillons.\n• Entretien : Préparer et maintenir en bon état les salles de prélèvements.\n• Délai : Information des patients sur le délai de rendu des résultats.\nEurofins est engagé dans une politique en faveur de l'insertion des travailleurs handicapés. Une adaptation au poste selon les profils sera étudiée.\n\nQualifications\n\nPrérequis indispensables :\n\n• Être titulaire d’un diplôme de technicien de laboratoire de biologie médicale\n• Obtention du Certificat de Capacité à Effectuer des Prélèvements Sanguins (CCEPS)\n• Numéro RPPS obligatoire.\nVous avez idéalement une expérience en laboratoire d’analyses médicales et une connaissance des logiciels de gestion de laboratoire. Toutefois, les débutants sont également les bienvenus : une formation est prévue à l'embauche.\n\nQualités requises :\n\n• Rigueur et sens de l'organisation\n• Esprit d'équipe et bon relationnel\n• Capacité à travailler avec précision et autonomie\n• Sens du service rendu aux patients et du respect des procédures\n\nInformations supplémentaires\n\nConditions salariales :\n\nRémunération : selon profil\n\nTemps de travail annualisé.\n\nPoste à pourvoir : à partir de février 2027\n\nHoraires :\n\n- 35 heures hebdomadaires en moyenne (annualisation), avec des horaires variables selon les horaires d’ouvertures et de fermeture du laboratoire.\n\nAvantages :\n\n• Mobilité verte : 10 € NET /mois (en cas de déplacement principalement à vélo)\n• La prise en charge à 50% des abonnements de transports en commun\n• Mutuelle : prise en charge à hauteur de 50% par l'employeur\n• Tickets restaurants pris en charge à 50% par l’employeur\n• Actions de développement et d’habilitation au poste\n• Congés exceptionnels\n• Mise à disposition d’une salle de repas sur place\n• Équipement fourni : Blouse, gants, masques\nÊtes-vous prêt à retrousser vos manches de blouse ? Postulez dès maintenant\n\nJe suis intéressé(e)",
-   "liens": [
-    {
-     "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/technicien-de-laboratoire-polyvalent-montpellier-f-h-at-eurofins-biologie-m%C3%A9dicale-4498557175"
-    }
-   ],
-   "premiere_vue": "2026-12-04",
-   "derniere_vue": "2026-12-11",
-   "agro": false,
-   "lat": 43.61,
-   "lon": 3.8742,
-   "commune": "Montpellier"
-  },
-  {
    "id": "debfbb5b43c0",
    "titre": "Global Quality and Food Safety Specialist H/F/X",
    "entreprise": "Mars",
@@ -460,34 +460,11 @@
     }
    ],
    "premiere_vue": "2026-12-03",
-   "derniere_vue": "2026-12-11",
+   "derniere_vue": "2026-12-12",
    "agro": true,
    "lat": 43.61,
    "lon": 3.8742,
    "commune": "Montpellier"
-  },
-  {
-   "id": "910443fb37e3",
-   "titre": "Global Quality and Food Safety Specialist H/F/X",
-   "entreprise": "Mars",
-   "lieu": "Aimargues",
-   "contrat": "",
-   "salaire": "",
-   "date_pub": "2026-12-03",
-   "extrait": "",
-   "description": "Job Description\n\nGlobal Quality and Food Safety Specialist (H/F/X)\n\nLocation: Aimargues (near Montpellier)\n\nType of contract: Permanent (CDI)\n\nJoin Royal Canin as a Global Quality and Food Safety ! Drive excellence in distribution quality and traceability across our global network. In this role, you’ll lead compliance initiatives, standardize processes, and enhance end-to-end traceability capabilities—ensuring our products meet the highest standards from plant to pet.\n\nWhat are we looking for?\n\n• B.S. or M.S. in Food Science, Quality, or Supply Chain.\n• 5-10 years of experience in Quality and Food Safety Management or Supply Chain, with strong knowledge of distribution quality and traceability standards.\n• Familiarity with ISO 9001, ISO 22000/FSSC, or BRC Storage & Distribution standards.\n• Proficiency in IT systems such as WMS, Agnostic, and SAP.\n• Excellent communication skills (oral and written).\n• Proven ability to lead and influence across regions and functions.\n• Strong understanding of business processes, systems, and change management.\n• Excellent networking skills and ability to deliver projects through others remotely.\n\nWhat will be your key responsibilities?\n\n• Act as the global Quality &Food Safety Specialist for standards and procedures related to Distribution Quality Management, Traceability, Hold & Release, and Product Disposal.\n• Lead global compliance roadmaps for these standards across the distribution network and manufacturing sites where applicable.\n• Ensure calibration and efficiency of gap assessments and define concession needs.\n• Facilitate the RC QiD/QiM Community of Practice (COP), driving collaboration, knowledge sharing, training, and continuous improvement.\n• Provide functional expertise in market traceability IT systems (e.g., Agnostic Corp system) and support global deployment.\n• Offer technical guidance for risk assessments, development, evaluation, and validation of new requirements and capabilities.\n• Serve as the key liaison with Petcare and corporate teams on distribution quality and traceability matters.\n• Maintain regular communication with VCO and R&D/QFS leadership teams and manage escalations when necessary.\n\nWhat can you expect from Mars?\n\n• You will work in a unique campus, which gathers more than 800 Associates working for: the international HQ, the French subsidiary, two laboratories, a kennel and a cattery with more than 200 cats & dogs, and finally the most important factory of the Royal Canin group.\n• Flexible working opportunities.\n• Join a purpose driven company, where we’re striving to build the world we want tomorrow, today.\n• Best-in-class learning and development support from day one, including access to our in-house Mars University.\n\n#mars #royalcanin #bettertogether",
-   "liens": [
-    {
-     "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/global-quality-and-food-safety-specialist-h-f-x-at-mars-4454464469"
-    }
-   ],
-   "premiere_vue": "2026-12-03",
-   "derniere_vue": "2026-12-11",
-   "agro": true,
-   "lat": 43.6667,
-   "lon": 4.201,
-   "commune": "Aimargues"
   },
   {
    "id": "8b966e84e61a",
@@ -506,11 +483,34 @@
     }
    ],
    "premiere_vue": "2026-12-03",
-   "derniere_vue": "2026-12-11",
+   "derniere_vue": "2026-12-12",
    "agro": true,
    "lat": 43.8322,
    "lon": 4.3429,
    "commune": "Nîmes"
+  },
+  {
+   "id": "910443fb37e3",
+   "titre": "Global Quality and Food Safety Specialist H/F/X",
+   "entreprise": "Mars",
+   "lieu": "Aimargues",
+   "contrat": "",
+   "salaire": "",
+   "date_pub": "2026-12-03",
+   "extrait": "",
+   "description": "Job Description\n\nGlobal Quality and Food Safety Specialist (H/F/X)\n\nLocation: Aimargues (near Montpellier)\n\nType of contract: Permanent (CDI)\n\nJoin Royal Canin as a Global Quality and Food Safety ! Drive excellence in distribution quality and traceability across our global network. In this role, you’ll lead compliance initiatives, standardize processes, and enhance end-to-end traceability capabilities—ensuring our products meet the highest standards from plant to pet.\n\nWhat are we looking for?\n\n• B.S. or M.S. in Food Science, Quality, or Supply Chain.\n• 5-10 years of experience in Quality and Food Safety Management or Supply Chain, with strong knowledge of distribution quality and traceability standards.\n• Familiarity with ISO 9001, ISO 22000/FSSC, or BRC Storage & Distribution standards.\n• Proficiency in IT systems such as WMS, Agnostic, and SAP.\n• Excellent communication skills (oral and written).\n• Proven ability to lead and influence across regions and functions.\n• Strong understanding of business processes, systems, and change management.\n• Excellent networking skills and ability to deliver projects through others remotely.\n\nWhat will be your key responsibilities?\n\n• Act as the global Quality &Food Safety Specialist for standards and procedures related to Distribution Quality Management, Traceability, Hold & Release, and Product Disposal.\n• Lead global compliance roadmaps for these standards across the distribution network and manufacturing sites where applicable.\n• Ensure calibration and efficiency of gap assessments and define concession needs.\n• Facilitate the RC QiD/QiM Community of Practice (COP), driving collaboration, knowledge sharing, training, and continuous improvement.\n• Provide functional expertise in market traceability IT systems (e.g., Agnostic Corp system) and support global deployment.\n• Offer technical guidance for risk assessments, development, evaluation, and validation of new requirements and capabilities.\n• Serve as the key liaison with Petcare and corporate teams on distribution quality and traceability matters.\n• Maintain regular communication with VCO and R&D/QFS leadership teams and manage escalations when necessary.\n\nWhat can you expect from Mars?\n\n• You will work in a unique campus, which gathers more than 800 Associates working for: the international HQ, the French subsidiary, two laboratories, a kennel and a cattery with more than 200 cats & dogs, and finally the most important factory of the Royal Canin group.\n• Flexible working opportunities.\n• Join a purpose driven company, where we’re striving to build the world we want tomorrow, today.\n• Best-in-class learning and development support from day one, including access to our in-house Mars University.\n\n#mars #royalcanin #bettertogether",
+   "liens": [
+    {
+     "source": "LinkedIn",
+     "url": "https://fr.linkedin.com/jobs/view/global-quality-and-food-safety-specialist-h-f-x-at-mars-4454464469"
+    }
+   ],
+   "premiere_vue": "2026-12-03",
+   "derniere_vue": "2026-12-12",
+   "agro": true,
+   "lat": 43.6667,
+   "lon": 4.201,
+   "commune": "Aimargues"
   },
   {
    "id": "1294806d97b8",
@@ -552,7 +552,7 @@
     }
    ],
    "premiere_vue": "2026-12-02",
-   "derniere_vue": "2026-12-11",
+   "derniere_vue": "2026-12-12",
    "agro": false,
    "lat": 43.6905,
    "lon": 3.9853,
@@ -575,7 +575,7 @@
     }
    ],
    "premiere_vue": "2026-12-02",
-   "derniere_vue": "2026-12-11",
+   "derniere_vue": "2026-12-12",
    "agro": false,
    "lat": 43.7706,
    "lon": 4.4397,
@@ -621,7 +621,7 @@
     }
    ],
    "premiere_vue": "2026-12-02",
-   "derniere_vue": "2026-12-11",
+   "derniere_vue": "2026-12-12",
    "agro": true,
    "lat": 43.61,
    "lon": 3.8742,
@@ -644,7 +644,7 @@
     }
    ],
    "premiere_vue": "2026-12-02",
-   "derniere_vue": "2026-12-11",
+   "derniere_vue": "2026-12-12",
    "agro": false,
    "lat": 43.6831,
    "lon": 3.8447,
@@ -667,7 +667,7 @@
     }
    ],
    "premiere_vue": "2026-12-06",
-   "derniere_vue": "2026-12-11",
+   "derniere_vue": "2026-12-12",
    "agro": false,
    "lat": 43.6167,
    "lon": 3.775,
@@ -835,29 +835,6 @@
    "commune": "Béziers"
   },
   {
-   "id": "b563f9b370d7",
-   "titre": "stage 6 mois assurance qualité conditionnement clinique",
-   "entreprise": "Sanofi",
-   "lieu": "Montpellier",
-   "contrat": "",
-   "salaire": "",
-   "date_pub": "2026-11-25",
-   "extrait": "",
-   "description": "Intitulé du poste : stage 6 mois assurance qualité conditionnement clinique\n\n• Lieu : Montpellier\n• A partir de : mars 2027\n\nÀ propos du poste\n\nEn tant que stagiaire au sein de notre équipe Qualité Opérationnelle tu vas participer à des missions à forte valeur ajoutée sur le secteur du conditionnement de produits cliniques. Prêt à commencer ?\n\nPrêt(e) à développer tes compétences tout en participant à l’avenir de la santé ? Chez Sanofi, tu auras la liberté d’apprendre, de poser des questions et de donner vie à tes idées, le tout soutenu par des mentors inspirants et des équipes collaboratives.\n\nÀ Propos De Sanofi\n\nSanofi est une entreprise biopharmaceutique qui innove en R&D et exploite l'IA à grande échelle pour améliorer la vie des gens et créer de la croissance à long terme. Notre compréhension approfondie du système immunitaire – et notre pipeline innovant – nous permet d’inventer des médicaments et des vaccins qui traitent et protègent des millions de personnes dans le monde entier. Ensemble, nous poursuivons les miracles de la science pour améliorer la vie des gens.\n\nPrincipales Responsabilités\n\n• Participer à l’identification et à la mise en œuvre d’actions d’amélioration continue au sein du service\n• Prendre part à l’optimisation des processus qualité\n• Aider à la mise en place d’un outil de suivi de l’activité\n• Contribuer à la création d’un parcours pour les nouveaux arrivants\n• Accompagner les groupes de travail des secteurs opérationnels de conditionnement\n• Collaborer avec les différents interlocuteurs pour assurer le lien entre les équipes terrain et les exigences qualité\n\nÀ propos de toi\n\n• Compétences techniques et relationnelles : aisance relationnelle, dynamisme, proactivité. Connaissances de BPF et guidelines ICH\n• Éducation : bac+ 5/bac+6 en pharmacie ou en qualité\n• Langues : anglais intermédiaire\n\nPourquoi nous choisir ?\n\n• Lance ta carrière dans une entreprise qui investit en toi, et te donne les moyens de réinventer ce qui est possible.\n• Construis ton avenir avec les outils les plus récents, l’innovation digitale et un apprentissage continu pour toujours garder une longueur d’avance.\n• Évolue dans une entreprise engagée où ta voix compte et où ton travail améliore la vie de millions de personnes.\n• Épanouis-toi dans des environnements inclusifs et flexibles qui soutiennent ton bien-être personnel et professionnel.\n• Une gratification de stage attractive.\n• Selon votre site de rattachement, l’accès à un restaurant d’entreprise avec une participation de Sanofi.\n• Notre processus de recrutement a été pensé pour être rapide et efficace. Si votre candidature est retenue, vous recevrez un appel de notre recruteur.se pour un premier échange téléphonique puis pour rencontrer rapidement le ou la manager.\n\nToujours Progresser. Découvrir l’extraordinaire .\n\nRejoins Sanofi et entre dans une nouvelle ère de la science – où ton parcours peut être aussi transformateur que le travail que nous accomplissons. Nous investissons en toi pour que tu ailles plus loin, tu accélères ta réflexion et tu accomplisses ce qui n’a jamais été fait auparavant. Tu contribueras à repousser les limites, à bousculer les conventions et à concevoir des solutions plus intelligentes pour les communautés que nous servons. Prêt·e à poursuivre les miracles de la science et à améliorer la vie des gens ? Poursuivons le progrès et découvrons l’extraordinaire – ensemble.\n\nChez Sanofi, nous croyons dans l’égalité des chances, sans distinction de race, de couleur, d’ascendance, de religion, de sexe, d’origine, d’orientation sexuelle, d’âge, de citoyenneté, d’état civil, de handicap, d’identité de genre ou de tout autre critère protégé par la loi.",
-   "liens": [
-    {
-     "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/stage-6-mois-assurance-qualit%C3%A9-conditionnement-clinique-at-sanofi-4486838875"
-    }
-   ],
-   "premiere_vue": "2026-11-25",
-   "derniere_vue": "2026-12-11",
-   "agro": false,
-   "lat": 43.61,
-   "lon": 3.8742,
-   "commune": "Montpellier"
-  },
-  {
    "id": "d9dc886f3358",
    "titre": "Aide de Laboratoire - Laboratoire Contaminants",
    "entreprise": "Eurofins",
@@ -874,11 +851,34 @@
     }
    ],
    "premiere_vue": "2026-11-25",
-   "derniere_vue": "2026-12-11",
+   "derniere_vue": "2026-12-12",
    "agro": false,
    "lat": 43.7341,
    "lon": 4.2332,
    "commune": "Vergèze"
+  },
+  {
+   "id": "b563f9b370d7",
+   "titre": "stage 6 mois assurance qualité conditionnement clinique",
+   "entreprise": "Sanofi",
+   "lieu": "Montpellier",
+   "contrat": "",
+   "salaire": "",
+   "date_pub": "2026-11-25",
+   "extrait": "",
+   "description": "Intitulé du poste : stage 6 mois assurance qualité conditionnement clinique\n\n• Lieu : Montpellier\n• A partir de : mars 2027\n\nÀ propos du poste\n\nEn tant que stagiaire au sein de notre équipe Qualité Opérationnelle tu vas participer à des missions à forte valeur ajoutée sur le secteur du conditionnement de produits cliniques. Prêt à commencer ?\n\nPrêt(e) à développer tes compétences tout en participant à l’avenir de la santé ? Chez Sanofi, tu auras la liberté d’apprendre, de poser des questions et de donner vie à tes idées, le tout soutenu par des mentors inspirants et des équipes collaboratives.\n\nÀ Propos De Sanofi\n\nSanofi est une entreprise biopharmaceutique qui innove en R&D et exploite l'IA à grande échelle pour améliorer la vie des gens et créer de la croissance à long terme. Notre compréhension approfondie du système immunitaire – et notre pipeline innovant – nous permet d’inventer des médicaments et des vaccins qui traitent et protègent des millions de personnes dans le monde entier. Ensemble, nous poursuivons les miracles de la science pour améliorer la vie des gens.\n\nPrincipales Responsabilités\n\n• Participer à l’identification et à la mise en œuvre d’actions d’amélioration continue au sein du service\n• Prendre part à l’optimisation des processus qualité\n• Aider à la mise en place d’un outil de suivi de l’activité\n• Contribuer à la création d’un parcours pour les nouveaux arrivants\n• Accompagner les groupes de travail des secteurs opérationnels de conditionnement\n• Collaborer avec les différents interlocuteurs pour assurer le lien entre les équipes terrain et les exigences qualité\n\nÀ propos de toi\n\n• Compétences techniques et relationnelles : aisance relationnelle, dynamisme, proactivité. Connaissances de BPF et guidelines ICH\n• Éducation : bac+ 5/bac+6 en pharmacie ou en qualité\n• Langues : anglais intermédiaire\n\nPourquoi nous choisir ?\n\n• Lance ta carrière dans une entreprise qui investit en toi, et te donne les moyens de réinventer ce qui est possible.\n• Construis ton avenir avec les outils les plus récents, l’innovation digitale et un apprentissage continu pour toujours garder une longueur d’avance.\n• Évolue dans une entreprise engagée où ta voix compte et où ton travail améliore la vie de millions de personnes.\n• Épanouis-toi dans des environnements inclusifs et flexibles qui soutiennent ton bien-être personnel et professionnel.\n• Une gratification de stage attractive.\n• Selon votre site de rattachement, l’accès à un restaurant d’entreprise avec une participation de Sanofi.\n• Notre processus de recrutement a été pensé pour être rapide et efficace. Si votre candidature est retenue, vous recevrez un appel de notre recruteur.se pour un premier échange téléphonique puis pour rencontrer rapidement le ou la manager.\n\nToujours Progresser. Découvrir l’extraordinaire .\n\nRejoins Sanofi et entre dans une nouvelle ère de la science – où ton parcours peut être aussi transformateur que le travail que nous accomplissons. Nous investissons en toi pour que tu ailles plus loin, tu accélères ta réflexion et tu accomplisses ce qui n’a jamais été fait auparavant. Tu contribueras à repousser les limites, à bousculer les conventions et à concevoir des solutions plus intelligentes pour les communautés que nous servons. Prêt·e à poursuivre les miracles de la science et à améliorer la vie des gens ? Poursuivons le progrès et découvrons l’extraordinaire – ensemble.\n\nChez Sanofi, nous croyons dans l’égalité des chances, sans distinction de race, de couleur, d’ascendance, de religion, de sexe, d’origine, d’orientation sexuelle, d’âge, de citoyenneté, d’état civil, de handicap, d’identité de genre ou de tout autre critère protégé par la loi.",
+   "liens": [
+    {
+     "source": "LinkedIn",
+     "url": "https://fr.linkedin.com/jobs/view/stage-6-mois-assurance-qualit%C3%A9-conditionnement-clinique-at-sanofi-4486838875"
+    }
+   ],
+   "premiere_vue": "2026-11-25",
+   "derniere_vue": "2026-12-12",
+   "agro": false,
+   "lat": 43.61,
+   "lon": 3.8742,
+   "commune": "Montpellier"
   },
   {
    "id": "e8135e47a49c",
@@ -1104,7 +1104,7 @@
     }
    ],
    "premiere_vue": "2026-11-23",
-   "derniere_vue": "2026-12-11",
+   "derniere_vue": "2026-12-12",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
