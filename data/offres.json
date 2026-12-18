@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-18T16:29+00:00",
+ "maj": "2026-12-18T20:45+00:00",
  "centre": [
   43.5732,
   3.8329
@@ -30,6 +30,29 @@
    "commune": "Vergèze"
   },
   {
+   "id": "f006edf94098",
+   "titre": "Technicien de laboratoire Polyvalent Montpellier F/H",
+   "entreprise": "Eurofins",
+   "lieu": "Montpellier",
+   "contrat": "",
+   "salaire": "",
+   "date_pub": "2026-12-17",
+   "extrait": "",
+   "description": "Description de l'entreprise\n\nLe Groupe EUROFINS (7,296 milliards d’euros de chiffre d’affaires en 2025 et figurant parmi les valeurs les plus performantes d’Europe depuis 20 ans, avec plus de 950 laboratoires répartis dans 59 pays et 65 000 collaborateurs) est l’un des leaders mondiaux sur le marché des services bio-analytiques. La division ‘‘Clinical Diagnostics’’ d’EUROFINS contribue au bien-être et à la santé de tous en fournissant à ses clients des services d'analyse et de conseil de haute qualité.\n\nDans un contexte marqué par l’accélération de notre développement dans la région du Languedoc Roussillon, nous recherchons un(e) Technicien(ne) de laboratoire polyvalent(e) pour notre plateau technique situé à Montpellier .\n\nDans une organisation en mode start-up, vous ferez partie d’une nouvelle équipe dans des locaux neufs.\n\nDynamisme, organisation, travail en équipe et polyvalence sont les maîtres mots pour vous lancer dans l’aventure et pour accompagner nos patients dans leur parcours de soins.\n\nAu cœur de l’action, vous rejoignez une structure en plein essor et une équipe dynamique. Prêt à relever le défi ?\n\nDescription du poste\n\nNous recherchons dans le cadre d'un CDI à temps plein un(e) Technicien(ne) de laboratoire Polyvalent(e) au sein de notre laboratoire à partir de février 2027\n\nMissions\n\n• Pilotage de la phase analytique : avec la réalisation et la validation technique des analyses automatisées (biochimie, sérologie, hémostase, hématologie, électrophorèses…), ainsi que la réception et préparation des prélèvements de microbiologie (lecture microscopique des examens directs, mise en culture).\n• Participation à la démarche qualité : Contribuer à la mise en œuvre et à l'amélioration continue du système qualité du laboratoire.\n• Gestion du stock de consommables : Commander, réceptionner et vérifier les stocks.\n• Tri des échantillons : Centrifuger, décanter et coliser les échantillons\n• Prélèvements : Réaliser des prélèvements sanguins au sein du laboratoire, en respectant les protocoles en vigueur et en assurant une prise en charge bienveillante et sécurisée des patients.\n• Accueil : assurer un accueil chaleureux, informer les patients sur le déroulement des prélèvements et répondre à leurs questions.\n• Administratif : Réaliser l'enregistrement et le suivi des dossiers patients.\n• Participation à la phase pré-analytique : en assurant le fonctionnement/ la maintenance des automates, la réception et la préparation des échantillons.\n• Entretien : Préparer et maintenir en bon état les salles de prélèvements.\n• Délai : Information des patients sur le délai de rendu des résultats.\n\nEurofins est engagé dans une politique en faveur de l'insertion des travailleurs handicapés. Une adaptation au poste selon les profils sera étudiée.\n\nQualifications\n\nPrérequis indispensables :\n\n• Être titulaire d’un diplôme de technicien de laboratoire de biologie médicale\n• Obtention du Certificat de Capacité à Effectuer des Prélèvements Sanguins (CCEPS)\n• Numéro RPPS obligatoire.\n\nVous avez idéalement une expérience en laboratoire d’analyses médicales et une connaissance des logiciels de gestion de laboratoire. Toutefois, les débutants sont également les bienvenus : une formation est prévue à l'embauche.\n\nQualités Requises\n\n• Rigueur et sens de l'organisation\n• Esprit d'équipe et bon relationnel\n• Capacité à travailler avec précision et autonomie\n• Sens du service rendu aux patients et du respect des procédures\n\nInformations complémentaires\n\nConditions Salariales\n\nRémunération : selon profil\n\nTemps de travail annualisé.\n\nPoste à pourvoir : à partir de février 2027\n\nHoraires\n\n• 35 heures hebdomadaires en moyenne (annualisation), avec des horaires variables selon les horaires d’ouvertures et de fermeture du laboratoire.\n\nAvantages\n\n• Mobilité verte : 10 € NET /mois (en cas de déplacement principalement à vélo)\n• La prise en charge à 50% des abonnements de transports en commun\n• Mutuelle : prise en charge à hauteur de 50% par l'employeur\n• Tickets restaurants pris en charge à 50% par l’employeur\n• Actions de développement et d’habilitation au poste\n• Congés exceptionnels\n• Mise à disposition d’une salle de repas sur place\n• Équipement fourni : Blouse, gants, masques\n\nÊtes-vous prêt à retrousser vos manches de blouse ? Postulez dès maintenant\n\nJe suis intéressé(e)",
+   "liens": [
+    {
+     "source": "LinkedIn",
+     "url": "https://fr.linkedin.com/jobs/view/technicien-de-laboratoire-polyvalent-montpellier-f-h-at-eurofins-4503482476"
+    }
+   ],
+   "premiere_vue": "2026-12-04",
+   "derniere_vue": "2026-12-18",
+   "agro": false,
+   "lat": 43.61,
+   "lon": 3.8742,
+   "commune": "Montpellier"
+  },
+  {
    "id": "91192d7ff8d5",
    "titre": "ASSISTANT QUALITE (H/F)",
    "entreprise": "AERO NEGOCE INTERNATIONAL",
@@ -53,22 +76,22 @@
    "commune": "Béziers"
   },
   {
-   "id": "f006edf94098",
-   "titre": "Technicien de laboratoire Polyvalent Montpellier F/H",
-   "entreprise": "Eurofins",
+   "id": "b563f9b370d7",
+   "titre": "stage 6 mois assurance qualité conditionnement clinique",
+   "entreprise": "Sanofi",
    "lieu": "Montpellier",
    "contrat": "",
    "salaire": "",
-   "date_pub": "2026-12-17",
+   "date_pub": "2026-12-16",
    "extrait": "",
-   "description": "Description de l'entreprise\n\nLe Groupe EUROFINS (7,296 milliards d’euros de chiffre d’affaires en 2025 et figurant parmi les valeurs les plus performantes d’Europe depuis 20 ans, avec plus de 950 laboratoires répartis dans 59 pays et 65 000 collaborateurs) est l’un des leaders mondiaux sur le marché des services bio-analytiques. La division ‘‘Clinical Diagnostics’’ d’EUROFINS contribue au bien-être et à la santé de tous en fournissant à ses clients des services d'analyse et de conseil de haute qualité.\n\nDans un contexte marqué par l’accélération de notre développement dans la région du Languedoc Roussillon, nous recherchons un(e) Technicien(ne) de laboratoire polyvalent(e) pour notre plateau technique situé à Montpellier .\n\nDans une organisation en mode start-up, vous ferez partie d’une nouvelle équipe dans des locaux neufs.\n\nDynamisme, organisation, travail en équipe et polyvalence sont les maîtres mots pour vous lancer dans l’aventure et pour accompagner nos patients dans leur parcours de soins.\n\nAu cœur de l’action, vous rejoignez une structure en plein essor et une équipe dynamique. Prêt à relever le défi ?\n\nDescription du poste\n\nNous recherchons dans le cadre d'un CDI à temps plein un(e) Technicien(ne) de laboratoire Polyvalent(e) au sein de notre laboratoire à partir de février 2027\n\nMissions\n\n• Pilotage de la phase analytique : avec la réalisation et la validation technique des analyses automatisées (biochimie, sérologie, hémostase, hématologie, électrophorèses…), ainsi que la réception et préparation des prélèvements de microbiologie (lecture microscopique des examens directs, mise en culture).\n• Participation à la démarche qualité : Contribuer à la mise en œuvre et à l'amélioration continue du système qualité du laboratoire.\n• Gestion du stock de consommables : Commander, réceptionner et vérifier les stocks.\n• Tri des échantillons : Centrifuger, décanter et coliser les échantillons\n• Prélèvements : Réaliser des prélèvements sanguins au sein du laboratoire, en respectant les protocoles en vigueur et en assurant une prise en charge bienveillante et sécurisée des patients.\n• Accueil : assurer un accueil chaleureux, informer les patients sur le déroulement des prélèvements et répondre à leurs questions.\n• Administratif : Réaliser l'enregistrement et le suivi des dossiers patients.\n• Participation à la phase pré-analytique : en assurant le fonctionnement/ la maintenance des automates, la réception et la préparation des échantillons.\n• Entretien : Préparer et maintenir en bon état les salles de prélèvements.\n• Délai : Information des patients sur le délai de rendu des résultats.\n\nEurofins est engagé dans une politique en faveur de l'insertion des travailleurs handicapés. Une adaptation au poste selon les profils sera étudiée.\n\nQualifications\n\nPrérequis indispensables :\n\n• Être titulaire d’un diplôme de technicien de laboratoire de biologie médicale\n• Obtention du Certificat de Capacité à Effectuer des Prélèvements Sanguins (CCEPS)\n• Numéro RPPS obligatoire.\n\nVous avez idéalement une expérience en laboratoire d’analyses médicales et une connaissance des logiciels de gestion de laboratoire. Toutefois, les débutants sont également les bienvenus : une formation est prévue à l'embauche.\n\nQualités Requises\n\n• Rigueur et sens de l'organisation\n• Esprit d'équipe et bon relationnel\n• Capacité à travailler avec précision et autonomie\n• Sens du service rendu aux patients et du respect des procédures\n\nInformations complémentaires\n\nConditions Salariales\n\nRémunération : selon profil\n\nTemps de travail annualisé.\n\nPoste à pourvoir : à partir de février 2027\n\nHoraires\n\n• 35 heures hebdomadaires en moyenne (annualisation), avec des horaires variables selon les horaires d’ouvertures et de fermeture du laboratoire.\n\nAvantages\n\n• Mobilité verte : 10 € NET /mois (en cas de déplacement principalement à vélo)\n• La prise en charge à 50% des abonnements de transports en commun\n• Mutuelle : prise en charge à hauteur de 50% par l'employeur\n• Tickets restaurants pris en charge à 50% par l’employeur\n• Actions de développement et d’habilitation au poste\n• Congés exceptionnels\n• Mise à disposition d’une salle de repas sur place\n• Équipement fourni : Blouse, gants, masques\n\nÊtes-vous prêt à retrousser vos manches de blouse ? Postulez dès maintenant\n\nJe suis intéressé(e)",
+   "description": "Intitulé du poste : stage 6 mois assurance qualité conditionnement clinique\n\n• Lieu : Montpellier\n• A partir de : mars 2027\n\nÀ propos du poste\n\nEn tant que stagiaire au sein de notre équipe Qualité Opérationnelle tu vas participer à des missions à forte valeur ajoutée sur le secteur du conditionnement de produits cliniques. Prêt à commencer ?\n\nPrêt(e) à développer tes compétences tout en participant à l’avenir de la santé ? Chez Sanofi, tu auras la liberté d’apprendre, de poser des questions et de donner vie à tes idées, le tout soutenu par des mentors inspirants et des équipes collaboratives.\n\nÀ Propos De Sanofi\n\nSanofi est une entreprise biopharmaceutique qui innove en R&D et exploite l'IA à grande échelle pour améliorer la vie des gens et créer de la croissance à long terme. Notre compréhension approfondie du système immunitaire – et notre pipeline innovant – nous permet d’inventer des médicaments et des vaccins qui traitent et protègent des millions de personnes dans le monde entier. Ensemble, nous poursuivons les miracles de la science pour améliorer la vie des gens.\n\nPrincipales Responsabilités\n\n• Participer à l’identification et à la mise en œuvre d’actions d’amélioration continue au sein du service\n• Prendre part à l’optimisation des processus qualité\n• Aider à la mise en place d’un outil de suivi de l’activité\n• Contribuer à la création d’un parcours pour les nouveaux arrivants\n• Accompagner les groupes de travail des secteurs opérationnels de conditionnement\n• Collaborer avec les différents interlocuteurs pour assurer le lien entre les équipes terrain et les exigences qualité\n\nÀ propos de toi\n\n• Compétences techniques et relationnelles : aisance relationnelle, dynamisme, proactivité. Connaissances de BPF et guidelines ICH\n• Éducation : bac+ 5/bac+6 en pharmacie ou en qualité\n• Langues : anglais intermédiaire\n\nPourquoi nous choisir ?\n\n• Lance ta carrière dans une entreprise qui investit en toi, et te donne les moyens de réinventer ce qui est possible.\n• Construis ton avenir avec les outils les plus récents, l’innovation digitale et un apprentissage continu pour toujours garder une longueur d’avance.\n• Évolue dans une entreprise engagée où ta voix compte et où ton travail améliore la vie de millions de personnes.\n• Épanouis-toi dans des environnements inclusifs et flexibles qui soutiennent ton bien-être personnel et professionnel.\n• Une gratification de stage attractive.\n• Selon votre site de rattachement, l’accès à un restaurant d’entreprise avec une participation de Sanofi.\n• Notre processus de recrutement a été pensé pour être rapide et efficace. Si votre candidature est retenue, vous recevrez un appel de notre recruteur.se pour un premier échange téléphonique puis pour rencontrer rapidement le ou la manager.\n\nToujours Progresser. Découvrir l’extraordinaire .\n\nRejoins Sanofi et entre dans une nouvelle ère de la science – où ton parcours peut être aussi transformateur que le travail que nous accomplissons. Nous investissons en toi pour que tu ailles plus loin, tu accélères ta réflexion et tu accomplisses ce qui n’a jamais été fait auparavant. Tu contribueras à repousser les limites, à bousculer les conventions et à concevoir des solutions plus intelligentes pour les communautés que nous servons. Prêt·e à poursuivre les miracles de la science et à améliorer la vie des gens ? Poursuivons le progrès et découvrons l’extraordinaire – ensemble.\n\nChez Sanofi, nous croyons dans l’égalité des chances, sans distinction de race, de couleur, d’ascendance, de religion, de sexe, d’origine, d’orientation sexuelle, d’âge, de citoyenneté, d’état civil, de handicap, d’identité de genre ou de tout autre critère protégé par la loi.",
    "liens": [
     {
      "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/technicien-de-laboratoire-polyvalent-montpellier-f-h-at-eurofins-4503482476"
+     "url": "https://fr.linkedin.com/jobs/view/stage-6-mois-assurance-qualit%C3%A9-conditionnement-clinique-at-sanofi-4486838875"
     }
    ],
-   "premiere_vue": "2026-12-04",
+   "premiere_vue": "2026-12-16",
    "derniere_vue": "2026-12-18",
    "agro": false,
    "lat": 43.61,
@@ -97,29 +120,6 @@
    "lat": 43.3178,
    "lon": 3.2909,
    "commune": "Villeneuve-lès-Béziers"
-  },
-  {
-   "id": "b563f9b370d7",
-   "titre": "stage 6 mois assurance qualité conditionnement clinique",
-   "entreprise": "Sanofi",
-   "lieu": "Montpellier",
-   "contrat": "",
-   "salaire": "",
-   "date_pub": "2026-12-16",
-   "extrait": "",
-   "description": "Intitulé du poste : stage 6 mois assurance qualité conditionnement clinique\n\n• Lieu : Montpellier\n• A partir de : mars 2027\n\nÀ propos du poste\n\nEn tant que stagiaire au sein de notre équipe Qualité Opérationnelle tu vas participer à des missions à forte valeur ajoutée sur le secteur du conditionnement de produits cliniques. Prêt à commencer ?\n\nPrêt(e) à développer tes compétences tout en participant à l’avenir de la santé ? Chez Sanofi, tu auras la liberté d’apprendre, de poser des questions et de donner vie à tes idées, le tout soutenu par des mentors inspirants et des équipes collaboratives.\n\nÀ Propos De Sanofi\n\nSanofi est une entreprise biopharmaceutique qui innove en R&D et exploite l'IA à grande échelle pour améliorer la vie des gens et créer de la croissance à long terme. Notre compréhension approfondie du système immunitaire – et notre pipeline innovant – nous permet d’inventer des médicaments et des vaccins qui traitent et protègent des millions de personnes dans le monde entier. Ensemble, nous poursuivons les miracles de la science pour améliorer la vie des gens.\n\nPrincipales Responsabilités\n\n• Participer à l’identification et à la mise en œuvre d’actions d’amélioration continue au sein du service\n• Prendre part à l’optimisation des processus qualité\n• Aider à la mise en place d’un outil de suivi de l’activité\n• Contribuer à la création d’un parcours pour les nouveaux arrivants\n• Accompagner les groupes de travail des secteurs opérationnels de conditionnement\n• Collaborer avec les différents interlocuteurs pour assurer le lien entre les équipes terrain et les exigences qualité\n\nÀ propos de toi\n\n• Compétences techniques et relationnelles : aisance relationnelle, dynamisme, proactivité. Connaissances de BPF et guidelines ICH\n• Éducation : bac+ 5/bac+6 en pharmacie ou en qualité\n• Langues : anglais intermédiaire\n\nPourquoi nous choisir ?\n\n• Lance ta carrière dans une entreprise qui investit en toi, et te donne les moyens de réinventer ce qui est possible.\n• Construis ton avenir avec les outils les plus récents, l’innovation digitale et un apprentissage continu pour toujours garder une longueur d’avance.\n• Évolue dans une entreprise engagée où ta voix compte et où ton travail améliore la vie de millions de personnes.\n• Épanouis-toi dans des environnements inclusifs et flexibles qui soutiennent ton bien-être personnel et professionnel.\n• Une gratification de stage attractive.\n• Selon votre site de rattachement, l’accès à un restaurant d’entreprise avec une participation de Sanofi.\n• Notre processus de recrutement a été pensé pour être rapide et efficace. Si votre candidature est retenue, vous recevrez un appel de notre recruteur.se pour un premier échange téléphonique puis pour rencontrer rapidement le ou la manager.\n\nToujours Progresser. Découvrir l’extraordinaire .\n\nRejoins Sanofi et entre dans une nouvelle ère de la science – où ton parcours peut être aussi transformateur que le travail que nous accomplissons. Nous investissons en toi pour que tu ailles plus loin, tu accélères ta réflexion et tu accomplisses ce qui n’a jamais été fait auparavant. Tu contribueras à repousser les limites, à bousculer les conventions et à concevoir des solutions plus intelligentes pour les communautés que nous servons. Prêt·e à poursuivre les miracles de la science et à améliorer la vie des gens ? Poursuivons le progrès et découvrons l’extraordinaire – ensemble.\n\nChez Sanofi, nous croyons dans l’égalité des chances, sans distinction de race, de couleur, d’ascendance, de religion, de sexe, d’origine, d’orientation sexuelle, d’âge, de citoyenneté, d’état civil, de handicap, d’identité de genre ou de tout autre critère protégé par la loi.",
-   "liens": [
-    {
-     "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/stage-6-mois-assurance-qualit%C3%A9-conditionnement-clinique-at-sanofi-4486838875"
-    }
-   ],
-   "premiere_vue": "2026-12-16",
-   "derniere_vue": "2026-12-18",
-   "agro": false,
-   "lat": 43.61,
-   "lon": 3.8742,
-   "commune": "Montpellier"
   },
   {
    "id": "8675d86c572c",
@@ -168,29 +168,6 @@
    "commune": "Saint-Félix-de-Lodez"
   },
   {
-   "id": "b4c3e2d01dab",
-   "titre": "Technicien de laboratoire Montpellier multi-sites F/H",
-   "entreprise": "Etablissement français du sang",
-   "lieu": "Montpellier",
-   "contrat": "CDI",
-   "salaire": "",
-   "date_pub": "2026-12-15",
-   "extrait": "L’EFS recrute un technicien de laboratoire multi-sites à Montpellier, en immuno-hématologie, délivrance et distribution de produits sanguins labiles. Vous contrôlerez les prescriptions et les tubes, réaliserez les examens et contrôles qualité, transmettrez les résultats, suivrez réactifs, matériel et procédures, et délivrerez les produits sanguins. Le poste exige un diplôme autorisant l’exercice d",
-   "description": "L’EFS recrute un technicien de laboratoire multi-sites à Montpellier, en immuno-hématologie, délivrance et distribution de produits sanguins labiles. Vous contrôlerez les prescriptions et les tubes, réaliserez les examens et contrôles qualité, transmettrez les résultats, suivrez réactifs, matériel et procédures, et délivrerez les produits sanguins. Le poste exige un diplôme autorisant l’exercice de technicien de laboratoire médical, une vaccination contre l’hépatite B à jour, de la rigueur et un bon esprit d’équipe.\n• Réaliser les examens d’immuno-hématologie de laboratoire et les contrôles qualité.\n• Assurer la conformité des tubes et des prescriptions, puis transmettre les résultats.\n• Délivrer les produits sanguins labiles aux établissements de santé partenaires.\n• Vous êtes titulaire d'un diplôme autorisant l'exercice de technicien de laboratoire médical (article L.4352-2 à L.4352-3-2 du code de la santé publique + arrêté du 04/11/1976).\n• Vaccination hépatite B à jour.\n• Rigueur, sens du travail d'équipe tout en cultivant l’autonomie.",
-   "liens": [
-    {
-     "source": "Welcome to the Jungle",
-     "url": "https://www.welcometothejungle.com/fr/companies/etablissement-francais-du-sang-1/jobs/technicien-de-laboratoire-montpellier-multi-sites-f-h_montpellier_EFDS_w5521YZ"
-    }
-   ],
-   "premiere_vue": "2026-12-16",
-   "derniere_vue": "2026-12-18",
-   "agro": false,
-   "lat": 43.61,
-   "lon": 3.8742,
-   "commune": "Montpellier"
-  },
-  {
    "id": "4091acfceeb4",
    "titre": "Technicien de laboratoire Montpellier multi-sites F/H",
    "entreprise": "EFS",
@@ -235,6 +212,29 @@
    "lat": 43.3844,
    "lon": 3.6441,
    "commune": "Sète"
+  },
+  {
+   "id": "b4c3e2d01dab",
+   "titre": "Technicien de laboratoire Montpellier multi-sites F/H",
+   "entreprise": "Etablissement français du sang",
+   "lieu": "Montpellier",
+   "contrat": "CDI",
+   "salaire": "",
+   "date_pub": "2026-12-15",
+   "extrait": "L’EFS recrute un technicien de laboratoire multi-sites à Montpellier, en immuno-hématologie, délivrance et distribution de produits sanguins labiles. Vous contrôlerez les prescriptions et les tubes, réaliserez les examens et contrôles qualité, transmettrez les résultats, suivrez réactifs, matériel et procédures, et délivrerez les produits sanguins. Le poste exige un diplôme autorisant l’exercice d",
+   "description": "L’EFS recrute un technicien de laboratoire multi-sites à Montpellier, en immuno-hématologie, délivrance et distribution de produits sanguins labiles. Vous contrôlerez les prescriptions et les tubes, réaliserez les examens et contrôles qualité, transmettrez les résultats, suivrez réactifs, matériel et procédures, et délivrerez les produits sanguins. Le poste exige un diplôme autorisant l’exercice de technicien de laboratoire médical, une vaccination contre l’hépatite B à jour, de la rigueur et un bon esprit d’équipe.\n• Réaliser les examens d’immuno-hématologie de laboratoire et les contrôles qualité.\n• Assurer la conformité des tubes et des prescriptions, puis transmettre les résultats.\n• Délivrer les produits sanguins labiles aux établissements de santé partenaires.\n• Vous êtes titulaire d'un diplôme autorisant l'exercice de technicien de laboratoire médical (article L.4352-2 à L.4352-3-2 du code de la santé publique + arrêté du 04/11/1976).\n• Vaccination hépatite B à jour.\n• Rigueur, sens du travail d'équipe tout en cultivant l’autonomie.",
+   "liens": [
+    {
+     "source": "Welcome to the Jungle",
+     "url": "https://www.welcometothejungle.com/fr/companies/etablissement-francais-du-sang-1/jobs/technicien-de-laboratoire-montpellier-multi-sites-f-h_montpellier_EFDS_w5521YZ"
+    }
+   ],
+   "premiere_vue": "2026-12-16",
+   "derniere_vue": "2026-12-18",
+   "agro": false,
+   "lat": 43.61,
+   "lon": 3.8742,
+   "commune": "Montpellier"
   },
   {
    "id": "fed650605220",
@@ -536,29 +536,6 @@
    "commune": "Montpellier"
   },
   {
-   "id": "c71d50e94de4",
-   "titre": "Responsable QHSE en secteur industriel (F/H)",
-   "entreprise": "DMS Imaging | DMS Group",
-   "lieu": "Gallargues-le-Montueux",
-   "contrat": "",
-   "salaire": "",
-   "date_pub": "2026-12-09",
-   "extrait": "",
-   "description": "Le rôle\nAPELEM / DMS Group recrute un(e) Responsable QHSE , rattaché(e) directement au Directeur des Opérations .\nUn poste clé au cœur des opérations , avec une forte proximité terrain et un impact direct sur la performance , dans un environnement industriel exigeant et engagé dans une démarche de progrès durable.\nVotre rôle\nLe Responsable QHSE définit, pilote et fait évoluer la politique et le système de management QHSE afin de garantir la conformité des produits, des processus et des activités de l'entreprise aux exigences applicables et de contribuer durablement à sa performance.\nIl assure le management et développe le pôle QHSE, structure les démarches de maîtrise des risques et d'amélioration continue et accompagne les métiers dans le développement de processus robustes et performants.\nIl conseille et alerte la Direction sur les enjeux, risques et opportunités QHSE et représente l'entreprise auprès des organismes et autorités relevant de son domaine.\nVos missions :\nPilotage du système QHSE\n• Définir et déployer les orientations QHSE en cohérence avec les objectifs de l'entreprise\n\n• Garantir la conformité et l'efficacité du système de management\n\n• Piloter les certifications, audits et inspections\n\n• Organiser l'évaluation de la performance QHSE et proposer les évolutions nécessaires\n\nMaîtrise des risques et conformité\n• Garantir l'identification et la maîtrise des risques QHSE\n\n• Assurer la veille et la prise en compte des exigences applicables\n\n• Arbitrer les situations présentant des enjeux significatifs de conformité ou de sécurité\n\n• Exercer un rôle d'alerte auprès de la Direction\n\nPerformance et amélioration continue\n• Exploiter les données, événements et retours d'expérience pour définir les priorités d'amélioration\n\n• Piloter les démarches d'amélioration à enjeux significatifs\n\n• Promouvoir la résolution structurée des problèmes et la maîtrise des causes racines\n\n• Évaluer l'efficacité des dispositifs QHSE\n\nManagement du pôle QHSE\n• Organiser et piloter l'activité du pôle\n\n• Définir les priorités et répartir les responsabilités\n\n• Manager les collaborateurs et développer leurs compétences et leur autonomie\n\n• Assurer la cohérence et la complémentarité des différents domaines du pôle\n\nAccompagnement et représentation\n• Conseiller la Direction et les responsables opérationnels\n\n• Accompagner les pilotes de processus dans la maîtrise de leurs enjeux QHSE\n\n• Représenter l'entreprise auprès des organismes, autorités et parties prenantes relevant de son domaine\n\n• Développer une culture QHSE partagée dans l'entreprise\n\nExpérience :\nVous justifiez de 5 ans d’expérience minimum sur un poste similaire dans l’industrie médicale, pharmaceutique ou technologique, avec une expertise avérée en management de la qualité et en conformité réglementaire.\nFormation :\nVous bénéficiez d'une formation Bac +5 ou équivalent en sciences de l’ingénieur ou QHSE.\nQualification :\nCompétences techniques\n• Connaissances approfondies des normes de Management de la Qualité et de l’Environnement : ISO 13485, ISO 9001, 21 CFR 820 (USA) et du règlement européen 2017/745\n\n• Connaissances générales des référentiels qualité : audit (ISO 19011), gestion des risques (ISO 14971), ISO 14001 et 45001…\n\n• Solide culture QHSE\n\n• Maîtrise des outils et méthodes de résolution de problèmes et d’amélioration continue.\n\n• Bonne compréhension des processus industriels et opérationnels.\n\n• Connaissances générales du fonctionnement des dispositifs à rayon X\n\n• Maîtrise de l'anglais professionnel.\n\n• Bonnes connaissances de l'ERP\n\n• Compétences managériales confirmées\n\nCompétences comportementales\n• Forte orientation terrain et résultats.\n\n• Capacité d’écoute d’analyse et de synthèse.\n\n• Leadership d’influence et posture de partenaire des opérationnels.\n\n• Esprit critique, pragmatisme et pédagogie.\n\n• Capacité à fédérer durablement autour de l’amélioration continue.\n\nDéroulement des entretiens\n• Etude de votre CV - la Lettre de motivation est facultative\n\n• Entretien téléphonique (ou via teams) pour en savoir plus sur vous et en dire plus sur nous\n\n• Entretien avec le Directeur des Opérations et membres de l’équipe, visite du site\n\n• Entretien pour rencontrer la DRH",
-   "liens": [
-    {
-     "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/responsable-qhse-en-secteur-industriel-f-h-at-dms-imaging-dms-group-4499353980"
-    }
-   ],
-   "premiere_vue": "2026-12-09",
-   "derniere_vue": "2026-12-18",
-   "agro": false,
-   "lat": 43.7137,
-   "lon": 4.1708,
-   "commune": "Gallargues-le-Montueux"
-  },
-  {
    "id": "3bf6f53fde4f",
    "titre": "Technicien Production Contrôle Qualité - Région Sud Est (H/F)",
    "entreprise": "Curium Pharma",
@@ -580,6 +557,29 @@
    "lat": 43.8322,
    "lon": 4.3429,
    "commune": "Nîmes"
+  },
+  {
+   "id": "c71d50e94de4",
+   "titre": "Responsable QHSE en secteur industriel (F/H)",
+   "entreprise": "DMS Imaging | DMS Group",
+   "lieu": "Gallargues-le-Montueux",
+   "contrat": "",
+   "salaire": "",
+   "date_pub": "2026-12-09",
+   "extrait": "",
+   "description": "Le rôle\nAPELEM / DMS Group recrute un(e) Responsable QHSE , rattaché(e) directement au Directeur des Opérations .\nUn poste clé au cœur des opérations , avec une forte proximité terrain et un impact direct sur la performance , dans un environnement industriel exigeant et engagé dans une démarche de progrès durable.\nVotre rôle\nLe Responsable QHSE définit, pilote et fait évoluer la politique et le système de management QHSE afin de garantir la conformité des produits, des processus et des activités de l'entreprise aux exigences applicables et de contribuer durablement à sa performance.\nIl assure le management et développe le pôle QHSE, structure les démarches de maîtrise des risques et d'amélioration continue et accompagne les métiers dans le développement de processus robustes et performants.\nIl conseille et alerte la Direction sur les enjeux, risques et opportunités QHSE et représente l'entreprise auprès des organismes et autorités relevant de son domaine.\nVos missions :\nPilotage du système QHSE\n• Définir et déployer les orientations QHSE en cohérence avec les objectifs de l'entreprise\n\n• Garantir la conformité et l'efficacité du système de management\n\n• Piloter les certifications, audits et inspections\n\n• Organiser l'évaluation de la performance QHSE et proposer les évolutions nécessaires\n\nMaîtrise des risques et conformité\n• Garantir l'identification et la maîtrise des risques QHSE\n\n• Assurer la veille et la prise en compte des exigences applicables\n\n• Arbitrer les situations présentant des enjeux significatifs de conformité ou de sécurité\n\n• Exercer un rôle d'alerte auprès de la Direction\n\nPerformance et amélioration continue\n• Exploiter les données, événements et retours d'expérience pour définir les priorités d'amélioration\n\n• Piloter les démarches d'amélioration à enjeux significatifs\n\n• Promouvoir la résolution structurée des problèmes et la maîtrise des causes racines\n\n• Évaluer l'efficacité des dispositifs QHSE\n\nManagement du pôle QHSE\n• Organiser et piloter l'activité du pôle\n\n• Définir les priorités et répartir les responsabilités\n\n• Manager les collaborateurs et développer leurs compétences et leur autonomie\n\n• Assurer la cohérence et la complémentarité des différents domaines du pôle\n\nAccompagnement et représentation\n• Conseiller la Direction et les responsables opérationnels\n\n• Accompagner les pilotes de processus dans la maîtrise de leurs enjeux QHSE\n\n• Représenter l'entreprise auprès des organismes, autorités et parties prenantes relevant de son domaine\n\n• Développer une culture QHSE partagée dans l'entreprise\n\nExpérience :\nVous justifiez de 5 ans d’expérience minimum sur un poste similaire dans l’industrie médicale, pharmaceutique ou technologique, avec une expertise avérée en management de la qualité et en conformité réglementaire.\nFormation :\nVous bénéficiez d'une formation Bac +5 ou équivalent en sciences de l’ingénieur ou QHSE.\nQualification :\nCompétences techniques\n• Connaissances approfondies des normes de Management de la Qualité et de l’Environnement : ISO 13485, ISO 9001, 21 CFR 820 (USA) et du règlement européen 2017/745\n\n• Connaissances générales des référentiels qualité : audit (ISO 19011), gestion des risques (ISO 14971), ISO 14001 et 45001…\n\n• Solide culture QHSE\n\n• Maîtrise des outils et méthodes de résolution de problèmes et d’amélioration continue.\n\n• Bonne compréhension des processus industriels et opérationnels.\n\n• Connaissances générales du fonctionnement des dispositifs à rayon X\n\n• Maîtrise de l'anglais professionnel.\n\n• Bonnes connaissances de l'ERP\n\n• Compétences managériales confirmées\n\nCompétences comportementales\n• Forte orientation terrain et résultats.\n\n• Capacité d’écoute d’analyse et de synthèse.\n\n• Leadership d’influence et posture de partenaire des opérationnels.\n\n• Esprit critique, pragmatisme et pédagogie.\n\n• Capacité à fédérer durablement autour de l’amélioration continue.\n\nDéroulement des entretiens\n• Etude de votre CV - la Lettre de motivation est facultative\n\n• Entretien téléphonique (ou via teams) pour en savoir plus sur vous et en dire plus sur nous\n\n• Entretien avec le Directeur des Opérations et membres de l’équipe, visite du site\n\n• Entretien pour rencontrer la DRH",
+   "liens": [
+    {
+     "source": "LinkedIn",
+     "url": "https://fr.linkedin.com/jobs/view/responsable-qhse-en-secteur-industriel-f-h-at-dms-imaging-dms-group-4499353980"
+    }
+   ],
+   "premiere_vue": "2026-12-09",
+   "derniere_vue": "2026-12-18",
+   "agro": false,
+   "lat": 43.7137,
+   "lon": 4.1708,
+   "commune": "Gallargues-le-Montueux"
   },
   {
    "id": "3cb512cb12d1",
@@ -882,26 +882,26 @@
   },
   {
    "id": "b60fd06f3acf",
-   "titre": "Technicien(ne) laboratoire - analyses chimie des eaux (H/F)",
+   "titre": "Technicien(ne) laboratoire - analyses chimie des eaux H/F",
    "entreprise": "",
-   "lieu": "30 - Générac",
-   "contrat": "CDI",
+   "lieu": "30 - Garons",
+   "contrat": "CDD - 6 Mois",
    "salaire": "",
    "date_pub": "2026-12-02",
    "extrait": "Dans le cadre de son développement, le laboratoire CERECO SUD (accrédité COFRAC) spécialiste des analyses environnementales et agroalimentaires recherche un(e) Technicien(ne) de laboratoire - analyses physico-chimiques environnementales. Rattaché(e) à la Responsable Technique, vos principales responsabilités consisteront à : - Préparer les échantillons et réaliser des analyses dans les différentes",
-   "description": "Dans le cadre de son développement, le laboratoire CERECO SUD (accrédité COFRAC) spécialiste des analyses environnementales et agroalimentaires recherche un(e) Technicien(ne) de laboratoire - analyses physico-chimiques environnementales.\n\nRattaché(e) à la Responsable Technique, vos principales responsabilités consisteront à :\n\n- Préparer les échantillons et réaliser des analyses dans les différentes matrices des eaux (eaux de process , eaux de ressource , eaux de distribution ,eaux de rejets industriels...).\n\n- Collecter les résultats d'analyse et vérifier les données.\n\n- Appliquer les règles d'hygiène, de sécurité et de qualité laboratoire ISO 17025 .\n\n- Participer à la maintenance des appareils de mesures et à la mise en application du système qualité.\n\nVous êtes titulaire d'un Bac + 2/3 en chimie analytique avec idéalement 1 à 2 ans d'expérience dans les secteurs des laboratoires. Vous maîtrisez l'outil informatique (World et Excel).\n\nLocalisation : Garons\n\nDémarrage souhaité : dès que possible\n\nRémunération : selon profil et expérience\n\nAvantages :\n* RTT\n\nLieu du poste : En présentiel",
+   "description": "Dans le cadre de son développement, le laboratoire CERECO SUD (accrédité COFRAC) spécialiste des analyses environnementales et agroalimentaires recherche un(e) Technicien(ne) de laboratoire - analyses physico-chimiques environnementales.\nRattaché(e) à la Responsable Technique, vos principales responsabilités consisteront à :\n- Préparer les échantillons et réaliser des analyses dans les différentes matrices des eaux (eaux de process , eaux de ressource , eaux de distribution ,eaux de rejets industriels...).\n- Collecter les résultats d'analyse et vérifier les données.\n- Appliquer les règles d'hygiène, de sécurité et de qualité laboratoire ISO 17025 .\n- Participer à la maintenance des appareils de mesures et à la mise en application du système qualité.",
    "liens": [
     {
      "source": "France Travail",
-     "url": "https://candidat.francetravail.fr/offres/recherche/detail/9741782"
+     "url": "https://candidat.francetravail.fr/offres/recherche/detail/9418909"
     }
    ],
    "premiere_vue": "2026-12-02",
    "derniere_vue": "2026-12-18",
    "agro": false,
-   "lat": 43.719,
-   "lon": 4.3587,
-   "commune": "Générac"
+   "lat": 43.7706,
+   "lon": 4.4397,
+   "commune": "Garons"
   },
   {
    "id": "1c2aab5255c1",
