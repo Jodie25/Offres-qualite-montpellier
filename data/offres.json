@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-19T15:34+00:00",
+ "maj": "2026-12-19T19:57+00:00",
  "centre": [
   43.5732,
   3.8329
@@ -53,29 +53,6 @@
    "commune": "Vergèze"
   },
   {
-   "id": "e8135e47a49c",
-   "titre": "Global MDM Data Quality Manager",
-   "entreprise": "Mars",
-   "lieu": "Aimargues",
-   "contrat": "",
-   "salaire": "",
-   "date_pub": "2026-12-17",
-   "extrait": "",
-   "description": "Job Description\n\nThe Global Master Data Quality Manager defines and operates a consistent framework for measuring master data quality and MDM service performance across Royal Canin. The role turns domain requirements into reliable reporting and clear executive insight, enabling Data Owners and Stewards to prioritise action and improve business outcomes.\n\nKey Responsibilities\n\nPlease list the most important and relevant responsibilities\n\nPerformance Framework and Standards\n\n• Work with the MDM Director to determine and periodically review MDM service level agreements (SLAs), key performance indicators (KPIs), targets and escalation thresholds aligned with business priorities.\n• Define common data quality measures, calculation methods, definitions and reporting standards across RC MDM, while allowing justified domain specific views.\n• Establish baselines and a consistent approach to measuring both data inputs (such as completeness and accuracy) and master data lifecycle processes (such as create and update master data).\n\nDomain Reporting and Delivery\n\n• Support Global Business Data Leads in identifying and specifying domain specific data quality reporting needs, including critical data elements, rules, dimensions and drill downs.\n• Work with DT teams to translate reporting requirements into data sources, controls, dashboards and reports that support MDM data quality needs.\n• Validate reporting outputs with Stewards and stakeholders; document metric definitions, lineage, ownership and limitations to build confidence in the results.\n\nManagement Insight and Governance\n\n• Develop and continuously improve the MDM data quality reporting pack, including an executive summary of trends, risks and continued non-compliance across all domains.\n• Provide regular, comparable performance reporting for the MDM Director, Data Owners, Leads and relevant governance forums; highlight missed SLAs, material exceptions and cross domain dependencies.\n• Use insight from the reporting to support prioritisation, root cause investigation and tracking of corrective actions with the accountable Data Owners, Leads and operational teams.\n\nContinuous Improvement\n\n• Review the usefulness, accuracy and adoption of measures and reports; simplify and automate production where appropriate.\n• Identify gaps in data quality controls and reporting coverage, and coordinate improvements with Leads, DT teams, functional experts and operational teams.\n\nContext and Scope\n\nThis global role works across Royal Canin master data domains, markets and transformation initiatives. It partners with the MDM Director, Data Owners, Global Business Data Leads, Functional Experts, MGS MDM Operations, and DT reporting teams. Data Owners remain accountable for business changes and resolution of impacts in their functions; this role provides consistent measures and insight to support their decisions. Position based at the Royal Canin HQ Campus in Aimargues.\n\nJob Specifications/Qualifications\n\nEducation & Professional Qualifications\n\n• Bachelor’s degree in Data Management, Information Systems, Analytics, Business or a related discipline. Data governance or data quality certification preferred.\n\nKnowledge / Experience\n\n• 5 - 10 years experience in master data management, data quality, analytics or performance reporting in a complex global organisation.\n• Strong knowledge of data quality dimensions, KPI design, reporting controls and business processes.\n• Experience gathering requirements with business stakeholders and delivering reports with technology teams.\n• Ability to interpret trends and communicate concise executive insight.\n• Familiarity with enterprise systems and data visualisation tools preferred.\n• Experience supporting Master Data Management (MDM) processes across business domains.\n• Familiarity with enterprise systems such as SAP, Salesforce, or similar (preferred).\n• Strong understanding of business processes and data flows.\n• Ability to work with stakeholders and support change in a global or matrix environment\n\nWhat can you expect from Mars?\n\nWork with diverse and talented Associates, all guided by the Five Principles.\n\nJoin a purpose driven company, where we’re striving to build the world we want tomorrow, today.\n\nA strong focus on learning and development support from day one, including access to our in-house Mars University.\n\nAn industry competitive salary and benefits package, including company bonus.\n\n#TBdigital",
-   "liens": [
-    {
-     "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/global-mdm-data-quality-manager-at-mars-4494913251"
-    }
-   ],
-   "premiere_vue": "2026-12-19",
-   "derniere_vue": "2026-12-19",
-   "agro": false,
-   "lat": 43.6667,
-   "lon": 4.201,
-   "commune": "Aimargues"
-  },
-  {
    "id": "f006edf94098",
    "titre": "Technicien de laboratoire Polyvalent Montpellier F/H",
    "entreprise": "Eurofins",
@@ -120,6 +97,29 @@
    "lat": 43.3481,
    "lon": 3.2342,
    "commune": "Béziers"
+  },
+  {
+   "id": "e8135e47a49c",
+   "titre": "Global MDM Data Quality Manager",
+   "entreprise": "Mars",
+   "lieu": "Aimargues",
+   "contrat": "",
+   "salaire": "",
+   "date_pub": "2026-12-17",
+   "extrait": "",
+   "description": "Job Description\n\nThe Global Master Data Quality Manager defines and operates a consistent framework for measuring master data quality and MDM service performance across Royal Canin. The role turns domain requirements into reliable reporting and clear executive insight, enabling Data Owners and Stewards to prioritise action and improve business outcomes.\n\nKey Responsibilities\n\nPlease list the most important and relevant responsibilities\n\nPerformance Framework and Standards\n\n• Work with the MDM Director to determine and periodically review MDM service level agreements (SLAs), key performance indicators (KPIs), targets and escalation thresholds aligned with business priorities.\n• Define common data quality measures, calculation methods, definitions and reporting standards across RC MDM, while allowing justified domain specific views.\n• Establish baselines and a consistent approach to measuring both data inputs (such as completeness and accuracy) and master data lifecycle processes (such as create and update master data).\n\nDomain Reporting and Delivery\n\n• Support Global Business Data Leads in identifying and specifying domain specific data quality reporting needs, including critical data elements, rules, dimensions and drill downs.\n• Work with DT teams to translate reporting requirements into data sources, controls, dashboards and reports that support MDM data quality needs.\n• Validate reporting outputs with Stewards and stakeholders; document metric definitions, lineage, ownership and limitations to build confidence in the results.\n\nManagement Insight and Governance\n\n• Develop and continuously improve the MDM data quality reporting pack, including an executive summary of trends, risks and continued non-compliance across all domains.\n• Provide regular, comparable performance reporting for the MDM Director, Data Owners, Leads and relevant governance forums; highlight missed SLAs, material exceptions and cross domain dependencies.\n• Use insight from the reporting to support prioritisation, root cause investigation and tracking of corrective actions with the accountable Data Owners, Leads and operational teams.\n\nContinuous Improvement\n\n• Review the usefulness, accuracy and adoption of measures and reports; simplify and automate production where appropriate.\n• Identify gaps in data quality controls and reporting coverage, and coordinate improvements with Leads, DT teams, functional experts and operational teams.\n\nContext and Scope\n\nThis global role works across Royal Canin master data domains, markets and transformation initiatives. It partners with the MDM Director, Data Owners, Global Business Data Leads, Functional Experts, MGS MDM Operations, and DT reporting teams. Data Owners remain accountable for business changes and resolution of impacts in their functions; this role provides consistent measures and insight to support their decisions. Position based at the Royal Canin HQ Campus in Aimargues.\n\nJob Specifications/Qualifications\n\nEducation & Professional Qualifications\n\n• Bachelor’s degree in Data Management, Information Systems, Analytics, Business or a related discipline. Data governance or data quality certification preferred.\n\nKnowledge / Experience\n\n• 5 - 10 years experience in master data management, data quality, analytics or performance reporting in a complex global organisation.\n• Strong knowledge of data quality dimensions, KPI design, reporting controls and business processes.\n• Experience gathering requirements with business stakeholders and delivering reports with technology teams.\n• Ability to interpret trends and communicate concise executive insight.\n• Familiarity with enterprise systems and data visualisation tools preferred.\n• Experience supporting Master Data Management (MDM) processes across business domains.\n• Familiarity with enterprise systems such as SAP, Salesforce, or similar (preferred).\n• Strong understanding of business processes and data flows.\n• Ability to work with stakeholders and support change in a global or matrix environment\n\nWhat can you expect from Mars?\n\nWork with diverse and talented Associates, all guided by the Five Principles.\n\nJoin a purpose driven company, where we’re striving to build the world we want tomorrow, today.\n\nA strong focus on learning and development support from day one, including access to our in-house Mars University.\n\nAn industry competitive salary and benefits package, including company bonus.\n\n#TBdigital",
+   "liens": [
+    {
+     "source": "LinkedIn",
+     "url": "https://fr.linkedin.com/jobs/view/global-mdm-data-quality-manager-at-mars-4494913251"
+    }
+   ],
+   "premiere_vue": "2026-12-19",
+   "derniere_vue": "2026-12-19",
+   "agro": false,
+   "lat": 43.6667,
+   "lon": 4.201,
+   "commune": "Aimargues"
   },
   {
    "id": "5e861dcf2488",
@@ -191,29 +191,6 @@
    "commune": "Nîmes"
   },
   {
-   "id": "1294806d97b8",
-   "titre": "Technicien.ne de laboratoire (H/F)",
-   "entreprise": "MAISON JEANJEAN",
-   "lieu": "Saint-Félix-de-Lodez",
-   "contrat": "",
-   "salaire": "",
-   "date_pub": "2026-12-15",
-   "extrait": "",
-   "description": "RESPONSABILITÉS :\nRattaché(e) au Directeur des Vins, vous jouez un rôle essentiel dans le contrôle de la qualité de nos vins et la fiabilité des résultats analytiques. Vous travaillez en étroite collaboration avec les services Qualité, Achats Vins, Chais et Conditionnement. À ce titre, vos principales missions sont les suivantes : - Réaliser les analyses en laboratoire - Garantir la fiabilité des analyses et le bon fonctionnement des équipements - Participer au contrôle qualité et à la sécurité alimentaire - Assurer la communication et la traçabilité des résultats - Contribuer au bon fonctionnement du service\nPROFIL RECHERCHÉ :\nTitulaire d'une formation de niveau Bac+2 de type BTS dans le domaine des analyses de laboratoire, de la chimie ou équivalent, vous souhaitez mettre en pratique vos connaissances et développer vos compétences dans le secteur vitivinicole. Une première expérience en laboratoire, acquise dans le cadre d'un stage, d'une alternance ou d'un premier emploi, serait appréciée. Les profils juniors sont les bienvenus ! Idéalement, vous disposez de connaissances dans le domaine du vin et des analyses œnologiques. Pour réussir dans vos missions : - Vous maîtrisez les techniques d'analyse en laboratoire ainsi que les bonnes pratiques de manipulation ; - Vous êtes rigoureux(se), méthodique et organisé(e) ; - Vous êtes reconnu(e) pour votre fiabilité et votre sens du détail ; - Vous êtes à l'aise avec les outils informatiques ; - Vous appréciez le travail en équipe et les échanges avec différents interlocuteurs ; - Vous faites preuve de polyvalence, de curiosité et d'une réelle envie d'apprendre ; - Vous êtes sensibilisé(e) aux règles d'hygiène, de qualité et de sécurité alimentaire. Vous souhaitez évoluer dans un environnement alliant technicité, qualité et univers du vin ? Rejoignez-nous !\n• Profil recherché\n• Expérience : Débutant accepté",
-   "liens": [
-    {
-     "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/technicien-ne-de-laboratoire-h-f-4501848418"
-    }
-   ],
-   "premiere_vue": "2026-12-03",
-   "derniere_vue": "2026-12-19",
-   "agro": false,
-   "lat": 43.6595,
-   "lon": 3.4682,
-   "commune": "Saint-Félix-de-Lodez"
-  },
-  {
    "id": "4091acfceeb4",
    "titre": "Technicien de laboratoire Montpellier multi-sites F/H",
    "entreprise": "EFS",
@@ -235,6 +212,29 @@
    "lat": 43.61,
    "lon": 3.8742,
    "commune": "Montpellier"
+  },
+  {
+   "id": "1294806d97b8",
+   "titre": "Technicien.ne de laboratoire (H/F)",
+   "entreprise": "MAISON JEANJEAN",
+   "lieu": "Saint-Félix-de-Lodez",
+   "contrat": "",
+   "salaire": "",
+   "date_pub": "2026-12-15",
+   "extrait": "",
+   "description": "RESPONSABILITÉS :\nRattaché(e) au Directeur des Vins, vous jouez un rôle essentiel dans le contrôle de la qualité de nos vins et la fiabilité des résultats analytiques. Vous travaillez en étroite collaboration avec les services Qualité, Achats Vins, Chais et Conditionnement. À ce titre, vos principales missions sont les suivantes : - Réaliser les analyses en laboratoire - Garantir la fiabilité des analyses et le bon fonctionnement des équipements - Participer au contrôle qualité et à la sécurité alimentaire - Assurer la communication et la traçabilité des résultats - Contribuer au bon fonctionnement du service\nPROFIL RECHERCHÉ :\nTitulaire d'une formation de niveau Bac+2 de type BTS dans le domaine des analyses de laboratoire, de la chimie ou équivalent, vous souhaitez mettre en pratique vos connaissances et développer vos compétences dans le secteur vitivinicole. Une première expérience en laboratoire, acquise dans le cadre d'un stage, d'une alternance ou d'un premier emploi, serait appréciée. Les profils juniors sont les bienvenus ! Idéalement, vous disposez de connaissances dans le domaine du vin et des analyses œnologiques. Pour réussir dans vos missions : - Vous maîtrisez les techniques d'analyse en laboratoire ainsi que les bonnes pratiques de manipulation ; - Vous êtes rigoureux(se), méthodique et organisé(e) ; - Vous êtes reconnu(e) pour votre fiabilité et votre sens du détail ; - Vous êtes à l'aise avec les outils informatiques ; - Vous appréciez le travail en équipe et les échanges avec différents interlocuteurs ; - Vous faites preuve de polyvalence, de curiosité et d'une réelle envie d'apprendre ; - Vous êtes sensibilisé(e) aux règles d'hygiène, de qualité et de sécurité alimentaire. Vous souhaitez évoluer dans un environnement alliant technicité, qualité et univers du vin ? Rejoignez-nous !\n• Profil recherché\n• Expérience : Débutant accepté",
+   "liens": [
+    {
+     "source": "LinkedIn",
+     "url": "https://fr.linkedin.com/jobs/view/technicien-ne-de-laboratoire-h-f-4501848418"
+    }
+   ],
+   "premiere_vue": "2026-12-03",
+   "derniere_vue": "2026-12-19",
+   "agro": false,
+   "lat": 43.6595,
+   "lon": 3.4682,
+   "commune": "Saint-Félix-de-Lodez"
   },
   {
    "id": "b4c3e2d01dab",
