@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-19T19:57+00:00",
+ "maj": "2026-12-20T11:03+00:00",
  "centre": [
   43.5732,
   3.8329
@@ -46,11 +46,34 @@
     }
    ],
    "premiere_vue": "2026-12-17",
-   "derniere_vue": "2026-12-19",
+   "derniere_vue": "2026-12-20",
    "agro": false,
    "lat": 43.7341,
    "lon": 4.2332,
    "commune": "Vergèze"
+  },
+  {
+   "id": "e8135e47a49c",
+   "titre": "Global MDM Data Quality Manager",
+   "entreprise": "Mars",
+   "lieu": "Aimargues",
+   "contrat": "",
+   "salaire": "",
+   "date_pub": "2026-12-17",
+   "extrait": "",
+   "description": "Job Description\n\nThe Global Master Data Quality Manager defines and operates a consistent framework for measuring master data quality and MDM service performance across Royal Canin. The role turns domain requirements into reliable reporting and clear executive insight, enabling Data Owners and Stewards to prioritise action and improve business outcomes.\n\nKey Responsibilities\n\nPlease list the most important and relevant responsibilities\n\nPerformance Framework and Standards\n\n• Work with the MDM Director to determine and periodically review MDM service level agreements (SLAs), key performance indicators (KPIs), targets and escalation thresholds aligned with business priorities.\n• Define common data quality measures, calculation methods, definitions and reporting standards across RC MDM, while allowing justified domain specific views.\n• Establish baselines and a consistent approach to measuring both data inputs (such as completeness and accuracy) and master data lifecycle processes (such as create and update master data).\n\nDomain Reporting and Delivery\n\n• Support Global Business Data Leads in identifying and specifying domain specific data quality reporting needs, including critical data elements, rules, dimensions and drill downs.\n• Work with DT teams to translate reporting requirements into data sources, controls, dashboards and reports that support MDM data quality needs.\n• Validate reporting outputs with Stewards and stakeholders; document metric definitions, lineage, ownership and limitations to build confidence in the results.\n\nManagement Insight and Governance\n\n• Develop and continuously improve the MDM data quality reporting pack, including an executive summary of trends, risks and continued non-compliance across all domains.\n• Provide regular, comparable performance reporting for the MDM Director, Data Owners, Leads and relevant governance forums; highlight missed SLAs, material exceptions and cross domain dependencies.\n• Use insight from the reporting to support prioritisation, root cause investigation and tracking of corrective actions with the accountable Data Owners, Leads and operational teams.\n\nContinuous Improvement\n\n• Review the usefulness, accuracy and adoption of measures and reports; simplify and automate production where appropriate.\n• Identify gaps in data quality controls and reporting coverage, and coordinate improvements with Leads, DT teams, functional experts and operational teams.\n\nContext and Scope\n\nThis global role works across Royal Canin master data domains, markets and transformation initiatives. It partners with the MDM Director, Data Owners, Global Business Data Leads, Functional Experts, MGS MDM Operations, and DT reporting teams. Data Owners remain accountable for business changes and resolution of impacts in their functions; this role provides consistent measures and insight to support their decisions. Position based at the Royal Canin HQ Campus in Aimargues.\n\nJob Specifications/Qualifications\n\nEducation & Professional Qualifications\n\n• Bachelor’s degree in Data Management, Information Systems, Analytics, Business or a related discipline. Data governance or data quality certification preferred.\n\nKnowledge / Experience\n\n• 5 - 10 years experience in master data management, data quality, analytics or performance reporting in a complex global organisation.\n• Strong knowledge of data quality dimensions, KPI design, reporting controls and business processes.\n• Experience gathering requirements with business stakeholders and delivering reports with technology teams.\n• Ability to interpret trends and communicate concise executive insight.\n• Familiarity with enterprise systems and data visualisation tools preferred.\n• Experience supporting Master Data Management (MDM) processes across business domains.\n• Familiarity with enterprise systems such as SAP, Salesforce, or similar (preferred).\n• Strong understanding of business processes and data flows.\n• Ability to work with stakeholders and support change in a global or matrix environment\n\nWhat can you expect from Mars?\n\nWork with diverse and talented Associates, all guided by the Five Principles.\n\nJoin a purpose driven company, where we’re striving to build the world we want tomorrow, today.\n\nA strong focus on learning and development support from day one, including access to our in-house Mars University.\n\nAn industry competitive salary and benefits package, including company bonus.\n\n#TBdigital",
+   "liens": [
+    {
+     "source": "LinkedIn",
+     "url": "https://fr.linkedin.com/jobs/view/global-mdm-data-quality-manager-at-mars-4494913251"
+    }
+   ],
+   "premiere_vue": "2026-12-19",
+   "derniere_vue": "2026-12-20",
+   "agro": false,
+   "lat": 43.6667,
+   "lon": 4.201,
+   "commune": "Aimargues"
   },
   {
    "id": "f006edf94098",
@@ -69,7 +92,7 @@
     }
    ],
    "premiere_vue": "2026-12-04",
-   "derniere_vue": "2026-12-19",
+   "derniere_vue": "2026-12-20",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -92,34 +115,11 @@
     }
    ],
    "premiere_vue": "2026-12-17",
-   "derniere_vue": "2026-12-19",
+   "derniere_vue": "2026-12-20",
    "agro": false,
    "lat": 43.3481,
    "lon": 3.2342,
    "commune": "Béziers"
-  },
-  {
-   "id": "e8135e47a49c",
-   "titre": "Global MDM Data Quality Manager",
-   "entreprise": "Mars",
-   "lieu": "Aimargues",
-   "contrat": "",
-   "salaire": "",
-   "date_pub": "2026-12-17",
-   "extrait": "",
-   "description": "Job Description\n\nThe Global Master Data Quality Manager defines and operates a consistent framework for measuring master data quality and MDM service performance across Royal Canin. The role turns domain requirements into reliable reporting and clear executive insight, enabling Data Owners and Stewards to prioritise action and improve business outcomes.\n\nKey Responsibilities\n\nPlease list the most important and relevant responsibilities\n\nPerformance Framework and Standards\n\n• Work with the MDM Director to determine and periodically review MDM service level agreements (SLAs), key performance indicators (KPIs), targets and escalation thresholds aligned with business priorities.\n• Define common data quality measures, calculation methods, definitions and reporting standards across RC MDM, while allowing justified domain specific views.\n• Establish baselines and a consistent approach to measuring both data inputs (such as completeness and accuracy) and master data lifecycle processes (such as create and update master data).\n\nDomain Reporting and Delivery\n\n• Support Global Business Data Leads in identifying and specifying domain specific data quality reporting needs, including critical data elements, rules, dimensions and drill downs.\n• Work with DT teams to translate reporting requirements into data sources, controls, dashboards and reports that support MDM data quality needs.\n• Validate reporting outputs with Stewards and stakeholders; document metric definitions, lineage, ownership and limitations to build confidence in the results.\n\nManagement Insight and Governance\n\n• Develop and continuously improve the MDM data quality reporting pack, including an executive summary of trends, risks and continued non-compliance across all domains.\n• Provide regular, comparable performance reporting for the MDM Director, Data Owners, Leads and relevant governance forums; highlight missed SLAs, material exceptions and cross domain dependencies.\n• Use insight from the reporting to support prioritisation, root cause investigation and tracking of corrective actions with the accountable Data Owners, Leads and operational teams.\n\nContinuous Improvement\n\n• Review the usefulness, accuracy and adoption of measures and reports; simplify and automate production where appropriate.\n• Identify gaps in data quality controls and reporting coverage, and coordinate improvements with Leads, DT teams, functional experts and operational teams.\n\nContext and Scope\n\nThis global role works across Royal Canin master data domains, markets and transformation initiatives. It partners with the MDM Director, Data Owners, Global Business Data Leads, Functional Experts, MGS MDM Operations, and DT reporting teams. Data Owners remain accountable for business changes and resolution of impacts in their functions; this role provides consistent measures and insight to support their decisions. Position based at the Royal Canin HQ Campus in Aimargues.\n\nJob Specifications/Qualifications\n\nEducation & Professional Qualifications\n\n• Bachelor’s degree in Data Management, Information Systems, Analytics, Business or a related discipline. Data governance or data quality certification preferred.\n\nKnowledge / Experience\n\n• 5 - 10 years experience in master data management, data quality, analytics or performance reporting in a complex global organisation.\n• Strong knowledge of data quality dimensions, KPI design, reporting controls and business processes.\n• Experience gathering requirements with business stakeholders and delivering reports with technology teams.\n• Ability to interpret trends and communicate concise executive insight.\n• Familiarity with enterprise systems and data visualisation tools preferred.\n• Experience supporting Master Data Management (MDM) processes across business domains.\n• Familiarity with enterprise systems such as SAP, Salesforce, or similar (preferred).\n• Strong understanding of business processes and data flows.\n• Ability to work with stakeholders and support change in a global or matrix environment\n\nWhat can you expect from Mars?\n\nWork with diverse and talented Associates, all guided by the Five Principles.\n\nJoin a purpose driven company, where we’re striving to build the world we want tomorrow, today.\n\nA strong focus on learning and development support from day one, including access to our in-house Mars University.\n\nAn industry competitive salary and benefits package, including company bonus.\n\n#TBdigital",
-   "liens": [
-    {
-     "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/global-mdm-data-quality-manager-at-mars-4494913251"
-    }
-   ],
-   "premiere_vue": "2026-12-19",
-   "derniere_vue": "2026-12-19",
-   "agro": false,
-   "lat": 43.6667,
-   "lon": 4.201,
-   "commune": "Aimargues"
   },
   {
    "id": "5e861dcf2488",
@@ -138,7 +138,7 @@
     }
    ],
    "premiere_vue": "2026-12-16",
-   "derniere_vue": "2026-12-19",
+   "derniere_vue": "2026-12-20",
    "agro": false,
    "lat": 43.3178,
    "lon": 3.2909,
@@ -161,7 +161,7 @@
     }
    ],
    "premiere_vue": "2026-12-16",
-   "derniere_vue": "2026-12-19",
+   "derniere_vue": "2026-12-20",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -191,29 +191,6 @@
    "commune": "Nîmes"
   },
   {
-   "id": "4091acfceeb4",
-   "titre": "Technicien de laboratoire Montpellier multi-sites F/H",
-   "entreprise": "EFS",
-   "lieu": "Montpellier",
-   "contrat": "",
-   "salaire": "",
-   "date_pub": "2026-12-15",
-   "extrait": "",
-   "description": "Vous êtes technicien de laboratoire et souhaitez exercer différemment votre métier ?\n\nParticiper à une mission de santé publique vitale au service des patients est important pour vous ?\n\nA l’EFS, sauver des vies, c’est la raison pour laquelle nous nous levons tous les matins !\n\nEt nous avons la chance de compter sur la générosité de plus d’un million de donneurs de sang et sur le professionnalisme de 10 000 collaborateurs formant une chaîne solidaire.\n\nEn tant que technicien de laboratoire (en immuno-hématologie (IH) / délivrance (DEL) / distribution de produits sanguins labiles), votre rôle sera essentiel : mettre tout votre savoir-faire technique pour répondre aux besoin des patients, des prescripteurs et des établissements de santé.\n\nAu sein de nos laboratoires d’IH-Del, vous réaliserez des examens IH de laboratoire et vous effectuerez la distribution/délivrance des produits sanguins labiles à nos partenaires, les établissements de santé.\n\nEt concrètement, quel sera votre quotidien ?\n\n🩸 Assurer la conformité des tubes et prescriptions\n\n🩸 Réaliser les examens et contrôles qualité\n\n🩸 Assurer la transmission des résultats\n\n🩸 Participer à la gestion des réactifs et du matériel ainsi qu’au suivi des procédures\n\n🩸 Délivrer les produits sanguins labiles\n\nPour en savoir davantage, découvrez les témoignages de nos ambassadeurs.\n\nEn nous rejoignant, vous prendrez part à une véritable aventure collective ✨\n\nDéposez votre candidature, nous l’étudierons avec autant de soin que celui que nos équipes apportent aux poches de sang que nous prélevons chez les donneurs !\n\n• L’activité fonctionne de manière planifiée sur 8 semaines, ce qui vous permet d’anticiper votre organisation, tant professionnelle que personnelle.\n• La délivrance de produits sanguins aux malades se fait 7J/7 et 24H/24. Les horaires de travail sont planifiés en gardes pour assurer la continuité de notre mission de service public (travail de nuit en fonction des besoins, week-ends, jours fériés).\n• Vous travaillez au sein d’une équipe avec la possibilité de solliciter un conseil biologique sur site ou à distance.\n• Poste de technicien de laboratoire multi-sites : le site de rattachement est l'EFS de Montpellier mais des déplacements ponctuels, sur les sites de Béziers et Sète pourront être demandés en fonction des nécessités de la planification.\n\n• Vous êtes titulaire d'un diplôme autorisant l'exercice de technicien de laboratoire médical (article L.4352-2 à L.4352-3-2 du code de la santé publique + arrêté du 04/11/1976).\n• Vaccination hépatite B à jour.\n• Rigueur, sens du travail d'équipe tout en cultivant l’autonomie.",
-   "liens": [
-    {
-     "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/technicien-de-laboratoire-montpellier-multi-sites-f-h-at-efs-4502717452"
-    }
-   ],
-   "premiere_vue": "2026-12-16",
-   "derniere_vue": "2026-12-19",
-   "agro": false,
-   "lat": 43.61,
-   "lon": 3.8742,
-   "commune": "Montpellier"
-  },
-  {
    "id": "1294806d97b8",
    "titre": "Technicien.ne de laboratoire (H/F)",
    "entreprise": "MAISON JEANJEAN",
@@ -230,11 +207,34 @@
     }
    ],
    "premiere_vue": "2026-12-03",
-   "derniere_vue": "2026-12-19",
+   "derniere_vue": "2026-12-20",
    "agro": false,
    "lat": 43.6595,
    "lon": 3.4682,
    "commune": "Saint-Félix-de-Lodez"
+  },
+  {
+   "id": "4091acfceeb4",
+   "titre": "Technicien de laboratoire Montpellier multi-sites F/H",
+   "entreprise": "EFS",
+   "lieu": "Montpellier",
+   "contrat": "",
+   "salaire": "",
+   "date_pub": "2026-12-15",
+   "extrait": "",
+   "description": "Vous êtes technicien de laboratoire et souhaitez exercer différemment votre métier ?\n\nParticiper à une mission de santé publique vitale au service des patients est important pour vous ?\n\nA l’EFS, sauver des vies, c’est la raison pour laquelle nous nous levons tous les matins !\n\nEt nous avons la chance de compter sur la générosité de plus d’un million de donneurs de sang et sur le professionnalisme de 10 000 collaborateurs formant une chaîne solidaire.\n\nEn tant que technicien de laboratoire (en immuno-hématologie (IH) / délivrance (DEL) / distribution de produits sanguins labiles), votre rôle sera essentiel : mettre tout votre savoir-faire technique pour répondre aux besoin des patients, des prescripteurs et des établissements de santé.\n\nAu sein de nos laboratoires d’IH-Del, vous réaliserez des examens IH de laboratoire et vous effectuerez la distribution/délivrance des produits sanguins labiles à nos partenaires, les établissements de santé.\n\nEt concrètement, quel sera votre quotidien ?\n\n🩸 Assurer la conformité des tubes et prescriptions\n\n🩸 Réaliser les examens et contrôles qualité\n\n🩸 Assurer la transmission des résultats\n\n🩸 Participer à la gestion des réactifs et du matériel ainsi qu’au suivi des procédures\n\n🩸 Délivrer les produits sanguins labiles\n\nPour en savoir davantage, découvrez les témoignages de nos ambassadeurs.\n\nEn nous rejoignant, vous prendrez part à une véritable aventure collective ✨\n\nDéposez votre candidature, nous l’étudierons avec autant de soin que celui que nos équipes apportent aux poches de sang que nous prélevons chez les donneurs !\n\n• L’activité fonctionne de manière planifiée sur 8 semaines, ce qui vous permet d’anticiper votre organisation, tant professionnelle que personnelle.\n• La délivrance de produits sanguins aux malades se fait 7J/7 et 24H/24. Les horaires de travail sont planifiés en gardes pour assurer la continuité de notre mission de service public (travail de nuit en fonction des besoins, week-ends, jours fériés).\n• Vous travaillez au sein d’une équipe avec la possibilité de solliciter un conseil biologique sur site ou à distance.\n• Poste de technicien de laboratoire multi-sites : le site de rattachement est l'EFS de Montpellier mais des déplacements ponctuels, sur les sites de Béziers et Sète pourront être demandés en fonction des nécessités de la planification.\n\n• Vous êtes titulaire d'un diplôme autorisant l'exercice de technicien de laboratoire médical (article L.4352-2 à L.4352-3-2 du code de la santé publique + arrêté du 04/11/1976).\n• Vaccination hépatite B à jour.\n• Rigueur, sens du travail d'équipe tout en cultivant l’autonomie.",
+   "liens": [
+    {
+     "source": "LinkedIn",
+     "url": "https://fr.linkedin.com/jobs/view/technicien-de-laboratoire-montpellier-multi-sites-f-h-at-efs-4502717452"
+    }
+   ],
+   "premiere_vue": "2026-12-16",
+   "derniere_vue": "2026-12-20",
+   "agro": false,
+   "lat": 43.61,
+   "lon": 3.8742,
+   "commune": "Montpellier"
   },
   {
    "id": "b4c3e2d01dab",
@@ -253,7 +253,7 @@
     }
    ],
    "premiere_vue": "2026-12-16",
-   "derniere_vue": "2026-12-18",
+   "derniere_vue": "2026-12-20",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -299,7 +299,7 @@
     }
    ],
    "premiere_vue": "2026-12-02",
-   "derniere_vue": "2026-12-19",
+   "derniere_vue": "2026-12-20",
    "agro": false,
    "lat": 43.6831,
    "lon": 3.8447,
@@ -322,7 +322,7 @@
     }
    ],
    "premiere_vue": "2026-12-14",
-   "derniere_vue": "2026-12-19",
+   "derniere_vue": "2026-12-20",
    "agro": false,
    "lat": 43.7596,
    "lon": 4.2675,
@@ -368,7 +368,7 @@
     }
    ],
    "premiere_vue": "2026-12-12",
-   "derniere_vue": "2026-12-19",
+   "derniere_vue": "2026-12-20",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -391,7 +391,7 @@
     }
    ],
    "premiere_vue": "2026-12-11",
-   "derniere_vue": "2026-12-19",
+   "derniere_vue": "2026-12-20",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -414,7 +414,7 @@
     }
    ],
    "premiere_vue": "2026-12-11",
-   "derniere_vue": "2026-12-19",
+   "derniere_vue": "2026-12-20",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -437,7 +437,7 @@
     }
    ],
    "premiere_vue": "2026-12-08",
-   "derniere_vue": "2026-12-19",
+   "derniere_vue": "2026-12-20",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -506,7 +506,7 @@
     }
    ],
    "premiere_vue": "2026-12-14",
-   "derniere_vue": "2026-12-19",
+   "derniere_vue": "2026-12-20",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -529,7 +529,7 @@
     }
    ],
    "premiere_vue": "2026-12-10",
-   "derniere_vue": "2026-12-19",
+   "derniere_vue": "2026-12-20",
    "agro": false,
    "lat": 43.7343,
    "lon": 4.193,
@@ -575,7 +575,7 @@
     }
    ],
    "premiere_vue": "2026-12-09",
-   "derniere_vue": "2026-12-19",
+   "derniere_vue": "2026-12-20",
    "agro": false,
    "lat": 43.7137,
    "lon": 4.1708,
@@ -598,7 +598,7 @@
     }
    ],
    "premiere_vue": "2026-12-09",
-   "derniere_vue": "2026-12-19",
+   "derniere_vue": "2026-12-20",
    "agro": false,
    "lat": 43.8322,
    "lon": 4.3429,
@@ -621,7 +621,7 @@
     }
    ],
    "premiere_vue": "2026-12-08",
-   "derniere_vue": "2026-12-19",
+   "derniere_vue": "2026-12-20",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -720,6 +720,29 @@
    "commune": "Vergèze"
   },
   {
+   "id": "1ac633935c1f",
+   "titre": "Intership - Software Quality Assurance Engineer M/F",
+   "entreprise": "Sim&Cure",
+   "lieu": "Montpellier",
+   "contrat": "",
+   "salaire": "",
+   "date_pub": "2026-12-04",
+   "extrait": "",
+   "description": "Description\n\nFondée en 2014 et située dans le dynamique écosystème des technologies médicales à Montpellier, en France, Sim&Cure est une start-up numérique axée sur l'amélioration des traitements neurovasculaires des anévrysmes cérébraux avec une suite logicielle propriétaire (dispositif médical de classe IIa avec marquage CE et FDA 510k), qui a déjà été utilisée pour traiter 10000+ patients dans 500+ hôpitaux. Sim&Cure a remporté le prestigieux contexte national i-Lab deux fois en 2014 et 2015, i-Nov en 2020, et I-Demo en 2023. La Start-Up est soutenue par les fonds IT-Translation et Elaia Partners.\n\nMissions\n\nRattaché(e) à l’équipe Qualité Logiciel, vous interviendrez sur les activités suivantes :\n\n• Suivi, implémentation et évolution des tests automatiques (tests fonctionnels, de non-régression, de performance).\n• Maintenance et optimisation des infrastructures de tests.\n• Administration et amélioration de la plateforme d’intégration continue (Jenkins).\n• Gestion et maintenance des environnements de tests (VMWare, Parallels Desktop).\n• Maintenance et développement d’outils d’automatisation à la demande.\n• Participation active aux campagnes de vérification des différentes versions de nos produits.\n• Analyse, suivi et gestion des anomalies en lien avec les équipes de développement.\n\nProfil\n\nProfil recherché\n\n• Formation supérieure en informatique, génie logiciel ou équivalent.\n• Connaissances en programmation Python, de préférence avec le framework SquishQt.\n• Capacité à travailler en équipe dans un environnement technique exigeant.\n• Rigoureux·se, proactif·ve et pouvant faire preuve d'autonomie dans vos tâches, vous montrez de l'intérêt pour le secteur médical.\n\nCompétences techniques\n\n• Outils d’intégration continue : Jenkins.\n• Virtualisation et gestion d’environnements : VMWare, Parallels Desktop.\n• Bon niveau de programmation en Python.\n• Bonnes connaissances de Git\n• Anglais écrit, lu et parlé.\n\nQualités attendues\n\n• Rigueur et sens de la qualité.\n• Esprit d’analyse et de synthèse.\n• Autonomie et proactivité.\n• Bon relationnel et capacité à collaborer avec des équipes pluridisciplinaires.\n\nPostuler",
+   "liens": [
+    {
+     "source": "LinkedIn",
+     "url": "https://fr.linkedin.com/jobs/view/intership-software-quality-assurance-engineer-m-f-at-sim-cure-4496129206"
+    }
+   ],
+   "premiere_vue": "2026-12-02",
+   "derniere_vue": "2026-12-20",
+   "agro": false,
+   "lat": 43.61,
+   "lon": 3.8742,
+   "commune": "Montpellier"
+  },
+  {
    "id": "e983afc0140d",
    "titre": "Employé de production laboratoire alimentaire F/H",
    "entreprise": "Areas France",
@@ -736,7 +759,7 @@
     }
    ],
    "premiere_vue": "2026-12-04",
-   "derniere_vue": "2026-12-19",
+   "derniere_vue": "2026-12-20",
    "agro": true,
    "lat": 43.61,
    "lon": 3.8742,
@@ -766,29 +789,6 @@
    "commune": "Montpellier"
   },
   {
-   "id": "1ac633935c1f",
-   "titre": "Intership - Software Quality Assurance Engineer M/F",
-   "entreprise": "Sim&Cure",
-   "lieu": "Montpellier",
-   "contrat": "",
-   "salaire": "",
-   "date_pub": "2026-12-04",
-   "extrait": "",
-   "description": "Description\n\nFondée en 2014 et située dans le dynamique écosystème des technologies médicales à Montpellier, en France, Sim&Cure est une start-up numérique axée sur l'amélioration des traitements neurovasculaires des anévrysmes cérébraux avec une suite logicielle propriétaire (dispositif médical de classe IIa avec marquage CE et FDA 510k), qui a déjà été utilisée pour traiter 10000+ patients dans 500+ hôpitaux. Sim&Cure a remporté le prestigieux contexte national i-Lab deux fois en 2014 et 2015, i-Nov en 2020, et I-Demo en 2023. La Start-Up est soutenue par les fonds IT-Translation et Elaia Partners.\n\nMissions\n\nRattaché(e) à l’équipe Qualité Logiciel, vous interviendrez sur les activités suivantes :\n\n• Suivi, implémentation et évolution des tests automatiques (tests fonctionnels, de non-régression, de performance).\n• Maintenance et optimisation des infrastructures de tests.\n• Administration et amélioration de la plateforme d’intégration continue (Jenkins).\n• Gestion et maintenance des environnements de tests (VMWare, Parallels Desktop).\n• Maintenance et développement d’outils d’automatisation à la demande.\n• Participation active aux campagnes de vérification des différentes versions de nos produits.\n• Analyse, suivi et gestion des anomalies en lien avec les équipes de développement.\n\nProfil\n\nProfil recherché\n\n• Formation supérieure en informatique, génie logiciel ou équivalent.\n• Connaissances en programmation Python, de préférence avec le framework SquishQt.\n• Capacité à travailler en équipe dans un environnement technique exigeant.\n• Rigoureux·se, proactif·ve et pouvant faire preuve d'autonomie dans vos tâches, vous montrez de l'intérêt pour le secteur médical.\n\nCompétences techniques\n\n• Outils d’intégration continue : Jenkins.\n• Virtualisation et gestion d’environnements : VMWare, Parallels Desktop.\n• Bon niveau de programmation en Python.\n• Bonnes connaissances de Git\n• Anglais écrit, lu et parlé.\n\nQualités attendues\n\n• Rigueur et sens de la qualité.\n• Esprit d’analyse et de synthèse.\n• Autonomie et proactivité.\n• Bon relationnel et capacité à collaborer avec des équipes pluridisciplinaires.\n\nPostuler",
-   "liens": [
-    {
-     "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/intership-software-quality-assurance-engineer-m-f-at-sim-cure-4496129206"
-    }
-   ],
-   "premiere_vue": "2026-12-02",
-   "derniere_vue": "2026-12-14",
-   "agro": false,
-   "lat": 43.61,
-   "lon": 3.8742,
-   "commune": "Montpellier"
-  },
-  {
    "id": "debfbb5b43c0",
    "titre": "Global Quality and Food Safety Specialist H/F/X",
    "entreprise": "Mars",
@@ -805,7 +805,7 @@
     }
    ],
    "premiere_vue": "2026-12-03",
-   "derniere_vue": "2026-12-19",
+   "derniere_vue": "2026-12-20",
    "agro": true,
    "lat": 43.61,
    "lon": 3.8742,
@@ -828,7 +828,7 @@
     }
    ],
    "premiere_vue": "2026-12-03",
-   "derniere_vue": "2026-12-19",
+   "derniere_vue": "2026-12-20",
    "agro": true,
    "lat": 43.6667,
    "lon": 4.201,
@@ -851,7 +851,7 @@
     }
    ],
    "premiere_vue": "2026-12-03",
-   "derniere_vue": "2026-12-19",
+   "derniere_vue": "2026-12-20",
    "agro": true,
    "lat": 43.8322,
    "lon": 4.3429,
@@ -874,7 +874,7 @@
     }
    ],
    "premiere_vue": "2026-12-02",
-   "derniere_vue": "2026-12-19",
+   "derniere_vue": "2026-12-20",
    "agro": false,
    "lat": 43.6595,
    "lon": 3.4682,
@@ -897,7 +897,7 @@
     }
    ],
    "premiere_vue": "2026-12-02",
-   "derniere_vue": "2026-12-19",
+   "derniere_vue": "2026-12-20",
    "agro": false,
    "lat": 43.6905,
    "lon": 3.9853,
@@ -920,7 +920,7 @@
     }
    ],
    "premiere_vue": "2026-12-02",
-   "derniere_vue": "2026-12-19",
+   "derniere_vue": "2026-12-20",
    "agro": false,
    "lat": 43.7706,
    "lon": 4.4397,
@@ -943,7 +943,7 @@
     }
    ],
    "premiere_vue": "2026-12-02",
-   "derniere_vue": "2026-12-19",
+   "derniere_vue": "2026-12-20",
    "agro": true,
    "lat": 43.61,
    "lon": 3.8742,
@@ -1017,29 +1017,6 @@
    "lat": 43.7343,
    "lon": 4.193,
    "commune": "Aigues-Vives"
-  },
-  {
-   "id": "f881c2f4cf58",
-   "titre": "Agent de contrôle qualité H/F",
-   "entreprise": "Jubil MONTPELLIER",
-   "lieu": "34 - Montpellier",
-   "contrat": "Intérim - 6 Mois",
-   "salaire": "Horaire de 12.31 Euros à 13.0 Euros - primes",
-   "date_pub": "2026-11-29",
-   "extrait": "Jubil intérim est une agence d'emploi de 30 ans d'expérience avec plus de 70 agences. Nous proposons des contrats intérim, CDD, CDI et saisonnier. Nous recherchons pour un de nos clients situé à Montpellier UN AGENT DE CONTROLE QUALITE H/F pour une mission sur le long terme. Contrôle et identification de la conformité et des non-conformités de certains produits, mise en oeuvre des modes opératoire",
-   "description": "Jubil intérim est une agence d'emploi de 30 ans d'expérience avec plus de 70 agences.\nNous proposons des contrats intérim, CDD, CDI et saisonnier.\n\nNous recherchons pour un de nos clients situé à Montpellier UN AGENT DE CONTROLE QUALITE H/F pour une mission sur le long terme.\nContrôle et identification de la conformité et des non-conformités de certains produits, mise en oeuvre des modes opératoires, vérification de la qualité (liste non exhaustive).\n\nNous recherchons une personne autonome avec le sens de l'organisation, de la rigueur et sérieuse",
-   "liens": [
-    {
-     "source": "France Travail",
-     "url": "https://candidat.francetravail.fr/offres/recherche/detail/9325968"
-    }
-   ],
-   "premiere_vue": "2026-11-16",
-   "derniere_vue": "2026-12-01",
-   "agro": false,
-   "lat": 43.61,
-   "lon": 3.8742,
-   "commune": "Montpellier"
   }
  ]
 }
