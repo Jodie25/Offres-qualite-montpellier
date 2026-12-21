@@ -1,11 +1,34 @@
 {
- "maj": "2026-12-20T20:16+00:00",
+ "maj": "2026-12-21T13:28+00:00",
  "centre": [
   43.5732,
   3.8329
  ],
  "rayon_km": 50,
  "offres": [
+  {
+   "id": "4964f45476d7",
+   "titre": "Ingénieure/Ingénieur Qualification validation d'équipements et qualité",
+   "entreprise": "Capgemini Engineering",
+   "lieu": "Montpellier",
+   "contrat": "",
+   "salaire": "",
+   "date_pub": "2026-12-21",
+   "extrait": "",
+   "description": "Nous recherchons un(e) ingénieur(e) en qualification et validation d’équipements pharmaceutiques pour piloter des projets chez notre client acteur majeur de l’industrie pharmaceutique. Vous êtes responsable de la gestion, de la remédiation et de la supervision qualité d’un parc de 300 équipements, au sein d’un environnement exigeant et réglementé.\n\nMissions principales :\n• Réaliser la revue périodique des équipements et assurer leur maintien en conformité.\n• Mettre en place et suivre les opérations de reprise du parc d’équipements.\n• Superviser la qualité et la revue des activités de maintenance.\n• Assurer la métrologie et la qualification d’origine des équipements.\n• Gérer et optimiser les procédures liées à la qualification.\n• Prendre en charge la remédiation de 300 équipements côté Assurance Qualité.\n• Piloter la création et l’animation d’une équipe de remédiation en mode projet.\n\nProfil recherché :\n• Diplôme d’ingénieur ou équivalent en génie pharmaceutique, qualité ou domaines similaires.\n• Expérience confirmée de minimum 8 ans dans le secteur pharmaceutique.\n• Maîtrise des normes et exigences réglementaires applicables aux équipements pharmaceutiques.",
+   "liens": [
+    {
+     "source": "LinkedIn",
+     "url": "https://fr.linkedin.com/jobs/view/ing%C3%A9nieure-ing%C3%A9nieur-qualification-validation-d-%C3%A9quipements-et-qualit%C3%A9-at-capgemini-engineering-4503651815"
+    }
+   ],
+   "premiere_vue": "2026-12-21",
+   "derniere_vue": "2026-12-21",
+   "agro": false,
+   "lat": 43.61,
+   "lon": 3.8742,
+   "commune": "Montpellier"
+  },
   {
    "id": "f28462b0cca8",
    "titre": "Technicien de laboratoire Sète multi-sites F/H",
@@ -23,7 +46,7 @@
     }
    ],
    "premiere_vue": "2026-11-25",
-   "derniere_vue": "2026-12-20",
+   "derniere_vue": "2026-12-21",
    "agro": false,
    "lat": 43.3844,
    "lon": 3.6441,
@@ -46,7 +69,7 @@
     }
    ],
    "premiere_vue": "2026-12-17",
-   "derniere_vue": "2026-12-20",
+   "derniere_vue": "2026-12-21",
    "agro": false,
    "lat": 43.7341,
    "lon": 4.2332,
@@ -69,7 +92,7 @@
     }
    ],
    "premiere_vue": "2026-12-04",
-   "derniere_vue": "2026-12-20",
+   "derniere_vue": "2026-12-21",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -92,7 +115,7 @@
     }
    ],
    "premiere_vue": "2026-12-17",
-   "derniere_vue": "2026-12-20",
+   "derniere_vue": "2026-12-21",
    "agro": false,
    "lat": 43.3481,
    "lon": 3.2342,
@@ -138,7 +161,7 @@
     }
    ],
    "premiere_vue": "2026-12-16",
-   "derniere_vue": "2026-12-20",
+   "derniere_vue": "2026-12-21",
    "agro": false,
    "lat": 43.3178,
    "lon": 3.2909,
@@ -161,7 +184,7 @@
     }
    ],
    "premiere_vue": "2026-12-16",
-   "derniere_vue": "2026-12-20",
+   "derniere_vue": "2026-12-21",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -207,7 +230,7 @@
     }
    ],
    "premiere_vue": "2026-12-03",
-   "derniere_vue": "2026-12-20",
+   "derniere_vue": "2026-12-21",
    "agro": false,
    "lat": 43.6595,
    "lon": 3.4682,
@@ -230,7 +253,7 @@
     }
    ],
    "premiere_vue": "2026-12-16",
-   "derniere_vue": "2026-12-20",
+   "derniere_vue": "2026-12-21",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -299,7 +322,7 @@
     }
    ],
    "premiere_vue": "2026-12-02",
-   "derniere_vue": "2026-12-20",
+   "derniere_vue": "2026-12-21",
    "agro": false,
    "lat": 43.6831,
    "lon": 3.8447,
@@ -368,7 +391,7 @@
     }
    ],
    "premiere_vue": "2026-12-12",
-   "derniere_vue": "2026-12-20",
+   "derniere_vue": "2026-12-21",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -391,7 +414,7 @@
     }
    ],
    "premiere_vue": "2026-12-11",
-   "derniere_vue": "2026-12-20",
+   "derniere_vue": "2026-12-21",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -414,7 +437,7 @@
     }
    ],
    "premiere_vue": "2026-12-11",
-   "derniere_vue": "2026-12-20",
+   "derniere_vue": "2026-12-21",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -437,7 +460,7 @@
     }
    ],
    "premiere_vue": "2026-12-08",
-   "derniere_vue": "2026-12-20",
+   "derniere_vue": "2026-12-21",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -506,7 +529,7 @@
     }
    ],
    "premiere_vue": "2026-12-14",
-   "derniere_vue": "2026-12-20",
+   "derniere_vue": "2026-12-21",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -529,7 +552,7 @@
     }
    ],
    "premiere_vue": "2026-12-10",
-   "derniere_vue": "2026-12-20",
+   "derniere_vue": "2026-12-21",
    "agro": false,
    "lat": 43.7343,
    "lon": 4.193,
@@ -575,7 +598,7 @@
     }
    ],
    "premiere_vue": "2026-12-09",
-   "derniere_vue": "2026-12-20",
+   "derniere_vue": "2026-12-21",
    "agro": false,
    "lat": 43.7137,
    "lon": 4.1708,
@@ -598,7 +621,7 @@
     }
    ],
    "premiere_vue": "2026-12-09",
-   "derniere_vue": "2026-12-20",
+   "derniere_vue": "2026-12-21",
    "agro": false,
    "lat": 43.8322,
    "lon": 4.3429,
@@ -621,7 +644,7 @@
     }
    ],
    "premiere_vue": "2026-12-08",
-   "derniere_vue": "2026-12-20",
+   "derniere_vue": "2026-12-21",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -720,6 +743,29 @@
    "commune": "Vergèze"
   },
   {
+   "id": "1ac633935c1f",
+   "titre": "Intership - Software Quality Assurance Engineer M/F",
+   "entreprise": "Sim&Cure",
+   "lieu": "Montpellier",
+   "contrat": "",
+   "salaire": "",
+   "date_pub": "2026-12-04",
+   "extrait": "",
+   "description": "Description\n\nFondée en 2014 et située dans le dynamique écosystème des technologies médicales à Montpellier, en France, Sim&Cure est une start-up numérique axée sur l'amélioration des traitements neurovasculaires des anévrysmes cérébraux avec une suite logicielle propriétaire (dispositif médical de classe IIa avec marquage CE et FDA 510k), qui a déjà été utilisée pour traiter 10000+ patients dans 500+ hôpitaux. Sim&Cure a remporté le prestigieux contexte national i-Lab deux fois en 2014 et 2015, i-Nov en 2020, et I-Demo en 2023. La Start-Up est soutenue par les fonds IT-Translation et Elaia Partners.\n\nMissions\n\nRattaché(e) à l’équipe Qualité Logiciel, vous interviendrez sur les activités suivantes :\n\n• Suivi, implémentation et évolution des tests automatiques (tests fonctionnels, de non-régression, de performance).\n• Maintenance et optimisation des infrastructures de tests.\n• Administration et amélioration de la plateforme d’intégration continue (Jenkins).\n• Gestion et maintenance des environnements de tests (VMWare, Parallels Desktop).\n• Maintenance et développement d’outils d’automatisation à la demande.\n• Participation active aux campagnes de vérification des différentes versions de nos produits.\n• Analyse, suivi et gestion des anomalies en lien avec les équipes de développement.\n\nProfil\n\nProfil recherché\n\n• Formation supérieure en informatique, génie logiciel ou équivalent.\n• Connaissances en programmation Python, de préférence avec le framework SquishQt.\n• Capacité à travailler en équipe dans un environnement technique exigeant.\n• Rigoureux·se, proactif·ve et pouvant faire preuve d'autonomie dans vos tâches, vous montrez de l'intérêt pour le secteur médical.\n\nCompétences techniques\n\n• Outils d’intégration continue : Jenkins.\n• Virtualisation et gestion d’environnements : VMWare, Parallels Desktop.\n• Bon niveau de programmation en Python.\n• Bonnes connaissances de Git\n• Anglais écrit, lu et parlé.\n\nQualités attendues\n\n• Rigueur et sens de la qualité.\n• Esprit d’analyse et de synthèse.\n• Autonomie et proactivité.\n• Bon relationnel et capacité à collaborer avec des équipes pluridisciplinaires.\n\nPostuler",
+   "liens": [
+    {
+     "source": "LinkedIn",
+     "url": "https://fr.linkedin.com/jobs/view/intership-software-quality-assurance-engineer-m-f-at-sim-cure-4496129206"
+    }
+   ],
+   "premiere_vue": "2026-12-02",
+   "derniere_vue": "2026-12-21",
+   "agro": false,
+   "lat": 43.61,
+   "lon": 3.8742,
+   "commune": "Montpellier"
+  },
+  {
    "id": "e983afc0140d",
    "titre": "Employé de production laboratoire alimentaire F/H",
    "entreprise": "Areas France",
@@ -736,7 +782,7 @@
     }
    ],
    "premiere_vue": "2026-12-04",
-   "derniere_vue": "2026-12-20",
+   "derniere_vue": "2026-12-21",
    "agro": true,
    "lat": 43.61,
    "lon": 3.8742,
@@ -759,30 +805,7 @@
     }
    ],
    "premiere_vue": "2026-12-04",
-   "derniere_vue": "2026-12-20",
-   "agro": false,
-   "lat": 43.61,
-   "lon": 3.8742,
-   "commune": "Montpellier"
-  },
-  {
-   "id": "1ac633935c1f",
-   "titre": "Intership - Software Quality Assurance Engineer M/F",
-   "entreprise": "Sim&Cure",
-   "lieu": "Montpellier",
-   "contrat": "",
-   "salaire": "",
-   "date_pub": "2026-12-04",
-   "extrait": "",
-   "description": "Description\n\nFondée en 2014 et située dans le dynamique écosystème des technologies médicales à Montpellier, en France, Sim&Cure est une start-up numérique axée sur l'amélioration des traitements neurovasculaires des anévrysmes cérébraux avec une suite logicielle propriétaire (dispositif médical de classe IIa avec marquage CE et FDA 510k), qui a déjà été utilisée pour traiter 10000+ patients dans 500+ hôpitaux. Sim&Cure a remporté le prestigieux contexte national i-Lab deux fois en 2014 et 2015, i-Nov en 2020, et I-Demo en 2023. La Start-Up est soutenue par les fonds IT-Translation et Elaia Partners.\n\nMissions\n\nRattaché(e) à l’équipe Qualité Logiciel, vous interviendrez sur les activités suivantes :\n\n• Suivi, implémentation et évolution des tests automatiques (tests fonctionnels, de non-régression, de performance).\n• Maintenance et optimisation des infrastructures de tests.\n• Administration et amélioration de la plateforme d’intégration continue (Jenkins).\n• Gestion et maintenance des environnements de tests (VMWare, Parallels Desktop).\n• Maintenance et développement d’outils d’automatisation à la demande.\n• Participation active aux campagnes de vérification des différentes versions de nos produits.\n• Analyse, suivi et gestion des anomalies en lien avec les équipes de développement.\n\nProfil\n\nProfil recherché\n\n• Formation supérieure en informatique, génie logiciel ou équivalent.\n• Connaissances en programmation Python, de préférence avec le framework SquishQt.\n• Capacité à travailler en équipe dans un environnement technique exigeant.\n• Rigoureux·se, proactif·ve et pouvant faire preuve d'autonomie dans vos tâches, vous montrez de l'intérêt pour le secteur médical.\n\nCompétences techniques\n\n• Outils d’intégration continue : Jenkins.\n• Virtualisation et gestion d’environnements : VMWare, Parallels Desktop.\n• Bon niveau de programmation en Python.\n• Bonnes connaissances de Git\n• Anglais écrit, lu et parlé.\n\nQualités attendues\n\n• Rigueur et sens de la qualité.\n• Esprit d’analyse et de synthèse.\n• Autonomie et proactivité.\n• Bon relationnel et capacité à collaborer avec des équipes pluridisciplinaires.\n\nPostuler",
-   "liens": [
-    {
-     "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/intership-software-quality-assurance-engineer-m-f-at-sim-cure-4496129206"
-    }
-   ],
-   "premiere_vue": "2026-12-02",
-   "derniere_vue": "2026-12-20",
+   "derniere_vue": "2026-12-21",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -805,7 +828,7 @@
     }
    ],
    "premiere_vue": "2026-12-03",
-   "derniere_vue": "2026-12-20",
+   "derniere_vue": "2026-12-21",
    "agro": true,
    "lat": 43.61,
    "lon": 3.8742,
@@ -828,7 +851,7 @@
     }
    ],
    "premiere_vue": "2026-12-03",
-   "derniere_vue": "2026-12-20",
+   "derniere_vue": "2026-12-21",
    "agro": true,
    "lat": 43.6667,
    "lon": 4.201,
@@ -851,7 +874,7 @@
     }
    ],
    "premiere_vue": "2026-12-03",
-   "derniere_vue": "2026-12-20",
+   "derniere_vue": "2026-12-21",
    "agro": true,
    "lat": 43.8322,
    "lon": 4.3429,
@@ -874,34 +897,11 @@
     }
    ],
    "premiere_vue": "2026-12-02",
-   "derniere_vue": "2026-12-20",
+   "derniere_vue": "2026-12-21",
    "agro": false,
    "lat": 43.6595,
    "lon": 3.4682,
    "commune": "Saint-Félix-de-Lodez"
-  },
-  {
-   "id": "b60fd06f3acf",
-   "titre": "Technicien(ne) laboratoire - analyses chimie des eaux H/F",
-   "entreprise": "",
-   "lieu": "30 - Garons",
-   "contrat": "CDD - 6 Mois",
-   "salaire": "",
-   "date_pub": "2026-12-02",
-   "extrait": "Dans le cadre de son développement, le laboratoire CERECO SUD (accrédité COFRAC) spécialiste des analyses environnementales et agroalimentaires recherche un(e) Technicien(ne) de laboratoire - analyses physico-chimiques environnementales. Rattaché(e) à la Responsable Technique, vos principales responsabilités consisteront à : - Préparer les échantillons et réaliser des analyses dans les différentes",
-   "description": "Dans le cadre de son développement, le laboratoire CERECO SUD (accrédité COFRAC) spécialiste des analyses environnementales et agroalimentaires recherche un(e) Technicien(ne) de laboratoire - analyses physico-chimiques environnementales.\nRattaché(e) à la Responsable Technique, vos principales responsabilités consisteront à :\n- Préparer les échantillons et réaliser des analyses dans les différentes matrices des eaux (eaux de process , eaux de ressource , eaux de distribution ,eaux de rejets industriels...).\n- Collecter les résultats d'analyse et vérifier les données.\n- Appliquer les règles d'hygiène, de sécurité et de qualité laboratoire ISO 17025 .\n- Participer à la maintenance des appareils de mesures et à la mise en application du système qualité.",
-   "liens": [
-    {
-     "source": "France Travail",
-     "url": "https://candidat.francetravail.fr/offres/recherche/detail/9418909"
-    }
-   ],
-   "premiere_vue": "2026-12-02",
-   "derniere_vue": "2026-12-20",
-   "agro": false,
-   "lat": 43.7706,
-   "lon": 4.4397,
-   "commune": "Garons"
   },
   {
    "id": "7982969750ee",
@@ -920,11 +920,34 @@
     }
    ],
    "premiere_vue": "2026-12-02",
-   "derniere_vue": "2026-12-20",
+   "derniere_vue": "2026-12-21",
    "agro": false,
    "lat": 43.6905,
    "lon": 3.9853,
    "commune": "Castries"
+  },
+  {
+   "id": "b60fd06f3acf",
+   "titre": "Technicien(ne) laboratoire - analyses chimie des eaux H/F",
+   "entreprise": "",
+   "lieu": "30 - Garons",
+   "contrat": "CDD - 6 Mois",
+   "salaire": "",
+   "date_pub": "2026-12-02",
+   "extrait": "Dans le cadre de son développement, le laboratoire CERECO SUD (accrédité COFRAC) spécialiste des analyses environnementales et agroalimentaires recherche un(e) Technicien(ne) de laboratoire - analyses physico-chimiques environnementales. Rattaché(e) à la Responsable Technique, vos principales responsabilités consisteront à : - Préparer les échantillons et réaliser des analyses dans les différentes",
+   "description": "Dans le cadre de son développement, le laboratoire CERECO SUD (accrédité COFRAC) spécialiste des analyses environnementales et agroalimentaires recherche un(e) Technicien(ne) de laboratoire - analyses physico-chimiques environnementales.\nRattaché(e) à la Responsable Technique, vos principales responsabilités consisteront à :\n- Préparer les échantillons et réaliser des analyses dans les différentes matrices des eaux (eaux de process , eaux de ressource , eaux de distribution ,eaux de rejets industriels...).\n- Collecter les résultats d'analyse et vérifier les données.\n- Appliquer les règles d'hygiène, de sécurité et de qualité laboratoire ISO 17025 .\n- Participer à la maintenance des appareils de mesures et à la mise en application du système qualité.",
+   "liens": [
+    {
+     "source": "France Travail",
+     "url": "https://candidat.francetravail.fr/offres/recherche/detail/9418909"
+    }
+   ],
+   "premiere_vue": "2026-12-02",
+   "derniere_vue": "2026-12-21",
+   "agro": false,
+   "lat": 43.7706,
+   "lon": 4.4397,
+   "commune": "Garons"
   },
   {
    "id": "1c2aab5255c1",
@@ -943,7 +966,7 @@
     }
    ],
    "premiere_vue": "2026-12-02",
-   "derniere_vue": "2026-12-20",
+   "derniere_vue": "2026-12-21",
    "agro": true,
    "lat": 43.61,
    "lon": 3.8742,
@@ -994,29 +1017,6 @@
    "lat": 43.8322,
    "lon": 4.3429,
    "commune": "Nîmes"
-  },
-  {
-   "id": "6a8236582664",
-   "titre": "Technicien contrôle qualité chimique H/F",
-   "entreprise": "Gi Group France",
-   "lieu": "30 - Aigues-Vives",
-   "contrat": "Intérim - 3 Mois",
-   "salaire": "Horaire de 14.0 Euros à 15.0 Euros",
-   "date_pub": "2026-11-30",
-   "extrait": "Vous avez un BAC+2 en chimie ? Vous avez une première expérience en laboratoire d'analyses chimiques? Alors ce poste est pour vous! Gi Life Sciences recrute pour son partenaire, un Technicien de laboratoire Contrôle Qualité H/F ! * Contrat en intérim de 3 mois * Rémunération: 14,06€ brut * Lieu: Aigues-Vives (30) * Horaires du lundi au vendredi Compétences attendues: * LC-UV * Test physique: pH, v",
-   "description": "Vous avez un BAC+2 en chimie ? Vous avez une première expérience en laboratoire d'analyses chimiques? Alors ce poste est pour vous!\n\nGi Life Sciences recrute pour son partenaire, un Technicien de laboratoire Contrôle Qualité H/F !\n\n* Contrat en intérim de 3 mois\n* Rémunération: 14,06€ brut\n* Lieu: Aigues-Vives (30)\n* Horaires du lundi au vendredi\n\nCompétences attendues:\n\n* LC-UV\n* Test physique: pH, viscosité, granulométrie, densité\n* Logiciel Chroméléon\n\nMission:\n\nSous la responsabilité du manager vous réalisez les analyses au sein du laboratoire contrôle Qualité.\n\n* Réaliser les tests physiques (pH,viscosité, ganulométrie, densité,...)\n* Réaliser les analyses des teneurs en matières actives (LC-UV)\n\nPostulez dès maintenant!",
-   "liens": [
-    {
-     "source": "France Travail",
-     "url": "https://candidat.francetravail.fr/offres/recherche/detail/9340844"
-    }
-   ],
-   "premiere_vue": "2026-11-30",
-   "derniere_vue": "2026-12-10",
-   "agro": false,
-   "lat": 43.7343,
-   "lon": 4.193,
-   "commune": "Aigues-Vives"
   }
  ]
 }
