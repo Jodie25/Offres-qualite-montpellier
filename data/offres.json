@@ -1,11 +1,34 @@
 {
- "maj": "2026-12-21T19:56+00:00",
+ "maj": "2026-12-22T12:55+00:00",
  "centre": [
   43.5732,
   3.8329
  ],
  "rayon_km": 50,
  "offres": [
+  {
+   "id": "e4025149e417",
+   "titre": "Auditeur(rice) Qualité - CDD",
+   "entreprise": "Eurofins ADME BIOANALYSES",
+   "lieu": "Vergèze",
+   "contrat": "",
+   "salaire": "",
+   "date_pub": "2026-12-22",
+   "extrait": "",
+   "description": "Dans le cadre d'un contrat à durée déterminée (CDD), nous recherchons un(e) Auditeur(trice) Qualité pour rejoindre notre équipe.\nVous êtes rattaché(e) à la Responsable Assurance Qualité sur le plan hiérarchique.\n\nMissions\nDans le cadre de vos missions,\n• vous assistez la Responsable Assurance Qualité dans l’application des principes des Bonnes Pratiques de Laboratoire et référentiels réglementaires internationaux ; européens et français dans le domaine de la pharmacie, la cosmétique et les médicaments vétérinaires.\n• vous réalisez les audits des dossiers d’études, des procédés et d’installation.\n• vous sensibilisez le personnel à l’assurance qualité.\n• vous participez activement au maintien et à l’amélioration du système de management de la qualité.\n• vous informez régulièrement le Responsable Assurance Qualité de l’avancement de votre travail et de toute déviation constatée.\n• vous proposez la création ou la modification des modes opératoires normalisés (procédures opératoires) en concertation avec le responsable Assurance Qualité.\n\nVotre parcours\nVous justifiez d’une expérience réussie dans une fonction similaire dans le domaine de la bioanalyse et des BPL.\n\nVotre formation\n• Vous avez une formation scientifique (bac+2 minimum) en immunochimie ou en chimie analytique avec une forte appétence pour le domaine de la Qualité\n• La maîtrise de l’anglais parlé et écrit et du Pack Office est indispensable.\n\nVos aptitudes et qualités personnelles\n• Vous êtes rigoureux(se) et avez le sens de l’éthique pour travailler dans un cadre réglementaire (BPL),\n• Vous avez une aisance relationnelle pour interagir avec différents interlocuteurs et aimez le travail en équipe,\n• Autonome, vous savez gérer votre temps pour déterminer les priorités des activités qui vous sont confiées,\n• Vous disposez d’un niveau d’énergie élevé et d’une capacité à travailler sous pression pour faire face aux situations changeantes.\n• Vous disposez d’une capacité à travailler sous pression pour faire face aux situations changeantes.\n\nContact\nSi vous êtes intéressé(e), merci d’adresser votre dossier candidature à : Catherine MAURY (catherine.maury@ba.eurofinseu.com)",
+   "liens": [
+    {
+     "source": "LinkedIn",
+     "url": "https://fr.linkedin.com/jobs/view/auditeur-rice-qualit%C3%A9-cdd-at-eurofins-adme-bioanalyses-4505168737"
+    }
+   ],
+   "premiere_vue": "2026-12-22",
+   "derniere_vue": "2026-12-22",
+   "agro": false,
+   "lat": 43.7341,
+   "lon": 4.2332,
+   "commune": "Vergèze"
+  },
   {
    "id": "4964f45476d7",
    "titre": "Ingénieure/Ingénieur Qualification validation d'équipements et qualité",
@@ -23,7 +46,7 @@
     }
    ],
    "premiere_vue": "2026-12-21",
-   "derniere_vue": "2026-12-21",
+   "derniere_vue": "2026-12-22",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -46,7 +69,7 @@
     }
    ],
    "premiere_vue": "2026-12-02",
-   "derniere_vue": "2026-12-21",
+   "derniere_vue": "2026-12-22",
    "agro": false,
    "lat": 43.6595,
    "lon": 3.4682,
@@ -69,7 +92,7 @@
     }
    ],
    "premiere_vue": "2026-11-25",
-   "derniere_vue": "2026-12-21",
+   "derniere_vue": "2026-12-22",
    "agro": false,
    "lat": 43.3844,
    "lon": 3.6441,
@@ -92,7 +115,7 @@
     }
    ],
    "premiere_vue": "2026-12-17",
-   "derniere_vue": "2026-12-21",
+   "derniere_vue": "2026-12-22",
    "agro": false,
    "lat": 43.7341,
    "lon": 4.2332,
@@ -115,7 +138,7 @@
     }
    ],
    "premiere_vue": "2026-12-04",
-   "derniere_vue": "2026-12-21",
+   "derniere_vue": "2026-12-22",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -138,7 +161,7 @@
     }
    ],
    "premiere_vue": "2026-12-17",
-   "derniere_vue": "2026-12-21",
+   "derniere_vue": "2026-12-22",
    "agro": false,
    "lat": 43.3481,
    "lon": 3.2342,
@@ -184,7 +207,7 @@
     }
    ],
    "premiere_vue": "2026-12-16",
-   "derniere_vue": "2026-12-21",
+   "derniere_vue": "2026-12-22",
    "agro": false,
    "lat": 43.3178,
    "lon": 3.2909,
@@ -207,7 +230,7 @@
     }
    ],
    "premiere_vue": "2026-12-16",
-   "derniere_vue": "2026-12-21",
+   "derniere_vue": "2026-12-22",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -253,7 +276,7 @@
     }
    ],
    "premiere_vue": "2026-12-03",
-   "derniere_vue": "2026-12-21",
+   "derniere_vue": "2026-12-22",
    "agro": false,
    "lat": 43.6595,
    "lon": 3.4682,
@@ -276,7 +299,7 @@
     }
    ],
    "premiere_vue": "2026-12-16",
-   "derniere_vue": "2026-12-21",
+   "derniere_vue": "2026-12-22",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -299,7 +322,7 @@
     }
    ],
    "premiere_vue": "2026-12-16",
-   "derniere_vue": "2026-12-20",
+   "derniere_vue": "2026-12-22",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -345,7 +368,7 @@
     }
    ],
    "premiere_vue": "2026-12-02",
-   "derniere_vue": "2026-12-21",
+   "derniere_vue": "2026-12-22",
    "agro": false,
    "lat": 43.6831,
    "lon": 3.8447,
@@ -368,7 +391,7 @@
     }
    ],
    "premiere_vue": "2026-12-14",
-   "derniere_vue": "2026-12-21",
+   "derniere_vue": "2026-12-22",
    "agro": false,
    "lat": 43.7596,
    "lon": 4.2675,
@@ -414,7 +437,7 @@
     }
    ],
    "premiere_vue": "2026-12-12",
-   "derniere_vue": "2026-12-21",
+   "derniere_vue": "2026-12-22",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -437,7 +460,7 @@
     }
    ],
    "premiere_vue": "2026-12-11",
-   "derniere_vue": "2026-12-21",
+   "derniere_vue": "2026-12-22",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -460,7 +483,7 @@
     }
    ],
    "premiere_vue": "2026-12-11",
-   "derniere_vue": "2026-12-21",
+   "derniere_vue": "2026-12-22",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -483,7 +506,7 @@
     }
    ],
    "premiere_vue": "2026-12-08",
-   "derniere_vue": "2026-12-21",
+   "derniere_vue": "2026-12-22",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -552,7 +575,7 @@
     }
    ],
    "premiere_vue": "2026-12-14",
-   "derniere_vue": "2026-12-21",
+   "derniere_vue": "2026-12-22",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -575,7 +598,7 @@
     }
    ],
    "premiere_vue": "2026-12-10",
-   "derniere_vue": "2026-12-21",
+   "derniere_vue": "2026-12-22",
    "agro": false,
    "lat": 43.7343,
    "lon": 4.193,
@@ -621,7 +644,7 @@
     }
    ],
    "premiere_vue": "2026-12-09",
-   "derniere_vue": "2026-12-21",
+   "derniere_vue": "2026-12-22",
    "agro": false,
    "lat": 43.7137,
    "lon": 4.1708,
@@ -644,7 +667,7 @@
     }
    ],
    "premiere_vue": "2026-12-09",
-   "derniere_vue": "2026-12-21",
+   "derniere_vue": "2026-12-22",
    "agro": false,
    "lat": 43.8322,
    "lon": 4.3429,
@@ -667,7 +690,7 @@
     }
    ],
    "premiere_vue": "2026-12-08",
-   "derniere_vue": "2026-12-21",
+   "derniere_vue": "2026-12-22",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -782,7 +805,7 @@
     }
    ],
    "premiere_vue": "2026-12-02",
-   "derniere_vue": "2026-12-21",
+   "derniere_vue": "2026-12-22",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -805,7 +828,7 @@
     }
    ],
    "premiere_vue": "2026-12-04",
-   "derniere_vue": "2026-12-21",
+   "derniere_vue": "2026-12-22",
    "agro": true,
    "lat": 43.61,
    "lon": 3.8742,
@@ -828,7 +851,7 @@
     }
    ],
    "premiere_vue": "2026-12-04",
-   "derniere_vue": "2026-12-21",
+   "derniere_vue": "2026-12-22",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -851,34 +874,11 @@
     }
    ],
    "premiere_vue": "2026-12-03",
-   "derniere_vue": "2026-12-21",
+   "derniere_vue": "2026-12-22",
    "agro": true,
    "lat": 43.61,
    "lon": 3.8742,
    "commune": "Montpellier"
-  },
-  {
-   "id": "910443fb37e3",
-   "titre": "Global Quality and Food Safety Specialist H/F/X",
-   "entreprise": "Mars",
-   "lieu": "Aimargues",
-   "contrat": "",
-   "salaire": "",
-   "date_pub": "2026-12-03",
-   "extrait": "",
-   "description": "Job Description\n\nGlobal Quality and Food Safety Specialist (H/F/X)\n\nLocation: Aimargues (near Montpellier)\n\nType of contract: Permanent (CDI)\n\nJoin Royal Canin as a Global Quality and Food Safety ! Drive excellence in distribution quality and traceability across our global network. In this role, you’ll lead compliance initiatives, standardize processes, and enhance end-to-end traceability capabilities—ensuring our products meet the highest standards from plant to pet.\n\nWhat are we looking for?\n\n• B.S. or M.S. in Food Science, Quality, or Supply Chain.\n• 5-10 years of experience in Quality and Food Safety Management or Supply Chain, with strong knowledge of distribution quality and traceability standards.\n• Familiarity with ISO 9001, ISO 22000/FSSC, or BRC Storage & Distribution standards.\n• Proficiency in IT systems such as WMS, Agnostic, and SAP.\n• Excellent communication skills (oral and written).\n• Proven ability to lead and influence across regions and functions.\n• Strong understanding of business processes, systems, and change management.\n• Excellent networking skills and ability to deliver projects through others remotely.\n\nWhat will be your key responsibilities?\n\n• Act as the global Quality &Food Safety Specialist for standards and procedures related to Distribution Quality Management, Traceability, Hold & Release, and Product Disposal.\n• Lead global compliance roadmaps for these standards across the distribution network and manufacturing sites where applicable.\n• Ensure calibration and efficiency of gap assessments and define concession needs.\n• Facilitate the RC QiD/QiM Community of Practice (COP), driving collaboration, knowledge sharing, training, and continuous improvement.\n• Provide functional expertise in market traceability IT systems (e.g., Agnostic Corp system) and support global deployment.\n• Offer technical guidance for risk assessments, development, evaluation, and validation of new requirements and capabilities.\n• Serve as the key liaison with Petcare and corporate teams on distribution quality and traceability matters.\n• Maintain regular communication with VCO and R&D/QFS leadership teams and manage escalations when necessary.\n\nWhat can you expect from Mars?\n\n• You will work in a unique campus, which gathers more than 800 Associates working for: the international HQ, the French subsidiary, two laboratories, a kennel and a cattery with more than 200 cats & dogs, and finally the most important factory of the Royal Canin group.\n• Flexible working opportunities.\n• Join a purpose driven company, where we’re striving to build the world we want tomorrow, today.\n• Best-in-class learning and development support from day one, including access to our in-house Mars University.\n\n#mars #royalcanin #bettertogether",
-   "liens": [
-    {
-     "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/global-quality-and-food-safety-specialist-h-f-x-at-mars-4454464469"
-    }
-   ],
-   "premiere_vue": "2026-12-03",
-   "derniere_vue": "2026-12-21",
-   "agro": true,
-   "lat": 43.6667,
-   "lon": 4.201,
-   "commune": "Aimargues"
   },
   {
    "id": "8b966e84e61a",
@@ -897,11 +897,34 @@
     }
    ],
    "premiere_vue": "2026-12-03",
-   "derniere_vue": "2026-12-21",
+   "derniere_vue": "2026-12-22",
    "agro": true,
    "lat": 43.8322,
    "lon": 4.3429,
    "commune": "Nîmes"
+  },
+  {
+   "id": "910443fb37e3",
+   "titre": "Global Quality and Food Safety Specialist H/F/X",
+   "entreprise": "Mars",
+   "lieu": "Aimargues",
+   "contrat": "",
+   "salaire": "",
+   "date_pub": "2026-12-03",
+   "extrait": "",
+   "description": "Job Description\n\nGlobal Quality and Food Safety Specialist (H/F/X)\n\nLocation: Aimargues (near Montpellier)\n\nType of contract: Permanent (CDI)\n\nJoin Royal Canin as a Global Quality and Food Safety ! Drive excellence in distribution quality and traceability across our global network. In this role, you’ll lead compliance initiatives, standardize processes, and enhance end-to-end traceability capabilities—ensuring our products meet the highest standards from plant to pet.\n\nWhat are we looking for?\n\n• B.S. or M.S. in Food Science, Quality, or Supply Chain.\n• 5-10 years of experience in Quality and Food Safety Management or Supply Chain, with strong knowledge of distribution quality and traceability standards.\n• Familiarity with ISO 9001, ISO 22000/FSSC, or BRC Storage & Distribution standards.\n• Proficiency in IT systems such as WMS, Agnostic, and SAP.\n• Excellent communication skills (oral and written).\n• Proven ability to lead and influence across regions and functions.\n• Strong understanding of business processes, systems, and change management.\n• Excellent networking skills and ability to deliver projects through others remotely.\n\nWhat will be your key responsibilities?\n\n• Act as the global Quality &Food Safety Specialist for standards and procedures related to Distribution Quality Management, Traceability, Hold & Release, and Product Disposal.\n• Lead global compliance roadmaps for these standards across the distribution network and manufacturing sites where applicable.\n• Ensure calibration and efficiency of gap assessments and define concession needs.\n• Facilitate the RC QiD/QiM Community of Practice (COP), driving collaboration, knowledge sharing, training, and continuous improvement.\n• Provide functional expertise in market traceability IT systems (e.g., Agnostic Corp system) and support global deployment.\n• Offer technical guidance for risk assessments, development, evaluation, and validation of new requirements and capabilities.\n• Serve as the key liaison with Petcare and corporate teams on distribution quality and traceability matters.\n• Maintain regular communication with VCO and R&D/QFS leadership teams and manage escalations when necessary.\n\nWhat can you expect from Mars?\n\n• You will work in a unique campus, which gathers more than 800 Associates working for: the international HQ, the French subsidiary, two laboratories, a kennel and a cattery with more than 200 cats & dogs, and finally the most important factory of the Royal Canin group.\n• Flexible working opportunities.\n• Join a purpose driven company, where we’re striving to build the world we want tomorrow, today.\n• Best-in-class learning and development support from day one, including access to our in-house Mars University.\n\n#mars #royalcanin #bettertogether",
+   "liens": [
+    {
+     "source": "LinkedIn",
+     "url": "https://fr.linkedin.com/jobs/view/global-quality-and-food-safety-specialist-h-f-x-at-mars-4454464469"
+    }
+   ],
+   "premiere_vue": "2026-12-03",
+   "derniere_vue": "2026-12-22",
+   "agro": true,
+   "lat": 43.6667,
+   "lon": 4.201,
+   "commune": "Aimargues"
   },
   {
    "id": "7982969750ee",
@@ -920,7 +943,7 @@
     }
    ],
    "premiere_vue": "2026-12-02",
-   "derniere_vue": "2026-12-21",
+   "derniere_vue": "2026-12-22",
    "agro": false,
    "lat": 43.6905,
    "lon": 3.9853,
@@ -943,80 +966,11 @@
     }
    ],
    "premiere_vue": "2026-12-02",
-   "derniere_vue": "2026-12-21",
+   "derniere_vue": "2026-12-22",
    "agro": false,
    "lat": 43.7706,
    "lon": 4.4397,
    "commune": "Garons"
-  },
-  {
-   "id": "1c2aab5255c1",
-   "titre": "Responsable qualité boulangerie-pâtisserie H/F",
-   "entreprise": "Atelier Banette",
-   "lieu": "Montpellier",
-   "contrat": "",
-   "salaire": "",
-   "date_pub": "2026-12-01",
-   "extrait": "",
-   "description": "L’Atelier Banette est une boulangerie-pâtisserie artisanale reconnue pour la qualité de ses produits faits maison et son savoir-faire traditionnel. Nous mettons un point d'honneur à offrir à nos clients une expérience unique à travers notre gamme de pains, pâtisseries et produits de snacking.\n\nDans le cadre de notre développement, nous recherchons un Responsable qualité boulangerie-pâtisserie H/F, diplômé d'un CAP Pâtissier H/F.\n\nSous la responsabilité de la direction, vos missions seront les suivantes :\n\nQUALITE\n\n• Contrôler la conformité de la production (pains, viennoiseries, pâtisseries) avec les fiches recettes et les standards de qualité attendus ;\n• Rédiger les fiches recettes ;\n• Traiter les non-conformités, et mettre en œuvre des actions correctives ;\n• Contrôler que toutes les gammes de produits soient présentes en boutique.\n\nHYGIENE\n\n• Mettre en place, suivre et contrôler les procédures qualité internes, en lien avec les normes d’hygiène et de sécurité alimentaire (HACCP) : conformité des températures, DLC, rotation produits, plans de nettoyage, traçabilité des matières premières et des produits finis … ;\n• Contrôler les tenues de travail afin qu’elles soient propres et règlementaires ;\n• Réaliser des audits qualité internes réguliers et analyser les écarts.\n\nFORMATION ET SUIVI DES EQUIPES PRODUCTION\n\n• Former et accompagner les équipes de production sur les bonnes pratiques qualité et à la réalisation des recettes ;\n• Collaborer avec les responsables de production pour l’amélioration continue des processus ;\n• Intégrer et suivre les nouvelles recrues en production ;\n• Communiquer avec les membres des équipes en cas de dysfonctionnement, donner les consignes pour amélioration et/ou rectification et faire le suivi de ces actions correctives.\n\nRECHERCHE ET DEVELOPPEMENT\n\n• Proposer de nouvelles recettes et de nouveaux produits.\n\nProfil Recherché\n\n• Expérience confirmée de 7 années minimum en boulangerie – pâtisserie ;\n• CAP pâtissier exigé ;\n• Maîtrise des techniques de la boulangerie et de la pâtisserie ;\n• Autonomie, sens de l'organisation, rigueur et goût du terrain ;\n• Respect des normes d'hygiène et de sécurité alimentaire : formation HACCP validée ;\n• Excellent relationnel et pédagogie pour travailler au contact des équipes.\n\nLe Poste\n\n• CDI 39h, statut agent de maîtrise, période d’essai de 3 mois renouvelable ;\n• Rémunération : 3300€ bruts ;\n• Poste itinérant : vous devrez vous déplacer sur nos 9 boutiques, sur un axe allant d’Argelès à Lattes ;\n• Voiture de service, PC portable, tablette et téléphone ;\n• Horaires : liberté d’organisation de votre planning ;\n• Une prime de fin d’année au bout d’1 an d’ancienneté ;\n• Remises de 20% sur vos achats en boutique ;\n• Une baguette de pain offerte chaque jour ;\n• Possibilité de restauration sur place.\n\nRejoignez un collectif, un environnement de travail convivial, au sein d'une équipe solidaire, dans une entreprise au savoir-faire 100% français !\n\n#ET",
-   "liens": [
-    {
-     "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/responsable-qualit%C3%A9-boulangerie-p%C3%A2tisserie-h-f-at-atelier-banette-4496603833"
-    }
-   ],
-   "premiere_vue": "2026-12-02",
-   "derniere_vue": "2026-12-21",
-   "agro": true,
-   "lat": 43.61,
-   "lon": 3.8742,
-   "commune": "Montpellier"
-  },
-  {
-   "id": "d538bd86b546",
-   "titre": "Stagiaire Qualité F/H",
-   "entreprise": "Razel-Bec | FAYAT Group",
-   "lieu": "Saint-Georges-d'Orques",
-   "contrat": "",
-   "salaire": "",
-   "date_pub": "2026-12-01",
-   "extrait": "",
-   "description": "Razel-Bec, filiale du Groupe FAYAT, 1er groupe français indépendant de construction et leader mondial du matériel routier, est un expert reconnu dans tous les domaines des travaux publics : ouvrages d'art, infrastructures linéaires et terrassement, travaux souterrains, génie civil industriel et nucléaire, barrages, environnement et génie urbain et écologique.\n\nSes 5 000 collaborateurs et collaboratrices oeuvrent en France et à l'international pour proposer des réponses clairvoyantes et inventives aux enjeux actuels et spécifiques des travaux publics.\n\nGEObio est spécialisée dans l'étanchéité et le biogaz depuis près de 30 ans. Présente sur toute la France métropolitaine et dans les Départements et Régions d'Outre-Mer, elle met en oeuvre les solutions de protection et d'imperméabilisation les plus adaptées aux chantiers de travaux publics, de génie civil et de génie civil industriel.\n\nGeobio est une filiale de l'entreprise de Travaux Publics\n\nRazel-Bec.Ce stage se déroulera à Saint-Georges-d'Orques (34).\n\nL'entreprise dispose d'un système de management intégré certifié ISO 9001, ISO 14001, ISO 45001 et référentiel ASQUAL Entreprise.Dans le cadre du renouvellement de sa certification ASQUAL Entreprise et de sa démarche d'amélioration continue, nous recherchons un stagiaire qui contribuera au pilotage de la qualité, à l'optimisation des processus et à la préparation des audits de certification tout en renforçant la maitrise des exigences qualité liées aux procédés de soudage de géomembranes. Le stage s'inscrit dans une démarche d'aide au pilotage de la qualité, d'amélioration des processus et de préparation des audits de certification.\n\nSous la supervision de la responsable QSE et dans le cadre du renouvellement de sa certification ASQUAL Entreprise, vos missions seront les suivantes :\n- Étudier le référentiel ASQUAL Entreprise Réaliser un état des lieux documentaire Identifier les écarts entre les pratiques actuelles et les exigences de renouvellement\n- Mettre à jour la documentation qualité\n- Vérifier la traçabilité des contrôles et des enregistrements\n- Accompagner les équipes de production dans l'application des standards qualité\n- Évaluer la conformité documentaire et opérationnelle des procédures de pose et d'assemblage de géomembrane\n- Préparer l'entreprise à l'audit de renouvellement (audit blanc, audit interne, plan d'actions, suivi des non-conformités) Analyser les risques qualité liés aux opérations de soudage\n\nDe formation Master 2 ou Ingénieur en dernière année d'études, vous avez déjà effectué un ou plusieurs stages dans le domaine de la qualité.\n\nCurieux, adaptable et motivé, vous avez le sens du terrain et un réel intérêt pour les métiers liés à la qualité.\n\nInformations pratiques :\n- Date de début : premier semestre 2027\n- Adresse du stage :1111 avenue Justin Bec, 34680 Saint-Georges-d'Orques\n- Permis B recommandé\n\nAprès un premier contact avec notre service des Ressources Humaines, vous aurez l'occasion de vous entretenir avec un opérationnel qui vous présentera plus en détail le sujet du stage.\n\nPlus de 84% de nos jeunes (stagiaires, alternants et VIE) recommandent leur expérience chez Razel-Bec (source Happy Trainees).\nEt si notre futur stagiaire c'était vous ?\n\n5 raisons de rejoindre Razel-Bec :\n- Une entreprise engagée avec de fortes valeurs\n- Des managers proches et à l'écoute\n- Des métiers qui font sens avec des équipes passionnées\n- Des temps forts favorisant l'esprit d'équipe\n- Des possibilités d'évolution pour toutes et tous\n\nVisez juste et rejoignez RAZEL-BEC !\nRef 31803803",
-   "liens": [
-    {
-     "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/stagiaire-qualit%C3%A9-f-h-at-razel-bec-fayat-group-4496759825"
-    }
-   ],
-   "premiere_vue": "2026-12-06",
-   "derniere_vue": "2026-12-16",
-   "agro": false,
-   "lat": 43.6167,
-   "lon": 3.775,
-   "commune": "Saint-Georges-d'Orques"
-  },
-  {
-   "id": "2beb240bd260",
-   "titre": "Opérateur de contrôle qualité",
-   "entreprise": "O-I FRANCE SAS VERGEZE",
-   "lieu": "Nîmes",
-   "contrat": "",
-   "salaire": "",
-   "date_pub": "2026-12-01",
-   "extrait": "",
-   "description": "Description de l'entreprise O-I FRANCE SAS VERGEZE fait partie d’un groupe industriel international spécialisé dans la fabrication d’emballages en verre pour de nombreuses marques. L’entreprise met l’accent sur la qualité, la sécurité et la performance de ses sites de production. Elle offre un environnement de travail industriel structuré, avec des processus de contrôle qualité rigoureux. Les équipes sont formées aux bonnes pratiques et aux standards du secteur afin de garantir des produits fiables et conformes. Rejoindre O-I FRANCE SAS VERGEZE, c’est intégrer un acteur reconnu pour son savoir-faire et ses perspectives d’évolution.\nDescription du poste En tant qu’Opérateur·rice de contrôle qualité, vous assurez le contrôle des produits en sortie de ligne afin de garantir leur conformité aux standards internes et aux exigences réglementaires. Au quotidien, vous réalisez des contrôles visuels et dimensionnels, renseignez les fiches de suivi, et signalez toute non-conformité aux équipes de production et au responsable qualité. Vous participez à l’application des procédures qualité, à l’identification des causes de défauts et à la mise en œuvre d’actions correctives. Le poste est à temps plein et s’exerce sur site à Nîmes, en environnement industriel, avec un travail en équipe et le respect strict des règles de sécurité.\nQualifications\n\n• Compétences en contrôle qualité et qualité produit : maîtrise des méthodes de contrôle, de la détection de défauts et de la vérification de la conformité des produits.\n• Compétences en assurance qualité et gestion de la qualité : capacité à appliquer des procédures, suivre des indicateurs qualité et contribuer à l’amélioration continue.\n• Compétences analytiques : aptitude à interpréter des résultats de contrôle, à analyser les causes de non-conformité et à proposer des pistes de correction.\n• Formation technique ou industrielle appréciée (Bac professionnel, BTS ou équivalent), expérience en environnement de production ou de contrôle qualité souhaitée.\n• Rigueur, sens du détail, respect des consignes de sécurité, capacité à travailler en équipe et à communiquer clairement avec les services de production.",
-   "liens": [
-    {
-     "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/op%C3%A9rateur-de-contr%C3%B4le-qualit%C3%A9-4496548243"
-    }
-   ],
-   "premiere_vue": "2026-12-02",
-   "derniere_vue": "2026-12-02",
-   "agro": false,
-   "lat": 43.8322,
-   "lon": 4.3429,
-   "commune": "Nîmes"
   }
  ]
 }
