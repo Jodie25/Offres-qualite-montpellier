@@ -1,11 +1,34 @@
 {
- "maj": "2026-12-22T12:55+00:00",
+ "maj": "2026-12-22T17:40+00:00",
  "centre": [
   43.5732,
   3.8329
  ],
  "rayon_km": 50,
  "offres": [
+  {
+   "id": "d20a8dd59f91",
+   "titre": "Chargé.e Qualité (H/F)",
+   "entreprise": "AdVini",
+   "lieu": "Saint-Félix-de-Lodez",
+   "contrat": "",
+   "salaire": "",
+   "date_pub": "2026-12-22",
+   "extrait": "",
+   "description": "À propos de nous\n\nGroupe viticole international fondé en 1872, AdVini (270 M€ de CA, 950 collaborateurs), embrasse tous les métiers de la filière vin. A la fois vigneron et producteur, expert de la supply-chain et distributeur dans le monde, AdVini perpétue un savoir-faire d’excellence et des traditions culturelles, en partageant sa passion du vin avec ses partenaires et en révélant les terroirs qui la compose.\n\nEnraciné au cœur du vignoble en France et en Afrique du Sud, AdVini cultive l’autonomie de ses maisons, fédérées autour d’une raison d’être : « Agir chaque jour avec humanité, unis dans la diversité, pour la valorisation des Vignobles et des Hommes. »\n\nRésolument engagé pour la durabilité de ses activités, AdVini s’évertue au quotidien à réduire l’impact environnemental de ses activités.\n\nPlus d’informations sur www.advini.com\n\nMission\n\nDans le cadre d'un CDD d'une durée de 6 mois, nous recherchons un·e Chargé·e Qualité (H/F). Vous intervenez en transverse auprès de nos différentes entités (maisons de vins, centres de conditionnement, services commerciaux) afin de garantir la conformité et la déclinaison des exigences clients tout au long du cycle de vie des produits.\n\nVos Missions Sont Les Suivantes\n\nGestion des cahiers des charges clients\n\n• Analyser, synthétiser et diffuser les cahiers des charges aux services concernés.\n• Vérifier leur application terrain (audits, plans de contrôles, visites) et déployer les actions correctives nécessaires.\n• Garantir la traçabilité interne/externe, le suivi des plans d'actions et l'actualisation du SMQ (système de management qualité) associé aux produits sous cahier des charges.\n\nGestion des réclamations et non-conformités\n\n• Traiter directement les réclamations clients et non-conformités internes dans les délais, et piloter les plans d'actions internes et externes (fournisseurs et clients).\n• Suivre les indicateurs et analyser les écarts pour alimenter l'amélioration continue.\n\nMise en marché et suivi produits\n\n• Créer et mettre à jour les documents clients sur leurs systèmes d'information (SI) pour permettre la mise en marché.\n• Transmettre en interne les données nécessaires à la création d'articles selon les normes de chaque site de production.\n• Assurer le suivi de l'évolution des exigences clients sur le cycle de vie produit et leur application interne.\n\nRelations services qualité clients\n\n• Collaborer directement avec les services qualité clients : suivi des audits, réclamations, dérogations et communications (process, évolutions réglementaires, mentions d'étiquetage).\n• Décliner les demandes clients dans les processus internes et harmoniser les pratiques entre entités pour fluidifier les échanges et réduire les délais de réponse.\n\nProfil\n\n• Formation : Bac +2 à Bac +5 en agroalimentaire, qualité, process ou commerce, avec spécialisation ou formation complémentaire en qualité.\n• Expérience : Première(s) expérience(s) (stages, alternance, premières missions) en qualité, process ou gestion de cahiers des charges, idéalement en agroalimentaire orienté marché grande consommation. Connaissance souhaitée des référentiels ISO, IFS et BRC.\n• Savoir-être : Bon relationnel, sens de la transversalité et rigueur d'organisation.\n\nRéférence de l'offre : x6h12wu4dc",
+   "liens": [
+    {
+     "source": "LinkedIn",
+     "url": "https://fr.linkedin.com/jobs/view/charg%C3%A9-e-qualit%C3%A9-h-f-at-advini-4503529547"
+    }
+   ],
+   "premiere_vue": "2026-12-22",
+   "derniere_vue": "2026-12-22",
+   "agro": false,
+   "lat": 43.6595,
+   "lon": 3.4682,
+   "commune": "Saint-Félix-de-Lodez"
+  },
   {
    "id": "e4025149e417",
    "titre": "Auditeur(rice) Qualité - CDD",
@@ -789,29 +812,6 @@
    "commune": "Vergèze"
   },
   {
-   "id": "1ac633935c1f",
-   "titre": "Intership - Software Quality Assurance Engineer M/F",
-   "entreprise": "Sim&Cure",
-   "lieu": "Montpellier",
-   "contrat": "",
-   "salaire": "",
-   "date_pub": "2026-12-04",
-   "extrait": "",
-   "description": "Description\n\nFondée en 2014 et située dans le dynamique écosystème des technologies médicales à Montpellier, en France, Sim&Cure est une start-up numérique axée sur l'amélioration des traitements neurovasculaires des anévrysmes cérébraux avec une suite logicielle propriétaire (dispositif médical de classe IIa avec marquage CE et FDA 510k), qui a déjà été utilisée pour traiter 10000+ patients dans 500+ hôpitaux. Sim&Cure a remporté le prestigieux contexte national i-Lab deux fois en 2014 et 2015, i-Nov en 2020, et I-Demo en 2023. La Start-Up est soutenue par les fonds IT-Translation et Elaia Partners.\n\nMissions\n\nRattaché(e) à l’équipe Qualité Logiciel, vous interviendrez sur les activités suivantes :\n\n• Suivi, implémentation et évolution des tests automatiques (tests fonctionnels, de non-régression, de performance).\n• Maintenance et optimisation des infrastructures de tests.\n• Administration et amélioration de la plateforme d’intégration continue (Jenkins).\n• Gestion et maintenance des environnements de tests (VMWare, Parallels Desktop).\n• Maintenance et développement d’outils d’automatisation à la demande.\n• Participation active aux campagnes de vérification des différentes versions de nos produits.\n• Analyse, suivi et gestion des anomalies en lien avec les équipes de développement.\n\nProfil\n\nProfil recherché\n\n• Formation supérieure en informatique, génie logiciel ou équivalent.\n• Connaissances en programmation Python, de préférence avec le framework SquishQt.\n• Capacité à travailler en équipe dans un environnement technique exigeant.\n• Rigoureux·se, proactif·ve et pouvant faire preuve d'autonomie dans vos tâches, vous montrez de l'intérêt pour le secteur médical.\n\nCompétences techniques\n\n• Outils d’intégration continue : Jenkins.\n• Virtualisation et gestion d’environnements : VMWare, Parallels Desktop.\n• Bon niveau de programmation en Python.\n• Bonnes connaissances de Git\n• Anglais écrit, lu et parlé.\n\nQualités attendues\n\n• Rigueur et sens de la qualité.\n• Esprit d’analyse et de synthèse.\n• Autonomie et proactivité.\n• Bon relationnel et capacité à collaborer avec des équipes pluridisciplinaires.\n\nPostuler",
-   "liens": [
-    {
-     "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/intership-software-quality-assurance-engineer-m-f-at-sim-cure-4496129206"
-    }
-   ],
-   "premiere_vue": "2026-12-02",
-   "derniere_vue": "2026-12-22",
-   "agro": false,
-   "lat": 43.61,
-   "lon": 3.8742,
-   "commune": "Montpellier"
-  },
-  {
    "id": "e983afc0140d",
    "titre": "Employé de production laboratoire alimentaire F/H",
    "entreprise": "Areas France",
@@ -851,6 +851,29 @@
     }
    ],
    "premiere_vue": "2026-12-04",
+   "derniere_vue": "2026-12-22",
+   "agro": false,
+   "lat": 43.61,
+   "lon": 3.8742,
+   "commune": "Montpellier"
+  },
+  {
+   "id": "1ac633935c1f",
+   "titre": "Intership - Software Quality Assurance Engineer M/F",
+   "entreprise": "Sim&Cure",
+   "lieu": "Montpellier",
+   "contrat": "",
+   "salaire": "",
+   "date_pub": "2026-12-04",
+   "extrait": "",
+   "description": "Description\n\nFondée en 2014 et située dans le dynamique écosystème des technologies médicales à Montpellier, en France, Sim&Cure est une start-up numérique axée sur l'amélioration des traitements neurovasculaires des anévrysmes cérébraux avec une suite logicielle propriétaire (dispositif médical de classe IIa avec marquage CE et FDA 510k), qui a déjà été utilisée pour traiter 10000+ patients dans 500+ hôpitaux. Sim&Cure a remporté le prestigieux contexte national i-Lab deux fois en 2014 et 2015, i-Nov en 2020, et I-Demo en 2023. La Start-Up est soutenue par les fonds IT-Translation et Elaia Partners.\n\nMissions\n\nRattaché(e) à l’équipe Qualité Logiciel, vous interviendrez sur les activités suivantes :\n\n• Suivi, implémentation et évolution des tests automatiques (tests fonctionnels, de non-régression, de performance).\n• Maintenance et optimisation des infrastructures de tests.\n• Administration et amélioration de la plateforme d’intégration continue (Jenkins).\n• Gestion et maintenance des environnements de tests (VMWare, Parallels Desktop).\n• Maintenance et développement d’outils d’automatisation à la demande.\n• Participation active aux campagnes de vérification des différentes versions de nos produits.\n• Analyse, suivi et gestion des anomalies en lien avec les équipes de développement.\n\nProfil\n\nProfil recherché\n\n• Formation supérieure en informatique, génie logiciel ou équivalent.\n• Connaissances en programmation Python, de préférence avec le framework SquishQt.\n• Capacité à travailler en équipe dans un environnement technique exigeant.\n• Rigoureux·se, proactif·ve et pouvant faire preuve d'autonomie dans vos tâches, vous montrez de l'intérêt pour le secteur médical.\n\nCompétences techniques\n\n• Outils d’intégration continue : Jenkins.\n• Virtualisation et gestion d’environnements : VMWare, Parallels Desktop.\n• Bon niveau de programmation en Python.\n• Bonnes connaissances de Git\n• Anglais écrit, lu et parlé.\n\nQualités attendues\n\n• Rigueur et sens de la qualité.\n• Esprit d’analyse et de synthèse.\n• Autonomie et proactivité.\n• Bon relationnel et capacité à collaborer avec des équipes pluridisciplinaires.\n\nPostuler",
+   "liens": [
+    {
+     "source": "LinkedIn",
+     "url": "https://fr.linkedin.com/jobs/view/intership-software-quality-assurance-engineer-m-f-at-sim-cure-4496129206"
+    }
+   ],
+   "premiere_vue": "2026-12-02",
    "derniere_vue": "2026-12-22",
    "agro": false,
    "lat": 43.61,
