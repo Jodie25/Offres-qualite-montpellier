@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-23T12:38+00:00",
+ "maj": "2026-12-23T17:30+00:00",
  "centre": [
   43.5732,
   3.8329
@@ -168,6 +168,29 @@
    "commune": "Vergèze"
   },
   {
+   "id": "f006edf94098",
+   "titre": "Technicien de laboratoire Polyvalent Montpellier F/H",
+   "entreprise": "Eurofins",
+   "lieu": "Montpellier",
+   "contrat": "",
+   "salaire": "",
+   "date_pub": "2026-12-17",
+   "extrait": "",
+   "description": "Description de l'entreprise\n\nLe Groupe EUROFINS (7,296 milliards d’euros de chiffre d’affaires en 2025 et figurant parmi les valeurs les plus performantes d’Europe depuis 20 ans, avec plus de 950 laboratoires répartis dans 59 pays et 65 000 collaborateurs) est l’un des leaders mondiaux sur le marché des services bio-analytiques. La division ‘‘Clinical Diagnostics’’ d’EUROFINS contribue au bien-être et à la santé de tous en fournissant à ses clients des services d'analyse et de conseil de haute qualité.\n\nDans un contexte marqué par l’accélération de notre développement dans la région du Languedoc Roussillon, nous recherchons un(e) Technicien(ne) de laboratoire polyvalent(e) pour notre plateau technique situé à Montpellier .\n\nDans une organisation en mode start-up, vous ferez partie d’une nouvelle équipe dans des locaux neufs.\n\nDynamisme, organisation, travail en équipe et polyvalence sont les maîtres mots pour vous lancer dans l’aventure et pour accompagner nos patients dans leur parcours de soins.\n\nAu cœur de l’action, vous rejoignez une structure en plein essor et une équipe dynamique. Prêt à relever le défi ?\n\nDescription du poste\n\nNous recherchons dans le cadre d'un CDI à temps plein un(e) Technicien(ne) de laboratoire Polyvalent(e) au sein de notre laboratoire à partir de février 2027\n\nMissions\n\n• Pilotage de la phase analytique : avec la réalisation et la validation technique des analyses automatisées (biochimie, sérologie, hémostase, hématologie, électrophorèses…), ainsi que la réception et préparation des prélèvements de microbiologie (lecture microscopique des examens directs, mise en culture).\n• Participation à la démarche qualité : Contribuer à la mise en œuvre et à l'amélioration continue du système qualité du laboratoire.\n• Gestion du stock de consommables : Commander, réceptionner et vérifier les stocks.\n• Tri des échantillons : Centrifuger, décanter et coliser les échantillons\n• Prélèvements : Réaliser des prélèvements sanguins au sein du laboratoire, en respectant les protocoles en vigueur et en assurant une prise en charge bienveillante et sécurisée des patients.\n• Accueil : assurer un accueil chaleureux, informer les patients sur le déroulement des prélèvements et répondre à leurs questions.\n• Administratif : Réaliser l'enregistrement et le suivi des dossiers patients.\n• Participation à la phase pré-analytique : en assurant le fonctionnement/ la maintenance des automates, la réception et la préparation des échantillons.\n• Entretien : Préparer et maintenir en bon état les salles de prélèvements.\n• Délai : Information des patients sur le délai de rendu des résultats.\n\nEurofins est engagé dans une politique en faveur de l'insertion des travailleurs handicapés. Une adaptation au poste selon les profils sera étudiée.\n\nQualifications\n\nPrérequis indispensables :\n\n• Être titulaire d’un diplôme de technicien de laboratoire de biologie médicale\n• Obtention du Certificat de Capacité à Effectuer des Prélèvements Sanguins (CCEPS)\n• Numéro RPPS obligatoire.\n\nVous avez idéalement une expérience en laboratoire d’analyses médicales et une connaissance des logiciels de gestion de laboratoire. Toutefois, les débutants sont également les bienvenus : une formation est prévue à l'embauche.\n\nQualités Requises\n\n• Rigueur et sens de l'organisation\n• Esprit d'équipe et bon relationnel\n• Capacité à travailler avec précision et autonomie\n• Sens du service rendu aux patients et du respect des procédures\n\nInformations complémentaires\n\nConditions Salariales\n\nRémunération : selon profil\n\nTemps de travail annualisé.\n\nPoste à pourvoir : à partir de février 2027\n\nHoraires\n\n• 35 heures hebdomadaires en moyenne (annualisation), avec des horaires variables selon les horaires d’ouvertures et de fermeture du laboratoire.\n\nAvantages\n\n• Mobilité verte : 10 € NET /mois (en cas de déplacement principalement à vélo)\n• La prise en charge à 50% des abonnements de transports en commun\n• Mutuelle : prise en charge à hauteur de 50% par l'employeur\n• Tickets restaurants pris en charge à 50% par l’employeur\n• Actions de développement et d’habilitation au poste\n• Congés exceptionnels\n• Mise à disposition d’une salle de repas sur place\n• Équipement fourni : Blouse, gants, masques\n\nÊtes-vous prêt à retrousser vos manches de blouse ? Postulez dès maintenant\n\nJe suis intéressé(e)",
+   "liens": [
+    {
+     "source": "LinkedIn",
+     "url": "https://fr.linkedin.com/jobs/view/technicien-de-laboratoire-polyvalent-montpellier-f-h-at-eurofins-4503482476"
+    }
+   ],
+   "premiere_vue": "2026-12-04",
+   "derniere_vue": "2026-12-23",
+   "agro": false,
+   "lat": 43.61,
+   "lon": 3.8742,
+   "commune": "Montpellier"
+  },
+  {
    "id": "91192d7ff8d5",
    "titre": "ASSISTANT QUALITE (H/F)",
    "entreprise": "AERO NEGOCE INTERNATIONAL",
@@ -189,29 +212,6 @@
    "lat": 43.3481,
    "lon": 3.2342,
    "commune": "Béziers"
-  },
-  {
-   "id": "f006edf94098",
-   "titre": "Technicien de laboratoire Polyvalent Montpellier F/H",
-   "entreprise": "Eurofins",
-   "lieu": "Montpellier",
-   "contrat": "",
-   "salaire": "",
-   "date_pub": "2026-12-17",
-   "extrait": "",
-   "description": "Description de l'entreprise\n\nLe Groupe EUROFINS (7,296 milliards d’euros de chiffre d’affaires en 2025 et figurant parmi les valeurs les plus performantes d’Europe depuis 20 ans, avec plus de 950 laboratoires répartis dans 59 pays et 65 000 collaborateurs) est l’un des leaders mondiaux sur le marché des services bio-analytiques. La division ‘‘Clinical Diagnostics’’ d’EUROFINS contribue au bien-être et à la santé de tous en fournissant à ses clients des services d'analyse et de conseil de haute qualité.\n\nDans un contexte marqué par l’accélération de notre développement dans la région du Languedoc Roussillon, nous recherchons un(e) Technicien(ne) de laboratoire polyvalent(e) pour notre plateau technique situé à Montpellier .\n\nDans une organisation en mode start-up, vous ferez partie d’une nouvelle équipe dans des locaux neufs.\n\nDynamisme, organisation, travail en équipe et polyvalence sont les maîtres mots pour vous lancer dans l’aventure et pour accompagner nos patients dans leur parcours de soins.\n\nAu cœur de l’action, vous rejoignez une structure en plein essor et une équipe dynamique. Prêt à relever le défi ?\n\nDescription du poste\n\nNous recherchons dans le cadre d'un CDI à temps plein un(e) Technicien(ne) de laboratoire Polyvalent(e) au sein de notre laboratoire à partir de février 2027\n\nMissions\n\n• Pilotage de la phase analytique : avec la réalisation et la validation technique des analyses automatisées (biochimie, sérologie, hémostase, hématologie, électrophorèses…), ainsi que la réception et préparation des prélèvements de microbiologie (lecture microscopique des examens directs, mise en culture).\n• Participation à la démarche qualité : Contribuer à la mise en œuvre et à l'amélioration continue du système qualité du laboratoire.\n• Gestion du stock de consommables : Commander, réceptionner et vérifier les stocks.\n• Tri des échantillons : Centrifuger, décanter et coliser les échantillons\n• Prélèvements : Réaliser des prélèvements sanguins au sein du laboratoire, en respectant les protocoles en vigueur et en assurant une prise en charge bienveillante et sécurisée des patients.\n• Accueil : assurer un accueil chaleureux, informer les patients sur le déroulement des prélèvements et répondre à leurs questions.\n• Administratif : Réaliser l'enregistrement et le suivi des dossiers patients.\n• Participation à la phase pré-analytique : en assurant le fonctionnement/ la maintenance des automates, la réception et la préparation des échantillons.\n• Entretien : Préparer et maintenir en bon état les salles de prélèvements.\n• Délai : Information des patients sur le délai de rendu des résultats.\n\nEurofins est engagé dans une politique en faveur de l'insertion des travailleurs handicapés. Une adaptation au poste selon les profils sera étudiée.\n\nQualifications\n\nPrérequis indispensables :\n\n• Être titulaire d’un diplôme de technicien de laboratoire de biologie médicale\n• Obtention du Certificat de Capacité à Effectuer des Prélèvements Sanguins (CCEPS)\n• Numéro RPPS obligatoire.\n\nVous avez idéalement une expérience en laboratoire d’analyses médicales et une connaissance des logiciels de gestion de laboratoire. Toutefois, les débutants sont également les bienvenus : une formation est prévue à l'embauche.\n\nQualités Requises\n\n• Rigueur et sens de l'organisation\n• Esprit d'équipe et bon relationnel\n• Capacité à travailler avec précision et autonomie\n• Sens du service rendu aux patients et du respect des procédures\n\nInformations complémentaires\n\nConditions Salariales\n\nRémunération : selon profil\n\nTemps de travail annualisé.\n\nPoste à pourvoir : à partir de février 2027\n\nHoraires\n\n• 35 heures hebdomadaires en moyenne (annualisation), avec des horaires variables selon les horaires d’ouvertures et de fermeture du laboratoire.\n\nAvantages\n\n• Mobilité verte : 10 € NET /mois (en cas de déplacement principalement à vélo)\n• La prise en charge à 50% des abonnements de transports en commun\n• Mutuelle : prise en charge à hauteur de 50% par l'employeur\n• Tickets restaurants pris en charge à 50% par l’employeur\n• Actions de développement et d’habilitation au poste\n• Congés exceptionnels\n• Mise à disposition d’une salle de repas sur place\n• Équipement fourni : Blouse, gants, masques\n\nÊtes-vous prêt à retrousser vos manches de blouse ? Postulez dès maintenant\n\nJe suis intéressé(e)",
-   "liens": [
-    {
-     "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/technicien-de-laboratoire-polyvalent-montpellier-f-h-at-eurofins-4503482476"
-    }
-   ],
-   "premiere_vue": "2026-12-04",
-   "derniere_vue": "2026-12-22",
-   "agro": false,
-   "lat": 43.61,
-   "lon": 3.8742,
-   "commune": "Montpellier"
   },
   {
    "id": "e8135e47a49c",
@@ -437,7 +437,7 @@
     }
    ],
    "premiere_vue": "2026-12-14",
-   "derniere_vue": "2026-12-22",
+   "derniere_vue": "2026-12-23",
    "agro": false,
    "lat": 43.7596,
    "lon": 4.2675,
@@ -674,29 +674,6 @@
    "commune": "Montpellier"
   },
   {
-   "id": "c71d50e94de4",
-   "titre": "Responsable QHSE en secteur industriel (F/H)",
-   "entreprise": "DMS Imaging | DMS Group",
-   "lieu": "Gallargues-le-Montueux",
-   "contrat": "",
-   "salaire": "",
-   "date_pub": "2026-12-09",
-   "extrait": "",
-   "description": "Le rôle\nAPELEM / DMS Group recrute un(e) Responsable QHSE , rattaché(e) directement au Directeur des Opérations .\nUn poste clé au cœur des opérations , avec une forte proximité terrain et un impact direct sur la performance , dans un environnement industriel exigeant et engagé dans une démarche de progrès durable.\nVotre rôle\nLe Responsable QHSE définit, pilote et fait évoluer la politique et le système de management QHSE afin de garantir la conformité des produits, des processus et des activités de l'entreprise aux exigences applicables et de contribuer durablement à sa performance.\nIl assure le management et développe le pôle QHSE, structure les démarches de maîtrise des risques et d'amélioration continue et accompagne les métiers dans le développement de processus robustes et performants.\nIl conseille et alerte la Direction sur les enjeux, risques et opportunités QHSE et représente l'entreprise auprès des organismes et autorités relevant de son domaine.\nVos missions :\nPilotage du système QHSE\n• Définir et déployer les orientations QHSE en cohérence avec les objectifs de l'entreprise\n\n• Garantir la conformité et l'efficacité du système de management\n\n• Piloter les certifications, audits et inspections\n\n• Organiser l'évaluation de la performance QHSE et proposer les évolutions nécessaires\n\nMaîtrise des risques et conformité\n• Garantir l'identification et la maîtrise des risques QHSE\n\n• Assurer la veille et la prise en compte des exigences applicables\n\n• Arbitrer les situations présentant des enjeux significatifs de conformité ou de sécurité\n\n• Exercer un rôle d'alerte auprès de la Direction\n\nPerformance et amélioration continue\n• Exploiter les données, événements et retours d'expérience pour définir les priorités d'amélioration\n\n• Piloter les démarches d'amélioration à enjeux significatifs\n\n• Promouvoir la résolution structurée des problèmes et la maîtrise des causes racines\n\n• Évaluer l'efficacité des dispositifs QHSE\n\nManagement du pôle QHSE\n• Organiser et piloter l'activité du pôle\n\n• Définir les priorités et répartir les responsabilités\n\n• Manager les collaborateurs et développer leurs compétences et leur autonomie\n\n• Assurer la cohérence et la complémentarité des différents domaines du pôle\n\nAccompagnement et représentation\n• Conseiller la Direction et les responsables opérationnels\n\n• Accompagner les pilotes de processus dans la maîtrise de leurs enjeux QHSE\n\n• Représenter l'entreprise auprès des organismes, autorités et parties prenantes relevant de son domaine\n\n• Développer une culture QHSE partagée dans l'entreprise\n\nExpérience :\nVous justifiez de 5 ans d’expérience minimum sur un poste similaire dans l’industrie médicale, pharmaceutique ou technologique, avec une expertise avérée en management de la qualité et en conformité réglementaire.\nFormation :\nVous bénéficiez d'une formation Bac +5 ou équivalent en sciences de l’ingénieur ou QHSE.\nQualification :\nCompétences techniques\n• Connaissances approfondies des normes de Management de la Qualité et de l’Environnement : ISO 13485, ISO 9001, 21 CFR 820 (USA) et du règlement européen 2017/745\n\n• Connaissances générales des référentiels qualité : audit (ISO 19011), gestion des risques (ISO 14971), ISO 14001 et 45001…\n\n• Solide culture QHSE\n\n• Maîtrise des outils et méthodes de résolution de problèmes et d’amélioration continue.\n\n• Bonne compréhension des processus industriels et opérationnels.\n\n• Connaissances générales du fonctionnement des dispositifs à rayon X\n\n• Maîtrise de l'anglais professionnel.\n\n• Bonnes connaissances de l'ERP\n\n• Compétences managériales confirmées\n\nCompétences comportementales\n• Forte orientation terrain et résultats.\n\n• Capacité d’écoute d’analyse et de synthèse.\n\n• Leadership d’influence et posture de partenaire des opérationnels.\n\n• Esprit critique, pragmatisme et pédagogie.\n\n• Capacité à fédérer durablement autour de l’amélioration continue.\n\nDéroulement des entretiens\n• Etude de votre CV - la Lettre de motivation est facultative\n\n• Entretien téléphonique (ou via teams) pour en savoir plus sur vous et en dire plus sur nous\n\n• Entretien avec le Directeur des Opérations et membres de l’équipe, visite du site\n\n• Entretien pour rencontrer la DRH",
-   "liens": [
-    {
-     "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/responsable-qhse-en-secteur-industriel-f-h-at-dms-imaging-dms-group-4499353980"
-    }
-   ],
-   "premiere_vue": "2026-12-09",
-   "derniere_vue": "2026-12-23",
-   "agro": false,
-   "lat": 43.7137,
-   "lon": 4.1708,
-   "commune": "Gallargues-le-Montueux"
-  },
-  {
    "id": "3bf6f53fde4f",
    "titre": "Technicien Production Contrôle Qualité - Région Sud Est (H/F)",
    "entreprise": "Curium Pharma",
@@ -718,6 +695,29 @@
    "lat": 43.8322,
    "lon": 4.3429,
    "commune": "Nîmes"
+  },
+  {
+   "id": "c71d50e94de4",
+   "titre": "Responsable QHSE en secteur industriel (F/H)",
+   "entreprise": "DMS Imaging | DMS Group",
+   "lieu": "Gallargues-le-Montueux",
+   "contrat": "",
+   "salaire": "",
+   "date_pub": "2026-12-09",
+   "extrait": "",
+   "description": "Le rôle\nAPELEM / DMS Group recrute un(e) Responsable QHSE , rattaché(e) directement au Directeur des Opérations .\nUn poste clé au cœur des opérations , avec une forte proximité terrain et un impact direct sur la performance , dans un environnement industriel exigeant et engagé dans une démarche de progrès durable.\nVotre rôle\nLe Responsable QHSE définit, pilote et fait évoluer la politique et le système de management QHSE afin de garantir la conformité des produits, des processus et des activités de l'entreprise aux exigences applicables et de contribuer durablement à sa performance.\nIl assure le management et développe le pôle QHSE, structure les démarches de maîtrise des risques et d'amélioration continue et accompagne les métiers dans le développement de processus robustes et performants.\nIl conseille et alerte la Direction sur les enjeux, risques et opportunités QHSE et représente l'entreprise auprès des organismes et autorités relevant de son domaine.\nVos missions :\nPilotage du système QHSE\n• Définir et déployer les orientations QHSE en cohérence avec les objectifs de l'entreprise\n\n• Garantir la conformité et l'efficacité du système de management\n\n• Piloter les certifications, audits et inspections\n\n• Organiser l'évaluation de la performance QHSE et proposer les évolutions nécessaires\n\nMaîtrise des risques et conformité\n• Garantir l'identification et la maîtrise des risques QHSE\n\n• Assurer la veille et la prise en compte des exigences applicables\n\n• Arbitrer les situations présentant des enjeux significatifs de conformité ou de sécurité\n\n• Exercer un rôle d'alerte auprès de la Direction\n\nPerformance et amélioration continue\n• Exploiter les données, événements et retours d'expérience pour définir les priorités d'amélioration\n\n• Piloter les démarches d'amélioration à enjeux significatifs\n\n• Promouvoir la résolution structurée des problèmes et la maîtrise des causes racines\n\n• Évaluer l'efficacité des dispositifs QHSE\n\nManagement du pôle QHSE\n• Organiser et piloter l'activité du pôle\n\n• Définir les priorités et répartir les responsabilités\n\n• Manager les collaborateurs et développer leurs compétences et leur autonomie\n\n• Assurer la cohérence et la complémentarité des différents domaines du pôle\n\nAccompagnement et représentation\n• Conseiller la Direction et les responsables opérationnels\n\n• Accompagner les pilotes de processus dans la maîtrise de leurs enjeux QHSE\n\n• Représenter l'entreprise auprès des organismes, autorités et parties prenantes relevant de son domaine\n\n• Développer une culture QHSE partagée dans l'entreprise\n\nExpérience :\nVous justifiez de 5 ans d’expérience minimum sur un poste similaire dans l’industrie médicale, pharmaceutique ou technologique, avec une expertise avérée en management de la qualité et en conformité réglementaire.\nFormation :\nVous bénéficiez d'une formation Bac +5 ou équivalent en sciences de l’ingénieur ou QHSE.\nQualification :\nCompétences techniques\n• Connaissances approfondies des normes de Management de la Qualité et de l’Environnement : ISO 13485, ISO 9001, 21 CFR 820 (USA) et du règlement européen 2017/745\n\n• Connaissances générales des référentiels qualité : audit (ISO 19011), gestion des risques (ISO 14971), ISO 14001 et 45001…\n\n• Solide culture QHSE\n\n• Maîtrise des outils et méthodes de résolution de problèmes et d’amélioration continue.\n\n• Bonne compréhension des processus industriels et opérationnels.\n\n• Connaissances générales du fonctionnement des dispositifs à rayon X\n\n• Maîtrise de l'anglais professionnel.\n\n• Bonnes connaissances de l'ERP\n\n• Compétences managériales confirmées\n\nCompétences comportementales\n• Forte orientation terrain et résultats.\n\n• Capacité d’écoute d’analyse et de synthèse.\n\n• Leadership d’influence et posture de partenaire des opérationnels.\n\n• Esprit critique, pragmatisme et pédagogie.\n\n• Capacité à fédérer durablement autour de l’amélioration continue.\n\nDéroulement des entretiens\n• Etude de votre CV - la Lettre de motivation est facultative\n\n• Entretien téléphonique (ou via teams) pour en savoir plus sur vous et en dire plus sur nous\n\n• Entretien avec le Directeur des Opérations et membres de l’équipe, visite du site\n\n• Entretien pour rencontrer la DRH",
+   "liens": [
+    {
+     "source": "LinkedIn",
+     "url": "https://fr.linkedin.com/jobs/view/responsable-qhse-en-secteur-industriel-f-h-at-dms-imaging-dms-group-4499353980"
+    }
+   ],
+   "premiere_vue": "2026-12-09",
+   "derniere_vue": "2026-12-23",
+   "agro": false,
+   "lat": 43.7137,
+   "lon": 4.1708,
+   "commune": "Gallargues-le-Montueux"
   },
   {
    "id": "3cb512cb12d1",
@@ -760,6 +760,52 @@
    ],
    "premiere_vue": "2026-12-07",
    "derniere_vue": "2026-12-08",
+   "agro": false,
+   "lat": 43.61,
+   "lon": 3.8742,
+   "commune": "Montpellier"
+  },
+  {
+   "id": "c0f95b20fd89",
+   "titre": "Hygiene Specialist H/F/X",
+   "entreprise": "Mars",
+   "lieu": "Aimargues",
+   "contrat": "",
+   "salaire": "",
+   "date_pub": "2026-12-05",
+   "extrait": "",
+   "description": "Job Description:\n\nSegment : Royal Canin\n\nContrat : CDI/Permanent\n\nLocalisation : Aimargues, proche de Montpellier\n\nLa mission de l'Ingénieur Hygiène est de garantir la qualité sanitaire de nos produits et de protéger nos clients et consommateurs des risques microbiologiques.\n\nLe coordinateur hygiène est responsable du suivi et de la coordination de l’ensemble des actions correctives et préventives nécessaires pour atteindre et maintenir un statut hygiène et microbiologique du site optimal.\n\nQu'est-ce que l'on recherche ?\n\n• Master en ingénierie ou agroalimentaire ou similaire (Bac +5)\n• Maîtrise du français/anglais\n• Expérience en gestion de projet, Management du changement, Système qualité\n\nQuelles seront vos principales missions ?\n\n• Responsable du suivi du statut microbiologique du site (Environnement / Equipements).\n• S’assure de la conformité des programmes internes de sécurité alimentaire par rapport aux exigences demandées par les standards Qualité Mars, par les certifications externes telles que FSSC 22000 et par la réglementation européenne. Une présence terrain forte lors des activités de sanitation est essentielle pour assurer cette conformité.\n• Responsable, en cas d’incidents ou non-conformités en lien avec le statut microbiologique du site, de collecter les données, d’analyser les écarts, de diagnostiquer les causes à l’aide d’une méthode de résolution de problème, d’élaborer un plan d’actions correctives / préventives avec les interlocuteurs concernés et de mesurer son efficacité.\n• Réalise l’étude et l’identification d’écarts par rapport aux standards Qualité Mars en vigueur, propose des actions correctives à mettre en œuvre afin de résoudre les écarts et coordonne la mise en place des actions correctives avec les interlocuteurs concernés.\n• Réalise des audits afin de contrôler le respect des standards et des normes Qualité en vigueur sur les lignes de production et lors de modification ou d’installation de nouvel équipement.\n• Rédige et met à jour les procédures de sécurité alimentaire et documents relatifs aux normes qualité, en lien avec le statut microbiologique du site.\n• Est le point de contact principal avec le laboratoire d’analyses microbiologiques et vérifie la conformité des résultats obtenus.\n• Est le représentant du site au niveau européen Royal Canin.\n\nQuels sont les avantages chez Mars ?\n\n• Tu travailleras dans un environnement multiculturel (plus de 40 nationalités) et où ton chien sera le bienvenu et accueilli par plus de 100 autres chiens d’Associés!\n• Tu travailleras au sein d’un campus unique, aux portes de la Camargue, qui regroupe plus de 800 Associés travaillant pour: le siège international, la filiale française, deux laboratoires, un chenil et une chatterie avec plus de 200 chats & chiens, et enfin la plus importante usine du groupe Royal Canin\n• Des conditions de travail uniques et idéales pour devenir le leader de la santé par la nutrition animale !\n• Tu évolueras au cœur d’une usine de production innovante qui te proposera de te challenger au quotidien\n\nLes engagements RSE de Royal Canin, pour construire un monde meilleur pour demain :\n\n• Depuis 2015, aucun gaspillage à la décharge n'est effectué par les usines Royal Canin\n• Tous les produits Royal Canin manufacturés en Europe sont certifiés ISO 14001 du design à l’entrée des usines\n• Depuis 2017, Royal Canin soutient le programme K-DOG de l’institut Curie, qui forme les chiens à la détection des cancers du sein via l’olfaction.",
+   "liens": [
+    {
+     "source": "LinkedIn",
+     "url": "https://fr.linkedin.com/jobs/view/hygiene-specialist-h-f-x-at-mars-4490702640"
+    }
+   ],
+   "premiere_vue": "2026-12-23",
+   "derniere_vue": "2026-12-23",
+   "agro": false,
+   "lat": 43.6667,
+   "lon": 4.201,
+   "commune": "Aimargues"
+  },
+  {
+   "id": "de7dc3ed8c03",
+   "titre": "Hygiene Specialist H/F/X",
+   "entreprise": "Mars",
+   "lieu": "Montpellier",
+   "contrat": "",
+   "salaire": "",
+   "date_pub": "2026-12-05",
+   "extrait": "",
+   "description": "Job Description:\n\nSegment : Royal Canin\n\nContrat : CDI/Permanent\n\nLocalisation : Aimargues, proche de Montpellier\n\nLa mission de l'Ingénieur Hygiène est de garantir la qualité sanitaire de nos produits et de protéger nos clients et consommateurs des risques microbiologiques.\n\nLe coordinateur hygiène est responsable du suivi et de la coordination de l’ensemble des actions correctives et préventives nécessaires pour atteindre et maintenir un statut hygiène et microbiologique du site optimal.\n\nQu'est-ce que l'on recherche ?\n\n• Master en ingénierie ou agroalimentaire ou similaire (Bac +5)\n• Maîtrise du français/anglais\n• Expérience en gestion de projet, Management du changement, Système qualité\n\nQuelles seront vos principales missions ?\n\n• Responsable du suivi du statut microbiologique du site (Environnement / Equipements).\n• S’assure de la conformité des programmes internes de sécurité alimentaire par rapport aux exigences demandées par les standards Qualité Mars, par les certifications externes telles que FSSC 22000 et par la réglementation européenne. Une présence terrain forte lors des activités de sanitation est essentielle pour assurer cette conformité.\n• Responsable, en cas d’incidents ou non-conformités en lien avec le statut microbiologique du site, de collecter les données, d’analyser les écarts, de diagnostiquer les causes à l’aide d’une méthode de résolution de problème, d’élaborer un plan d’actions correctives / préventives avec les interlocuteurs concernés et de mesurer son efficacité.\n• Réalise l’étude et l’identification d’écarts par rapport aux standards Qualité Mars en vigueur, propose des actions correctives à mettre en œuvre afin de résoudre les écarts et coordonne la mise en place des actions correctives avec les interlocuteurs concernés.\n• Réalise des audits afin de contrôler le respect des standards et des normes Qualité en vigueur sur les lignes de production et lors de modification ou d’installation de nouvel équipement.\n• Rédige et met à jour les procédures de sécurité alimentaire et documents relatifs aux normes qualité, en lien avec le statut microbiologique du site.\n• Est le point de contact principal avec le laboratoire d’analyses microbiologiques et vérifie la conformité des résultats obtenus.\n• Est le représentant du site au niveau européen Royal Canin.\n\nQuels sont les avantages chez Mars ?\n\n• Tu travailleras dans un environnement multiculturel (plus de 40 nationalités) et où ton chien sera le bienvenu et accueilli par plus de 100 autres chiens d’Associés!\n• Tu travailleras au sein d’un campus unique, aux portes de la Camargue, qui regroupe plus de 800 Associés travaillant pour: le siège international, la filiale française, deux laboratoires, un chenil et une chatterie avec plus de 200 chats & chiens, et enfin la plus importante usine du groupe Royal Canin\n• Des conditions de travail uniques et idéales pour devenir le leader de la santé par la nutrition animale !\n• Tu évolueras au cœur d’une usine de production innovante qui te proposera de te challenger au quotidien\n\nLes engagements RSE de Royal Canin, pour construire un monde meilleur pour demain :\n\n• Depuis 2015, aucun gaspillage à la décharge n'est effectué par les usines Royal Canin\n• Tous les produits Royal Canin manufacturés en Europe sont certifiés ISO 14001 du design à l’entrée des usines\n• Depuis 2017, Royal Canin soutient le programme K-DOG de l’institut Curie, qui forme les chiens à la détection des cancers du sein via l’olfaction.",
+   "liens": [
+    {
+     "source": "LinkedIn",
+     "url": "https://fr.linkedin.com/jobs/view/hygiene-specialist-h-f-x-at-mars-4490594834"
+    }
+   ],
+   "premiere_vue": "2026-12-23",
+   "derniere_vue": "2026-12-23",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -874,7 +920,7 @@
     }
    ],
    "premiere_vue": "2026-12-04",
-   "derniere_vue": "2026-12-22",
+   "derniere_vue": "2026-12-23",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
