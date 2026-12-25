@@ -1,11 +1,57 @@
 {
- "maj": "2026-12-24T17:25+00:00",
+ "maj": "2026-12-25T12:31+00:00",
  "centre": [
   43.5732,
   3.8329
  ],
  "rayon_km": 50,
  "offres": [
+  {
+   "id": "debfbb5b43c0",
+   "titre": "Global Quality and Food Safety Specialist H/F/X",
+   "entreprise": "Mars",
+   "lieu": "Montpellier",
+   "contrat": "",
+   "salaire": "",
+   "date_pub": "2026-12-25",
+   "extrait": "",
+   "description": "Job Description\n\nGlobal Quality and Food Safety Specialist (H/F/X)\n\nLocation: Aimargues (near Montpellier)\n\nType of contract: Permanent (CDI)\n\nJoin Royal Canin as a Global Quality and Food Safety ! Drive excellence in distribution quality and traceability across our global network. In this role, you’ll lead compliance initiatives, standardize processes, and enhance end-to-end traceability capabilities—ensuring our products meet the highest standards from plant to pet.\n\nWhat are we looking for?\n\n• B.S. or M.S. in Food Science, Quality, or Supply Chain.\n• 5-10 years of experience in Quality and Food Safety Management or Supply Chain, with strong knowledge of distribution quality and traceability standards.\n• Familiarity with ISO 9001, ISO 22000/FSSC, or BRC Storage & Distribution standards.\n• Proficiency in IT systems such as WMS, Agnostic, and SAP.\n• Excellent communication skills (oral and written).\n• Proven ability to lead and influence across regions and functions.\n• Strong understanding of business processes, systems, and change management.\n• Excellent networking skills and ability to deliver projects through others remotely.\n\nWhat will be your key responsibilities?\n\n• Act as the global Quality &Food Safety Specialist for standards and procedures related to Distribution Quality Management, Traceability, Hold & Release, and Product Disposal.\n• Lead global compliance roadmaps for these standards across the distribution network and manufacturing sites where applicable.\n• Ensure calibration and efficiency of gap assessments and define concession needs.\n• Facilitate the RC QiD/QiM Community of Practice (COP), driving collaboration, knowledge sharing, training, and continuous improvement.\n• Provide functional expertise in market traceability IT systems (e.g., Agnostic Corp system) and support global deployment.\n• Offer technical guidance for risk assessments, development, evaluation, and validation of new requirements and capabilities.\n• Serve as the key liaison with Petcare and corporate teams on distribution quality and traceability matters.\n• Maintain regular communication with VCO and R&D/QFS leadership teams and manage escalations when necessary.\n\nWhat can you expect from Mars?\n\n• You will work in a unique campus, which gathers more than 800 Associates working for: the international HQ, the French subsidiary, two laboratories, a kennel and a cattery with more than 200 cats & dogs, and finally the most important factory of the Royal Canin group.\n• Flexible working opportunities.\n• Join a purpose driven company, where we’re striving to build the world we want tomorrow, today.\n• Best-in-class learning and development support from day one, including access to our in-house Mars University.\n\n#mars #royalcanin #bettertogether",
+   "liens": [
+    {
+     "source": "LinkedIn",
+     "url": "https://fr.linkedin.com/jobs/view/global-quality-and-food-safety-specialist-h-f-x-at-mars-4454479459"
+    }
+   ],
+   "premiere_vue": "2026-12-25",
+   "derniere_vue": "2026-12-25",
+   "agro": true,
+   "lat": 43.61,
+   "lon": 3.8742,
+   "commune": "Montpellier"
+  },
+  {
+   "id": "910443fb37e3",
+   "titre": "Global Quality and Food Safety Specialist H/F/X",
+   "entreprise": "Mars",
+   "lieu": "Aimargues",
+   "contrat": "",
+   "salaire": "",
+   "date_pub": "2026-12-25",
+   "extrait": "",
+   "description": "Job Description\n\nGlobal Quality and Food Safety Specialist (H/F/X)\n\nLocation: Aimargues (near Montpellier)\n\nType of contract: Permanent (CDI)\n\nJoin Royal Canin as a Global Quality and Food Safety ! Drive excellence in distribution quality and traceability across our global network. In this role, you’ll lead compliance initiatives, standardize processes, and enhance end-to-end traceability capabilities—ensuring our products meet the highest standards from plant to pet.\n\nWhat are we looking for?\n\n• B.S. or M.S. in Food Science, Quality, or Supply Chain.\n• 5-10 years of experience in Quality and Food Safety Management or Supply Chain, with strong knowledge of distribution quality and traceability standards.\n• Familiarity with ISO 9001, ISO 22000/FSSC, or BRC Storage & Distribution standards.\n• Proficiency in IT systems such as WMS, Agnostic, and SAP.\n• Excellent communication skills (oral and written).\n• Proven ability to lead and influence across regions and functions.\n• Strong understanding of business processes, systems, and change management.\n• Excellent networking skills and ability to deliver projects through others remotely.\n\nWhat will be your key responsibilities?\n\n• Act as the global Quality &Food Safety Specialist for standards and procedures related to Distribution Quality Management, Traceability, Hold & Release, and Product Disposal.\n• Lead global compliance roadmaps for these standards across the distribution network and manufacturing sites where applicable.\n• Ensure calibration and efficiency of gap assessments and define concession needs.\n• Facilitate the RC QiD/QiM Community of Practice (COP), driving collaboration, knowledge sharing, training, and continuous improvement.\n• Provide functional expertise in market traceability IT systems (e.g., Agnostic Corp system) and support global deployment.\n• Offer technical guidance for risk assessments, development, evaluation, and validation of new requirements and capabilities.\n• Serve as the key liaison with Petcare and corporate teams on distribution quality and traceability matters.\n• Maintain regular communication with VCO and R&D/QFS leadership teams and manage escalations when necessary.\n\nWhat can you expect from Mars?\n\n• You will work in a unique campus, which gathers more than 800 Associates working for: the international HQ, the French subsidiary, two laboratories, a kennel and a cattery with more than 200 cats & dogs, and finally the most important factory of the Royal Canin group.\n• Flexible working opportunities.\n• Join a purpose driven company, where we’re striving to build the world we want tomorrow, today.\n• Best-in-class learning and development support from day one, including access to our in-house Mars University.\n\n#mars #royalcanin #bettertogether",
+   "liens": [
+    {
+     "source": "LinkedIn",
+     "url": "https://fr.linkedin.com/jobs/view/global-quality-and-food-safety-specialist-h-f-x-at-mars-4454464469"
+    }
+   ],
+   "premiere_vue": "2026-12-25",
+   "derniere_vue": "2026-12-25",
+   "agro": true,
+   "lat": 43.6667,
+   "lon": 4.201,
+   "commune": "Aimargues"
+  },
   {
    "id": "8b966e84e61a",
    "titre": "Global Quality and Food Safety Specialist H/F/X",
@@ -23,11 +69,34 @@
     }
    ],
    "premiere_vue": "2026-12-24",
-   "derniere_vue": "2026-12-24",
+   "derniere_vue": "2026-12-25",
    "agro": true,
    "lat": 43.8322,
    "lon": 4.3429,
    "commune": "Nîmes"
+  },
+  {
+   "id": "4091acfceeb4",
+   "titre": "Technicien de laboratoire Montpellier multi-sites F/H",
+   "entreprise": "EFS",
+   "lieu": "Montpellier",
+   "contrat": "",
+   "salaire": "",
+   "date_pub": "2026-12-24",
+   "extrait": "",
+   "description": "Vous êtes technicien de laboratoire et souhaitez exercer différemment votre métier ?\n\nParticiper à une mission de santé publique vitale au service des patients est important pour vous ?\n\nA l’EFS, sauver des vies, c’est la raison pour laquelle nous nous levons tous les matins !\n\nEt nous avons la chance de compter sur la générosité de plus d’un million de donneurs de sang et sur le professionnalisme de 10 000 collaborateurs formant une chaîne solidaire.\n\nEn tant que technicien de laboratoire (en immuno-hématologie (IH) / délivrance (DEL) / distribution de produits sanguins labiles), votre rôle sera essentiel : mettre tout votre savoir-faire technique pour répondre aux besoin des patients, des prescripteurs et des établissements de santé.\n\nAu sein de nos laboratoires d’IH-Del, vous réaliserez des examens IH de laboratoire et vous effectuerez la distribution/délivrance des produits sanguins labiles à nos partenaires, les établissements de santé.\n\nEt concrètement, quel sera votre quotidien ?\n\n🩸 Assurer la conformité des tubes et prescriptions\n\n🩸 Réaliser les examens et contrôles qualité\n\n🩸 Assurer la transmission des résultats\n\n🩸 Participer à la gestion des réactifs et du matériel ainsi qu’au suivi des procédures\n\n🩸 Délivrer les produits sanguins labiles\n\nPour en savoir davantage, découvrez les témoignages de nos ambassadeurs.\n\nEn nous rejoignant, vous prendrez part à une véritable aventure collective ✨\n\nDéposez votre candidature, nous l’étudierons avec autant de soin que celui que nos équipes apportent aux poches de sang que nous prélevons chez les donneurs !\n\n• L’activité fonctionne de manière planifiée sur 8 semaines, ce qui vous permet d’anticiper votre organisation, tant professionnelle que personnelle.\n• La délivrance de produits sanguins aux malades se fait 7J/7 et 24H/24. Les horaires de travail sont planifiés en gardes pour assurer la continuité de notre mission de service public (travail de nuit en fonction des besoins, week-ends, jours fériés).\n• Vous travaillez au sein d’une équipe avec la possibilité de solliciter un conseil biologique sur site ou à distance.\n• Poste de technicien de laboratoire multi-sites : le site de rattachement est l'EFS de Montpellier mais des déplacements ponctuels, sur les sites de Béziers et Sète pourront être demandés en fonction des nécessités de la planification.\n\n• Vous êtes titulaire d'un diplôme autorisant l'exercice de technicien de laboratoire médical (article L.4352-2 à L.4352-3-2 du code de la santé publique + arrêté du 04/11/1976).\n• Vaccination hépatite B à jour.\n• Rigueur, sens du travail d'équipe tout en cultivant l’autonomie.",
+   "liens": [
+    {
+     "source": "LinkedIn",
+     "url": "https://fr.linkedin.com/jobs/view/technicien-de-laboratoire-montpellier-multi-sites-f-h-at-efs-4502717452"
+    }
+   ],
+   "premiere_vue": "2026-12-16",
+   "derniere_vue": "2026-12-25",
+   "agro": false,
+   "lat": 43.61,
+   "lon": 3.8742,
+   "commune": "Montpellier"
   },
   {
    "id": "c71d50e94de4",
@@ -46,7 +115,7 @@
     }
    ],
    "premiere_vue": "2026-12-09",
-   "derniere_vue": "2026-12-24",
+   "derniere_vue": "2026-12-25",
    "agro": false,
    "lat": 43.7137,
    "lon": 4.1708,
@@ -69,7 +138,7 @@
     }
    ],
    "premiere_vue": "2026-12-24",
-   "derniere_vue": "2026-12-24",
+   "derniere_vue": "2026-12-25",
    "agro": false,
    "lat": 43.3844,
    "lon": 3.6441,
@@ -92,7 +161,7 @@
     }
    ],
    "premiere_vue": "2026-12-23",
-   "derniere_vue": "2026-12-24",
+   "derniere_vue": "2026-12-25",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -115,7 +184,7 @@
     }
    ],
    "premiere_vue": "2026-12-22",
-   "derniere_vue": "2026-12-24",
+   "derniere_vue": "2026-12-25",
    "agro": false,
    "lat": 43.6595,
    "lon": 3.4682,
@@ -138,11 +207,34 @@
     }
    ],
    "premiere_vue": "2026-12-22",
-   "derniere_vue": "2026-12-24",
+   "derniere_vue": "2026-12-25",
    "agro": false,
    "lat": 43.7341,
    "lon": 4.2332,
    "commune": "Vergèze"
+  },
+  {
+   "id": "1294806d97b8",
+   "titre": "Technicien.ne de laboratoire (H/F)",
+   "entreprise": "MAISON JEANJEAN",
+   "lieu": "Saint-Félix-de-Lodez",
+   "contrat": "",
+   "salaire": "",
+   "date_pub": "2026-12-22",
+   "extrait": "",
+   "description": "RESPONSABILITÉS :\nRattaché(e) au Directeur des Vins, vous jouez un rôle essentiel dans le contrôle de la qualité de nos vins et la fiabilité des résultats analytiques. Vous travaillez en étroite collaboration avec les services Qualité, Achats Vins, Chais et Conditionnement. À ce titre, vos principales missions sont les suivantes : - Réaliser les analyses en laboratoire - Garantir la fiabilité des analyses et le bon fonctionnement des équipements - Participer au contrôle qualité et à la sécurité alimentaire - Assurer la communication et la traçabilité des résultats - Contribuer au bon fonctionnement du service\nPROFIL RECHERCHÉ :\nTitulaire d'une formation de niveau Bac+2 de type BTS dans le domaine des analyses de laboratoire, de la chimie ou équivalent, vous souhaitez mettre en pratique vos connaissances et développer vos compétences dans le secteur vitivinicole. Une première expérience en laboratoire, acquise dans le cadre d'un stage, d'une alternance ou d'un premier emploi, serait appréciée. Les profils juniors sont les bienvenus ! Idéalement, vous disposez de connaissances dans le domaine du vin et des analyses œnologiques. Pour réussir dans vos missions : - Vous maîtrisez les techniques d'analyse en laboratoire ainsi que les bonnes pratiques de manipulation ; - Vous êtes rigoureux(se), méthodique et organisé(e) ; - Vous êtes reconnu(e) pour votre fiabilité et votre sens du détail ; - Vous êtes à l'aise avec les outils informatiques ; - Vous appréciez le travail en équipe et les échanges avec différents interlocuteurs ; - Vous faites preuve de polyvalence, de curiosité et d'une réelle envie d'apprendre ; - Vous êtes sensibilisé(e) aux règles d'hygiène, de qualité et de sécurité alimentaire. Vous souhaitez évoluer dans un environnement alliant technicité, qualité et univers du vin ? Rejoignez-nous !\n• Profil recherché\n• Expérience : Débutant accepté",
+   "liens": [
+    {
+     "source": "LinkedIn",
+     "url": "https://fr.linkedin.com/jobs/view/technicien-ne-de-laboratoire-h-f-4504639046"
+    }
+   ],
+   "premiere_vue": "2026-12-03",
+   "derniere_vue": "2026-12-25",
+   "agro": false,
+   "lat": 43.6595,
+   "lon": 3.4682,
+   "commune": "Saint-Félix-de-Lodez"
   },
   {
    "id": "4964f45476d7",
@@ -161,7 +253,7 @@
     }
    ],
    "premiere_vue": "2026-12-21",
-   "derniere_vue": "2026-12-24",
+   "derniere_vue": "2026-12-25",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -184,7 +276,7 @@
     }
    ],
    "premiere_vue": "2026-12-02",
-   "derniere_vue": "2026-12-24",
+   "derniere_vue": "2026-12-25",
    "agro": false,
    "lat": 43.6595,
    "lon": 3.4682,
@@ -230,7 +322,7 @@
     }
    ],
    "premiere_vue": "2026-12-17",
-   "derniere_vue": "2026-12-24",
+   "derniere_vue": "2026-12-25",
    "agro": false,
    "lat": 43.7341,
    "lon": 4.2332,
@@ -253,7 +345,7 @@
     }
    ],
    "premiere_vue": "2026-12-04",
-   "derniere_vue": "2026-12-24",
+   "derniere_vue": "2026-12-25",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -276,7 +368,7 @@
     }
    ],
    "premiere_vue": "2026-12-17",
-   "derniere_vue": "2026-12-24",
+   "derniere_vue": "2026-12-25",
    "agro": false,
    "lat": 43.3481,
    "lon": 3.2342,
@@ -322,7 +414,7 @@
     }
    ],
    "premiere_vue": "2026-12-16",
-   "derniere_vue": "2026-12-24",
+   "derniere_vue": "2026-12-25",
    "agro": false,
    "lat": 43.3178,
    "lon": 3.2909,
@@ -345,7 +437,7 @@
     }
    ],
    "premiere_vue": "2026-12-16",
-   "derniere_vue": "2026-12-24",
+   "derniere_vue": "2026-12-25",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -375,52 +467,6 @@
    "commune": "Nîmes"
   },
   {
-   "id": "1294806d97b8",
-   "titre": "Technicien.ne de laboratoire (H/F)",
-   "entreprise": "MAISON JEANJEAN",
-   "lieu": "Saint-Félix-de-Lodez",
-   "contrat": "",
-   "salaire": "",
-   "date_pub": "2026-12-15",
-   "extrait": "",
-   "description": "RESPONSABILITÉS :\nRattaché(e) au Directeur des Vins, vous jouez un rôle essentiel dans le contrôle de la qualité de nos vins et la fiabilité des résultats analytiques. Vous travaillez en étroite collaboration avec les services Qualité, Achats Vins, Chais et Conditionnement. À ce titre, vos principales missions sont les suivantes : - Réaliser les analyses en laboratoire - Garantir la fiabilité des analyses et le bon fonctionnement des équipements - Participer au contrôle qualité et à la sécurité alimentaire - Assurer la communication et la traçabilité des résultats - Contribuer au bon fonctionnement du service\nPROFIL RECHERCHÉ :\nTitulaire d'une formation de niveau Bac+2 de type BTS dans le domaine des analyses de laboratoire, de la chimie ou équivalent, vous souhaitez mettre en pratique vos connaissances et développer vos compétences dans le secteur vitivinicole. Une première expérience en laboratoire, acquise dans le cadre d'un stage, d'une alternance ou d'un premier emploi, serait appréciée. Les profils juniors sont les bienvenus ! Idéalement, vous disposez de connaissances dans le domaine du vin et des analyses œnologiques. Pour réussir dans vos missions : - Vous maîtrisez les techniques d'analyse en laboratoire ainsi que les bonnes pratiques de manipulation ; - Vous êtes rigoureux(se), méthodique et organisé(e) ; - Vous êtes reconnu(e) pour votre fiabilité et votre sens du détail ; - Vous êtes à l'aise avec les outils informatiques ; - Vous appréciez le travail en équipe et les échanges avec différents interlocuteurs ; - Vous faites preuve de polyvalence, de curiosité et d'une réelle envie d'apprendre ; - Vous êtes sensibilisé(e) aux règles d'hygiène, de qualité et de sécurité alimentaire. Vous souhaitez évoluer dans un environnement alliant technicité, qualité et univers du vin ? Rejoignez-nous !\n• Profil recherché\n• Expérience : Débutant accepté",
-   "liens": [
-    {
-     "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/technicien-ne-de-laboratoire-h-f-4504639046"
-    }
-   ],
-   "premiere_vue": "2026-12-03",
-   "derniere_vue": "2026-12-24",
-   "agro": false,
-   "lat": 43.6595,
-   "lon": 3.4682,
-   "commune": "Saint-Félix-de-Lodez"
-  },
-  {
-   "id": "4091acfceeb4",
-   "titre": "Technicien de laboratoire Montpellier multi-sites F/H",
-   "entreprise": "EFS",
-   "lieu": "Montpellier",
-   "contrat": "",
-   "salaire": "",
-   "date_pub": "2026-12-15",
-   "extrait": "",
-   "description": "Vous êtes technicien de laboratoire et souhaitez exercer différemment votre métier ?\n\nParticiper à une mission de santé publique vitale au service des patients est important pour vous ?\n\nA l’EFS, sauver des vies, c’est la raison pour laquelle nous nous levons tous les matins !\n\nEt nous avons la chance de compter sur la générosité de plus d’un million de donneurs de sang et sur le professionnalisme de 10 000 collaborateurs formant une chaîne solidaire.\n\nEn tant que technicien de laboratoire (en immuno-hématologie (IH) / délivrance (DEL) / distribution de produits sanguins labiles), votre rôle sera essentiel : mettre tout votre savoir-faire technique pour répondre aux besoin des patients, des prescripteurs et des établissements de santé.\n\nAu sein de nos laboratoires d’IH-Del, vous réaliserez des examens IH de laboratoire et vous effectuerez la distribution/délivrance des produits sanguins labiles à nos partenaires, les établissements de santé.\n\nEt concrètement, quel sera votre quotidien ?\n\n🩸 Assurer la conformité des tubes et prescriptions\n\n🩸 Réaliser les examens et contrôles qualité\n\n🩸 Assurer la transmission des résultats\n\n🩸 Participer à la gestion des réactifs et du matériel ainsi qu’au suivi des procédures\n\n🩸 Délivrer les produits sanguins labiles\n\nPour en savoir davantage, découvrez les témoignages de nos ambassadeurs.\n\nEn nous rejoignant, vous prendrez part à une véritable aventure collective ✨\n\nDéposez votre candidature, nous l’étudierons avec autant de soin que celui que nos équipes apportent aux poches de sang que nous prélevons chez les donneurs !\n\n• L’activité fonctionne de manière planifiée sur 8 semaines, ce qui vous permet d’anticiper votre organisation, tant professionnelle que personnelle.\n• La délivrance de produits sanguins aux malades se fait 7J/7 et 24H/24. Les horaires de travail sont planifiés en gardes pour assurer la continuité de notre mission de service public (travail de nuit en fonction des besoins, week-ends, jours fériés).\n• Vous travaillez au sein d’une équipe avec la possibilité de solliciter un conseil biologique sur site ou à distance.\n• Poste de technicien de laboratoire multi-sites : le site de rattachement est l'EFS de Montpellier mais des déplacements ponctuels, sur les sites de Béziers et Sète pourront être demandés en fonction des nécessités de la planification.\n\n• Vous êtes titulaire d'un diplôme autorisant l'exercice de technicien de laboratoire médical (article L.4352-2 à L.4352-3-2 du code de la santé publique + arrêté du 04/11/1976).\n• Vaccination hépatite B à jour.\n• Rigueur, sens du travail d'équipe tout en cultivant l’autonomie.",
-   "liens": [
-    {
-     "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/technicien-de-laboratoire-montpellier-multi-sites-f-h-at-efs-4502717452"
-    }
-   ],
-   "premiere_vue": "2026-12-16",
-   "derniere_vue": "2026-12-24",
-   "agro": false,
-   "lat": 43.61,
-   "lon": 3.8742,
-   "commune": "Montpellier"
-  },
-  {
    "id": "b4c3e2d01dab",
    "titre": "Technicien de laboratoire Montpellier multi-sites F/H",
    "entreprise": "Etablissement français du sang",
@@ -437,7 +483,7 @@
     }
    ],
    "premiere_vue": "2026-12-16",
-   "derniere_vue": "2026-12-24",
+   "derniere_vue": "2026-12-25",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -483,7 +529,7 @@
     }
    ],
    "premiere_vue": "2026-12-02",
-   "derniere_vue": "2026-12-24",
+   "derniere_vue": "2026-12-25",
    "agro": false,
    "lat": 43.6831,
    "lon": 3.8447,
@@ -506,7 +552,7 @@
     }
    ],
    "premiere_vue": "2026-12-14",
-   "derniere_vue": "2026-12-24",
+   "derniere_vue": "2026-12-25",
    "agro": false,
    "lat": 43.7596,
    "lon": 4.2675,
@@ -552,7 +598,7 @@
     }
    ],
    "premiere_vue": "2026-12-12",
-   "derniere_vue": "2026-12-24",
+   "derniere_vue": "2026-12-25",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -575,7 +621,7 @@
     }
    ],
    "premiere_vue": "2026-12-11",
-   "derniere_vue": "2026-12-24",
+   "derniere_vue": "2026-12-25",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -598,7 +644,7 @@
     }
    ],
    "premiere_vue": "2026-12-11",
-   "derniere_vue": "2026-12-24",
+   "derniere_vue": "2026-12-25",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -621,7 +667,7 @@
     }
    ],
    "premiere_vue": "2026-12-08",
-   "derniere_vue": "2026-12-24",
+   "derniere_vue": "2026-12-25",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -690,7 +736,7 @@
     }
    ],
    "premiere_vue": "2026-12-14",
-   "derniere_vue": "2026-12-24",
+   "derniere_vue": "2026-12-25",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -759,7 +805,7 @@
     }
    ],
    "premiere_vue": "2026-12-09",
-   "derniere_vue": "2026-12-24",
+   "derniere_vue": "2026-12-25",
    "agro": false,
    "lat": 43.8322,
    "lon": 4.3429,
@@ -782,7 +828,7 @@
     }
    ],
    "premiere_vue": "2026-12-08",
-   "derniere_vue": "2026-12-24",
+   "derniere_vue": "2026-12-25",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -812,29 +858,6 @@
    "commune": "Montpellier"
   },
   {
-   "id": "c0f95b20fd89",
-   "titre": "Hygiene Specialist H/F/X",
-   "entreprise": "Mars",
-   "lieu": "Aimargues",
-   "contrat": "",
-   "salaire": "",
-   "date_pub": "2026-12-05",
-   "extrait": "",
-   "description": "Job Description:\n\nSegment : Royal Canin\n\nContrat : CDI/Permanent\n\nLocalisation : Aimargues, proche de Montpellier\n\nLa mission de l'Ingénieur Hygiène est de garantir la qualité sanitaire de nos produits et de protéger nos clients et consommateurs des risques microbiologiques.\n\nLe coordinateur hygiène est responsable du suivi et de la coordination de l’ensemble des actions correctives et préventives nécessaires pour atteindre et maintenir un statut hygiène et microbiologique du site optimal.\n\nQu'est-ce que l'on recherche ?\n\n• Master en ingénierie ou agroalimentaire ou similaire (Bac +5)\n• Maîtrise du français/anglais\n• Expérience en gestion de projet, Management du changement, Système qualité\n\nQuelles seront vos principales missions ?\n\n• Responsable du suivi du statut microbiologique du site (Environnement / Equipements).\n• S’assure de la conformité des programmes internes de sécurité alimentaire par rapport aux exigences demandées par les standards Qualité Mars, par les certifications externes telles que FSSC 22000 et par la réglementation européenne. Une présence terrain forte lors des activités de sanitation est essentielle pour assurer cette conformité.\n• Responsable, en cas d’incidents ou non-conformités en lien avec le statut microbiologique du site, de collecter les données, d’analyser les écarts, de diagnostiquer les causes à l’aide d’une méthode de résolution de problème, d’élaborer un plan d’actions correctives / préventives avec les interlocuteurs concernés et de mesurer son efficacité.\n• Réalise l’étude et l’identification d’écarts par rapport aux standards Qualité Mars en vigueur, propose des actions correctives à mettre en œuvre afin de résoudre les écarts et coordonne la mise en place des actions correctives avec les interlocuteurs concernés.\n• Réalise des audits afin de contrôler le respect des standards et des normes Qualité en vigueur sur les lignes de production et lors de modification ou d’installation de nouvel équipement.\n• Rédige et met à jour les procédures de sécurité alimentaire et documents relatifs aux normes qualité, en lien avec le statut microbiologique du site.\n• Est le point de contact principal avec le laboratoire d’analyses microbiologiques et vérifie la conformité des résultats obtenus.\n• Est le représentant du site au niveau européen Royal Canin.\n\nQuels sont les avantages chez Mars ?\n\n• Tu travailleras dans un environnement multiculturel (plus de 40 nationalités) et où ton chien sera le bienvenu et accueilli par plus de 100 autres chiens d’Associés!\n• Tu travailleras au sein d’un campus unique, aux portes de la Camargue, qui regroupe plus de 800 Associés travaillant pour: le siège international, la filiale française, deux laboratoires, un chenil et une chatterie avec plus de 200 chats & chiens, et enfin la plus importante usine du groupe Royal Canin\n• Des conditions de travail uniques et idéales pour devenir le leader de la santé par la nutrition animale !\n• Tu évolueras au cœur d’une usine de production innovante qui te proposera de te challenger au quotidien\n\nLes engagements RSE de Royal Canin, pour construire un monde meilleur pour demain :\n\n• Depuis 2015, aucun gaspillage à la décharge n'est effectué par les usines Royal Canin\n• Tous les produits Royal Canin manufacturés en Europe sont certifiés ISO 14001 du design à l’entrée des usines\n• Depuis 2017, Royal Canin soutient le programme K-DOG de l’institut Curie, qui forme les chiens à la détection des cancers du sein via l’olfaction.",
-   "liens": [
-    {
-     "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/hygiene-specialist-h-f-x-at-mars-4490702640"
-    }
-   ],
-   "premiere_vue": "2026-12-23",
-   "derniere_vue": "2026-12-24",
-   "agro": false,
-   "lat": 43.6667,
-   "lon": 4.201,
-   "commune": "Aimargues"
-  },
-  {
    "id": "de7dc3ed8c03",
    "titre": "Hygiene Specialist H/F/X",
    "entreprise": "Mars",
@@ -851,11 +874,34 @@
     }
    ],
    "premiere_vue": "2026-12-23",
-   "derniere_vue": "2026-12-24",
+   "derniere_vue": "2026-12-25",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
    "commune": "Montpellier"
+  },
+  {
+   "id": "c0f95b20fd89",
+   "titre": "Hygiene Specialist H/F/X",
+   "entreprise": "Mars",
+   "lieu": "Aimargues",
+   "contrat": "",
+   "salaire": "",
+   "date_pub": "2026-12-05",
+   "extrait": "",
+   "description": "Job Description:\n\nSegment : Royal Canin\n\nContrat : CDI/Permanent\n\nLocalisation : Aimargues, proche de Montpellier\n\nLa mission de l'Ingénieur Hygiène est de garantir la qualité sanitaire de nos produits et de protéger nos clients et consommateurs des risques microbiologiques.\n\nLe coordinateur hygiène est responsable du suivi et de la coordination de l’ensemble des actions correctives et préventives nécessaires pour atteindre et maintenir un statut hygiène et microbiologique du site optimal.\n\nQu'est-ce que l'on recherche ?\n\n• Master en ingénierie ou agroalimentaire ou similaire (Bac +5)\n• Maîtrise du français/anglais\n• Expérience en gestion de projet, Management du changement, Système qualité\n\nQuelles seront vos principales missions ?\n\n• Responsable du suivi du statut microbiologique du site (Environnement / Equipements).\n• S’assure de la conformité des programmes internes de sécurité alimentaire par rapport aux exigences demandées par les standards Qualité Mars, par les certifications externes telles que FSSC 22000 et par la réglementation européenne. Une présence terrain forte lors des activités de sanitation est essentielle pour assurer cette conformité.\n• Responsable, en cas d’incidents ou non-conformités en lien avec le statut microbiologique du site, de collecter les données, d’analyser les écarts, de diagnostiquer les causes à l’aide d’une méthode de résolution de problème, d’élaborer un plan d’actions correctives / préventives avec les interlocuteurs concernés et de mesurer son efficacité.\n• Réalise l’étude et l’identification d’écarts par rapport aux standards Qualité Mars en vigueur, propose des actions correctives à mettre en œuvre afin de résoudre les écarts et coordonne la mise en place des actions correctives avec les interlocuteurs concernés.\n• Réalise des audits afin de contrôler le respect des standards et des normes Qualité en vigueur sur les lignes de production et lors de modification ou d’installation de nouvel équipement.\n• Rédige et met à jour les procédures de sécurité alimentaire et documents relatifs aux normes qualité, en lien avec le statut microbiologique du site.\n• Est le point de contact principal avec le laboratoire d’analyses microbiologiques et vérifie la conformité des résultats obtenus.\n• Est le représentant du site au niveau européen Royal Canin.\n\nQuels sont les avantages chez Mars ?\n\n• Tu travailleras dans un environnement multiculturel (plus de 40 nationalités) et où ton chien sera le bienvenu et accueilli par plus de 100 autres chiens d’Associés!\n• Tu travailleras au sein d’un campus unique, aux portes de la Camargue, qui regroupe plus de 800 Associés travaillant pour: le siège international, la filiale française, deux laboratoires, un chenil et une chatterie avec plus de 200 chats & chiens, et enfin la plus importante usine du groupe Royal Canin\n• Des conditions de travail uniques et idéales pour devenir le leader de la santé par la nutrition animale !\n• Tu évolueras au cœur d’une usine de production innovante qui te proposera de te challenger au quotidien\n\nLes engagements RSE de Royal Canin, pour construire un monde meilleur pour demain :\n\n• Depuis 2015, aucun gaspillage à la décharge n'est effectué par les usines Royal Canin\n• Tous les produits Royal Canin manufacturés en Europe sont certifiés ISO 14001 du design à l’entrée des usines\n• Depuis 2017, Royal Canin soutient le programme K-DOG de l’institut Curie, qui forme les chiens à la détection des cancers du sein via l’olfaction.",
+   "liens": [
+    {
+     "source": "LinkedIn",
+     "url": "https://fr.linkedin.com/jobs/view/hygiene-specialist-h-f-x-at-mars-4490702640"
+    }
+   ],
+   "premiere_vue": "2026-12-23",
+   "derniere_vue": "2026-12-25",
+   "agro": false,
+   "lat": 43.6667,
+   "lon": 4.201,
+   "commune": "Aimargues"
   },
   {
    "id": "9540db78ec1f",
@@ -925,75 +971,6 @@
    "lat": 43.7341,
    "lon": 4.2332,
    "commune": "Vergèze"
-  },
-  {
-   "id": "e983afc0140d",
-   "titre": "Employé de production laboratoire alimentaire F/H",
-   "entreprise": "Areas France",
-   "lieu": "Montpellier",
-   "contrat": "",
-   "salaire": "",
-   "date_pub": "2026-12-04",
-   "extrait": "",
-   "description": "Areas est la référence n°1 en France de la restauration de voyage. Présents dans les gares, autoroutes, aéroports et centres de loisirs, nous collaborons avec des enseignes renommées comme McDonald's, Starbucks, Paul, Maison Pradier et bien d'autres. Rejoindre notre groupe, c'est accéder à plus de 90 enseignes réparties dans 600 points de vente en France, tout en intégrant un acteur international présent dans 11 pays.\n\nAu menu... des missions qui mêlent esprit d'équipe et qualités\n\n- La préparation d'une gamme diversifiée de produits, allant des viennoiseries, aux pains et sandwichs appétissants. En plus de cela, vous maintiendrez un laboratoire impeccable grâce à vos compétences de nettoyage.\n- L'approvisionnement en matières premières nécessaires pour la journée, signalant toute pénurie de produits.\n- L'inspection minutieuse des produits utilisés, en garantissant leur conformité et en vérifiant leurs dates de péremption.\n- L'entretien de l'équipement et du matériel, en veillant à ce qu'ils soient toujours impeccables et prêts à l'emploi.\n\nAreas t'apporte sur un plateau\n- Des formations à chaque étape de ton parcours.\n- Des opportunités d'évolution et de mobilité dans toute la France et au sein de différentes enseignes.\n- Un 13ème mois au bout d'un an d'ancienneté versé en 2 fois en mai et novembre au prorata du temps de présence.\n- Des majorations pour les horaires de soirée dès 19h et pour les dimanches travaillés.\n- Une prime de transport annuelle de 200EUR net maximum.\n- Une prime de blanchissage mensuelle selon l'uniforme\n- Une prime liée à l'ancienneté et une prime d'intéressement selon des critères et une clé de déclenchement.\n- Un avantage en repas nature par journée travaillée.\n- De 3 à 10 jours pour enfant malade par an.\n- 2 jours de repos hebdomadaire et horaires continues.\n- Un CSE actif avec des activités sociales type chèques cadeaux\n- Une mutuelle d'entreprise et prévoyance obligatoire.\n\nPour nous rejoindre, l'envie d'apprendre suffit. Dès ton arrivée, tu seras formé à nos métiers et tu pourras même obtenir une certification qualifiante.\n\nLes ingrédients indispensables pour ce poste\n- Convivial\n- Organisé(e)\n- Rigoureux\n\nAu regard de la diversité de nos métiers et de nos enseignes, cette annonce peut correspondre au sein d'AREAS à différents intitulés de postes.\n\nAreas s'engage ...\nDans notre engagement en faveur de l'inclusion et de l'égalité en France, nous accueillons avec bienveillance toutes les candidatures, indépendamment de l'âge, du milieu social, du genre, de l'orientation ou des croyances. Nous favorisons un environnement de travail inclusif, adapté aux personnes en situation de handicap.\n\nAie le goût de l'aventure et rejoins nos 6000 collaborateurs en France !",
-   "liens": [
-    {
-     "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/employ%C3%A9-de-production-laboratoire-alimentaire-f-h-at-areas-france-4497574447"
-    }
-   ],
-   "premiere_vue": "2026-12-04",
-   "derniere_vue": "2026-12-24",
-   "agro": true,
-   "lat": 43.61,
-   "lon": 3.8742,
-   "commune": "Montpellier"
-  },
-  {
-   "id": "dab9e5892ad5",
-   "titre": "Technicien de laboratoire Polyvalent Montpellier F/H",
-   "entreprise": "Eurofins Biologie Médicale",
-   "lieu": "Montpellier",
-   "contrat": "",
-   "salaire": "",
-   "date_pub": "2026-12-04",
-   "extrait": "",
-   "description": "Le Groupe EUROFINS (7,296 milliards d’euros de chiffre d’affaires en 2025 et figurant parmi les valeurs les plus performantes d’Europe depuis 20 ans, avec plus de 950 laboratoires répartis dans 59 pays et 65 000 collaborateurs) est l’un des leaders mondiaux sur le marché des services bio-analytiques. La division ‘‘Clinical Diagnostics’’ d’EUROFINS contribue au bien-être et à la santé de tous en fournissant à ses clients des services d'analyse et de conseil de haute qualité.\n\nDans un contexte marqué par l’accélération de notre développement dans la région du Languedoc Roussillon, nous recherchons un(e) Technicien(ne) de laboratoire polyvalent(e) pour notre plateau technique situé à Montpellier .\n\nDans une organisation en mode start-up, vous ferez partie d’une nouvelle équipe dans des locaux neufs.\n\nDynamisme, organisation, travail en équipe et polyvalence sont les maîtres mots pour vous lancer dans l’aventure et pour accompagner nos patients dans leur parcours de soins.\n\nAu cœur de l’action, vous rejoignez une structure en plein essor et une équipe dynamique. Prêt à relever le défi ?\n\nDescription du poste\n\nNous recherchons dans le cadre d'un CDI à temps plein un(e) Technicien(ne) de laboratoire Polyvalent(e) au sein de notre laboratoire à partir de février 2027\n\nMissions :\n\n• Pilotage de la phase analytique : avec la réalisation et la validation technique des analyses automatisées (biochimie, sérologie, hémostase, hématologie, électrophorèses…), ainsi que la réception et préparation des prélèvements de microbiologie (lecture microscopique des examens directs, mise en culture).\n• Participation à la démarche qualité : Contribuer à la mise en œuvre et à l'amélioration continue du système qualité du laboratoire.\n• Gestion du stock de consommables : Commander, réceptionner et vérifier les stocks.\n• Tri des échantillons : Centrifuger, décanter et coliser les échantillons\n• Prélèvements : Réaliser des prélèvements sanguins au sein du laboratoire, en respectant les protocoles en vigueur et en assurant une prise en charge bienveillante et sécurisée des patients.\n• Accueil : assurer un accueil chaleureux, informer les patients sur le déroulement des prélèvements et répondre à leurs questions.\n• Administratif : Réaliser l'enregistrement et le suivi des dossiers patients.\n• Participation à la phase pré-analytique : en assurant le fonctionnement/ la maintenance des automates, la réception et la préparation des échantillons.\n• Entretien : Préparer et maintenir en bon état les salles de prélèvements.\n• Délai : Information des patients sur le délai de rendu des résultats.\nEurofins est engagé dans une politique en faveur de l'insertion des travailleurs handicapés. Une adaptation au poste selon les profils sera étudiée.\n\nQualifications\n\nPrérequis indispensables :\n\n• Être titulaire d’un diplôme de technicien de laboratoire de biologie médicale\n• Obtention du Certificat de Capacité à Effectuer des Prélèvements Sanguins (CCEPS)\n• Numéro RPPS obligatoire.\nVous avez idéalement une expérience en laboratoire d’analyses médicales et une connaissance des logiciels de gestion de laboratoire. Toutefois, les débutants sont également les bienvenus : une formation est prévue à l'embauche.\n\nQualités requises :\n\n• Rigueur et sens de l'organisation\n• Esprit d'équipe et bon relationnel\n• Capacité à travailler avec précision et autonomie\n• Sens du service rendu aux patients et du respect des procédures\n\nInformations supplémentaires\n\nConditions salariales :\n\nRémunération : selon profil\n\nTemps de travail annualisé.\n\nPoste à pourvoir : à partir de février 2027\n\nHoraires :\n\n- 35 heures hebdomadaires en moyenne (annualisation), avec des horaires variables selon les horaires d’ouvertures et de fermeture du laboratoire.\n\nAvantages :\n\n• Mobilité verte : 10 € NET /mois (en cas de déplacement principalement à vélo)\n• La prise en charge à 50% des abonnements de transports en commun\n• Mutuelle : prise en charge à hauteur de 50% par l'employeur\n• Tickets restaurants pris en charge à 50% par l’employeur\n• Actions de développement et d’habilitation au poste\n• Congés exceptionnels\n• Mise à disposition d’une salle de repas sur place\n• Équipement fourni : Blouse, gants, masques\nÊtes-vous prêt à retrousser vos manches de blouse ? Postulez dès maintenant\n\nJe suis intéressé(e)",
-   "liens": [
-    {
-     "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/technicien-de-laboratoire-polyvalent-montpellier-f-h-at-eurofins-biologie-m%C3%A9dicale-4498557175"
-    }
-   ],
-   "premiere_vue": "2026-12-04",
-   "derniere_vue": "2026-12-24",
-   "agro": false,
-   "lat": 43.61,
-   "lon": 3.8742,
-   "commune": "Montpellier"
-  },
-  {
-   "id": "1ac633935c1f",
-   "titre": "Intership - Software Quality Assurance Engineer M/F",
-   "entreprise": "Sim&Cure",
-   "lieu": "Montpellier",
-   "contrat": "",
-   "salaire": "",
-   "date_pub": "2026-12-04",
-   "extrait": "",
-   "description": "Description\n\nFondée en 2014 et située dans le dynamique écosystème des technologies médicales à Montpellier, en France, Sim&Cure est une start-up numérique axée sur l'amélioration des traitements neurovasculaires des anévrysmes cérébraux avec une suite logicielle propriétaire (dispositif médical de classe IIa avec marquage CE et FDA 510k), qui a déjà été utilisée pour traiter 10000+ patients dans 500+ hôpitaux. Sim&Cure a remporté le prestigieux contexte national i-Lab deux fois en 2014 et 2015, i-Nov en 2020, et I-Demo en 2023. La Start-Up est soutenue par les fonds IT-Translation et Elaia Partners.\n\nMissions\n\nRattaché(e) à l’équipe Qualité Logiciel, vous interviendrez sur les activités suivantes :\n\n• Suivi, implémentation et évolution des tests automatiques (tests fonctionnels, de non-régression, de performance).\n• Maintenance et optimisation des infrastructures de tests.\n• Administration et amélioration de la plateforme d’intégration continue (Jenkins).\n• Gestion et maintenance des environnements de tests (VMWare, Parallels Desktop).\n• Maintenance et développement d’outils d’automatisation à la demande.\n• Participation active aux campagnes de vérification des différentes versions de nos produits.\n• Analyse, suivi et gestion des anomalies en lien avec les équipes de développement.\n\nProfil\n\nProfil recherché\n\n• Formation supérieure en informatique, génie logiciel ou équivalent.\n• Connaissances en programmation Python, de préférence avec le framework SquishQt.\n• Capacité à travailler en équipe dans un environnement technique exigeant.\n• Rigoureux·se, proactif·ve et pouvant faire preuve d'autonomie dans vos tâches, vous montrez de l'intérêt pour le secteur médical.\n\nCompétences techniques\n\n• Outils d’intégration continue : Jenkins.\n• Virtualisation et gestion d’environnements : VMWare, Parallels Desktop.\n• Bon niveau de programmation en Python.\n• Bonnes connaissances de Git\n• Anglais écrit, lu et parlé.\n\nQualités attendues\n\n• Rigueur et sens de la qualité.\n• Esprit d’analyse et de synthèse.\n• Autonomie et proactivité.\n• Bon relationnel et capacité à collaborer avec des équipes pluridisciplinaires.\n\nPostuler",
-   "liens": [
-    {
-     "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/intership-software-quality-assurance-engineer-m-f-at-sim-cure-4496129206"
-    }
-   ],
-   "premiere_vue": "2026-12-02",
-   "derniere_vue": "2026-12-22",
-   "agro": false,
-   "lat": 43.61,
-   "lon": 3.8742,
-   "commune": "Montpellier"
   }
  ]
 }
