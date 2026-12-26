@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-26T11:53+00:00",
+ "maj": "2026-12-26T16:37+00:00",
  "centre": [
   43.5732,
   3.8329
@@ -207,7 +207,7 @@
     }
    ],
    "premiere_vue": "2026-12-09",
-   "derniere_vue": "2026-12-25",
+   "derniere_vue": "2026-12-26",
    "agro": false,
    "lat": 43.7137,
    "lon": 4.1708,
@@ -276,7 +276,7 @@
     }
    ],
    "premiere_vue": "2026-12-03",
-   "derniere_vue": "2026-12-25",
+   "derniere_vue": "2026-12-26",
    "agro": false,
    "lat": 43.6595,
    "lon": 3.4682,
@@ -375,6 +375,29 @@
    "commune": "Vergèze"
   },
   {
+   "id": "f006edf94098",
+   "titre": "Technicien de laboratoire Polyvalent Montpellier F/H",
+   "entreprise": "Eurofins",
+   "lieu": "Montpellier",
+   "contrat": "",
+   "salaire": "",
+   "date_pub": "2026-12-17",
+   "extrait": "",
+   "description": "Description de l'entreprise\n\nLe Groupe EUROFINS (7,296 milliards d’euros de chiffre d’affaires en 2025 et figurant parmi les valeurs les plus performantes d’Europe depuis 20 ans, avec plus de 950 laboratoires répartis dans 59 pays et 65 000 collaborateurs) est l’un des leaders mondiaux sur le marché des services bio-analytiques. La division ‘‘Clinical Diagnostics’’ d’EUROFINS contribue au bien-être et à la santé de tous en fournissant à ses clients des services d'analyse et de conseil de haute qualité.\n\nDans un contexte marqué par l’accélération de notre développement dans la région du Languedoc Roussillon, nous recherchons un(e) Technicien(ne) de laboratoire polyvalent(e) pour notre plateau technique situé à Montpellier .\n\nDans une organisation en mode start-up, vous ferez partie d’une nouvelle équipe dans des locaux neufs.\n\nDynamisme, organisation, travail en équipe et polyvalence sont les maîtres mots pour vous lancer dans l’aventure et pour accompagner nos patients dans leur parcours de soins.\n\nAu cœur de l’action, vous rejoignez une structure en plein essor et une équipe dynamique. Prêt à relever le défi ?\n\nDescription du poste\n\nNous recherchons dans le cadre d'un CDI à temps plein un(e) Technicien(ne) de laboratoire Polyvalent(e) au sein de notre laboratoire à partir de février 2027\n\nMissions\n\n• Pilotage de la phase analytique : avec la réalisation et la validation technique des analyses automatisées (biochimie, sérologie, hémostase, hématologie, électrophorèses…), ainsi que la réception et préparation des prélèvements de microbiologie (lecture microscopique des examens directs, mise en culture).\n• Participation à la démarche qualité : Contribuer à la mise en œuvre et à l'amélioration continue du système qualité du laboratoire.\n• Gestion du stock de consommables : Commander, réceptionner et vérifier les stocks.\n• Tri des échantillons : Centrifuger, décanter et coliser les échantillons\n• Prélèvements : Réaliser des prélèvements sanguins au sein du laboratoire, en respectant les protocoles en vigueur et en assurant une prise en charge bienveillante et sécurisée des patients.\n• Accueil : assurer un accueil chaleureux, informer les patients sur le déroulement des prélèvements et répondre à leurs questions.\n• Administratif : Réaliser l'enregistrement et le suivi des dossiers patients.\n• Participation à la phase pré-analytique : en assurant le fonctionnement/ la maintenance des automates, la réception et la préparation des échantillons.\n• Entretien : Préparer et maintenir en bon état les salles de prélèvements.\n• Délai : Information des patients sur le délai de rendu des résultats.\n\nEurofins est engagé dans une politique en faveur de l'insertion des travailleurs handicapés. Une adaptation au poste selon les profils sera étudiée.\n\nQualifications\n\nPrérequis indispensables :\n\n• Être titulaire d’un diplôme de technicien de laboratoire de biologie médicale\n• Obtention du Certificat de Capacité à Effectuer des Prélèvements Sanguins (CCEPS)\n• Numéro RPPS obligatoire.\n\nVous avez idéalement une expérience en laboratoire d’analyses médicales et une connaissance des logiciels de gestion de laboratoire. Toutefois, les débutants sont également les bienvenus : une formation est prévue à l'embauche.\n\nQualités Requises\n\n• Rigueur et sens de l'organisation\n• Esprit d'équipe et bon relationnel\n• Capacité à travailler avec précision et autonomie\n• Sens du service rendu aux patients et du respect des procédures\n\nInformations complémentaires\n\nConditions Salariales\n\nRémunération : selon profil\n\nTemps de travail annualisé.\n\nPoste à pourvoir : à partir de février 2027\n\nHoraires\n\n• 35 heures hebdomadaires en moyenne (annualisation), avec des horaires variables selon les horaires d’ouvertures et de fermeture du laboratoire.\n\nAvantages\n\n• Mobilité verte : 10 € NET /mois (en cas de déplacement principalement à vélo)\n• La prise en charge à 50% des abonnements de transports en commun\n• Mutuelle : prise en charge à hauteur de 50% par l'employeur\n• Tickets restaurants pris en charge à 50% par l’employeur\n• Actions de développement et d’habilitation au poste\n• Congés exceptionnels\n• Mise à disposition d’une salle de repas sur place\n• Équipement fourni : Blouse, gants, masques\n\nÊtes-vous prêt à retrousser vos manches de blouse ? Postulez dès maintenant\n\nJe suis intéressé(e)",
+   "liens": [
+    {
+     "source": "LinkedIn",
+     "url": "https://fr.linkedin.com/jobs/view/technicien-de-laboratoire-polyvalent-montpellier-f-h-at-eurofins-4503482476"
+    }
+   ],
+   "premiere_vue": "2026-12-04",
+   "derniere_vue": "2026-12-26",
+   "agro": false,
+   "lat": 43.61,
+   "lon": 3.8742,
+   "commune": "Montpellier"
+  },
+  {
    "id": "91192d7ff8d5",
    "titre": "ASSISTANT QUALITE (H/F)",
    "entreprise": "AERO NEGOCE INTERNATIONAL",
@@ -396,29 +419,6 @@
    "lat": 43.3481,
    "lon": 3.2342,
    "commune": "Béziers"
-  },
-  {
-   "id": "f006edf94098",
-   "titre": "Technicien de laboratoire Polyvalent Montpellier F/H",
-   "entreprise": "Eurofins",
-   "lieu": "Montpellier",
-   "contrat": "",
-   "salaire": "",
-   "date_pub": "2026-12-17",
-   "extrait": "",
-   "description": "Description de l'entreprise\n\nLe Groupe EUROFINS (7,296 milliards d’euros de chiffre d’affaires en 2025 et figurant parmi les valeurs les plus performantes d’Europe depuis 20 ans, avec plus de 950 laboratoires répartis dans 59 pays et 65 000 collaborateurs) est l’un des leaders mondiaux sur le marché des services bio-analytiques. La division ‘‘Clinical Diagnostics’’ d’EUROFINS contribue au bien-être et à la santé de tous en fournissant à ses clients des services d'analyse et de conseil de haute qualité.\n\nDans un contexte marqué par l’accélération de notre développement dans la région du Languedoc Roussillon, nous recherchons un(e) Technicien(ne) de laboratoire polyvalent(e) pour notre plateau technique situé à Montpellier .\n\nDans une organisation en mode start-up, vous ferez partie d’une nouvelle équipe dans des locaux neufs.\n\nDynamisme, organisation, travail en équipe et polyvalence sont les maîtres mots pour vous lancer dans l’aventure et pour accompagner nos patients dans leur parcours de soins.\n\nAu cœur de l’action, vous rejoignez une structure en plein essor et une équipe dynamique. Prêt à relever le défi ?\n\nDescription du poste\n\nNous recherchons dans le cadre d'un CDI à temps plein un(e) Technicien(ne) de laboratoire Polyvalent(e) au sein de notre laboratoire à partir de février 2027\n\nMissions\n\n• Pilotage de la phase analytique : avec la réalisation et la validation technique des analyses automatisées (biochimie, sérologie, hémostase, hématologie, électrophorèses…), ainsi que la réception et préparation des prélèvements de microbiologie (lecture microscopique des examens directs, mise en culture).\n• Participation à la démarche qualité : Contribuer à la mise en œuvre et à l'amélioration continue du système qualité du laboratoire.\n• Gestion du stock de consommables : Commander, réceptionner et vérifier les stocks.\n• Tri des échantillons : Centrifuger, décanter et coliser les échantillons\n• Prélèvements : Réaliser des prélèvements sanguins au sein du laboratoire, en respectant les protocoles en vigueur et en assurant une prise en charge bienveillante et sécurisée des patients.\n• Accueil : assurer un accueil chaleureux, informer les patients sur le déroulement des prélèvements et répondre à leurs questions.\n• Administratif : Réaliser l'enregistrement et le suivi des dossiers patients.\n• Participation à la phase pré-analytique : en assurant le fonctionnement/ la maintenance des automates, la réception et la préparation des échantillons.\n• Entretien : Préparer et maintenir en bon état les salles de prélèvements.\n• Délai : Information des patients sur le délai de rendu des résultats.\n\nEurofins est engagé dans une politique en faveur de l'insertion des travailleurs handicapés. Une adaptation au poste selon les profils sera étudiée.\n\nQualifications\n\nPrérequis indispensables :\n\n• Être titulaire d’un diplôme de technicien de laboratoire de biologie médicale\n• Obtention du Certificat de Capacité à Effectuer des Prélèvements Sanguins (CCEPS)\n• Numéro RPPS obligatoire.\n\nVous avez idéalement une expérience en laboratoire d’analyses médicales et une connaissance des logiciels de gestion de laboratoire. Toutefois, les débutants sont également les bienvenus : une formation est prévue à l'embauche.\n\nQualités Requises\n\n• Rigueur et sens de l'organisation\n• Esprit d'équipe et bon relationnel\n• Capacité à travailler avec précision et autonomie\n• Sens du service rendu aux patients et du respect des procédures\n\nInformations complémentaires\n\nConditions Salariales\n\nRémunération : selon profil\n\nTemps de travail annualisé.\n\nPoste à pourvoir : à partir de février 2027\n\nHoraires\n\n• 35 heures hebdomadaires en moyenne (annualisation), avec des horaires variables selon les horaires d’ouvertures et de fermeture du laboratoire.\n\nAvantages\n\n• Mobilité verte : 10 € NET /mois (en cas de déplacement principalement à vélo)\n• La prise en charge à 50% des abonnements de transports en commun\n• Mutuelle : prise en charge à hauteur de 50% par l'employeur\n• Tickets restaurants pris en charge à 50% par l’employeur\n• Actions de développement et d’habilitation au poste\n• Congés exceptionnels\n• Mise à disposition d’une salle de repas sur place\n• Équipement fourni : Blouse, gants, masques\n\nÊtes-vous prêt à retrousser vos manches de blouse ? Postulez dès maintenant\n\nJe suis intéressé(e)",
-   "liens": [
-    {
-     "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/technicien-de-laboratoire-polyvalent-montpellier-f-h-at-eurofins-4503482476"
-    }
-   ],
-   "premiere_vue": "2026-12-04",
-   "derniere_vue": "2026-12-25",
-   "agro": false,
-   "lat": 43.61,
-   "lon": 3.8742,
-   "commune": "Montpellier"
   },
   {
    "id": "e8135e47a49c",
@@ -483,7 +483,7 @@
     }
    ],
    "premiere_vue": "2026-12-16",
-   "derniere_vue": "2026-12-25",
+   "derniere_vue": "2026-12-26",
    "agro": false,
    "lat": 43.3178,
    "lon": 3.2909,
