@@ -1,11 +1,34 @@
 {
- "maj": "2026-12-28T21:00+00:00",
+ "maj": "2026-12-29T13:51+00:00",
  "centre": [
   43.5732,
   3.8329
  ],
  "rayon_km": 50,
  "offres": [
+  {
+   "id": "c79443a8036d",
+   "titre": "ASSISTANT(E) CONTRÔLEUR QUALITÉ INDUSTRIEL (H/F)",
+   "entreprise": "Randstad",
+   "lieu": "34 - Saint-Jean-de-Védas",
+   "contrat": "CDD - 3 Mois",
+   "salaire": "",
+   "date_pub": "2026-12-29",
+   "extrait": "Notre client situé à SAINT JEAN DE VEDAS est une entreprise se consacrant à la fabrication de produits métalliques, sans inclure les machines et les équipements. Pourquoi rejoindre cette entreprise ? Notre client est une entreprise en croissance qui prône des valeurs humaines fortes et offre des défis excitants. Si vous recherchez une entreprise avec une mentalité tournée vers l'avenir et soucieus",
+   "description": "Notre client situé à SAINT JEAN DE VEDAS est une entreprise se consacrant à la fabrication de produits métalliques, sans inclure les machines et les équipements.\nPourquoi rejoindre cette entreprise ?\nNotre client est une entreprise en croissance qui prône des valeurs humaines fortes et offre des défis excitants. Si vous recherchez une entreprise avec une mentalité tournée vers l'avenir et soucieuse de ses employés, vous pouvez envisager cette opportunité.Quelle influence exercerez-vous en tant qu'Assistant(e) contrôleur qualité (F/H) ?\nVous garantissez la conformité des processus opérationnels et accompagnez les équipes dans le déploiement des exigences qualité et sécurité sur le terrain\nVous réalisez des audits internes en atelier et en entrepôt afin d'évaluer l'application des procédures relatives aux EPI à la consignation et au stockage\nVous mettez à jour simplifiez et formalisez les procédures modes opératoires et consignes de sécurité applicables aux postes de travail\nVous identifiez les écarts analysez leurs causes avec les équipes opérationnelles et pilotez la mise en œuvre des actions correctives\nVous contrôlez l'actualisation des registres obligatoires relatifs aux habilitations aux CACES aux vérifications périodiques et aux accueils sécurité\nVous sensibilisez les opérateurs et opératrices ainsi que les responsables d'équipe aux exigences de la norme ISO 45001\n\nEt voici les modalités de l'offre :\n- Contrat: CDD\n\n- Durée: 3/mois\n\n- Salaire: 32000 euros/an à plus selon profil",
+   "liens": [
+    {
+     "source": "France Travail",
+     "url": "https://candidat.francetravail.fr/offres/recherche/detail/0124613"
+    }
+   ],
+   "premiere_vue": "2026-12-29",
+   "derniere_vue": "2026-12-29",
+   "agro": false,
+   "lat": 43.5732,
+   "lon": 3.8329,
+   "commune": "Saint-Jean-de-Védas"
+  },
   {
    "id": "d20a8dd59f91",
    "titre": "Chargé.e Qualité (H/F)",
@@ -23,7 +46,7 @@
     }
    ],
    "premiere_vue": "2026-12-22",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "agro": false,
    "lat": 43.6595,
    "lon": 3.4682,
@@ -46,7 +69,7 @@
     }
    ],
    "premiere_vue": "2026-12-02",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "agro": false,
    "lat": 43.6595,
    "lon": 3.4682,
@@ -69,7 +92,7 @@
     }
    ],
    "premiere_vue": "2026-12-23",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -92,7 +115,7 @@
     }
    ],
    "premiere_vue": "2026-12-23",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "agro": false,
    "lat": 43.6667,
    "lon": 4.201,
@@ -115,7 +138,7 @@
     }
    ],
    "premiere_vue": "2026-12-25",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "agro": true,
    "lat": 43.61,
    "lon": 3.8742,
@@ -161,7 +184,7 @@
     }
    ],
    "premiere_vue": "2026-12-24",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "agro": true,
    "lat": 43.8322,
    "lon": 4.3429,
@@ -207,7 +230,7 @@
     }
    ],
    "premiere_vue": "2026-12-09",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "agro": false,
    "lat": 43.7137,
    "lon": 4.1708,
@@ -230,7 +253,7 @@
     }
    ],
    "premiere_vue": "2026-12-24",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "agro": false,
    "lat": 43.3844,
    "lon": 3.6441,
@@ -253,7 +276,7 @@
     }
    ],
    "premiere_vue": "2026-12-23",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -276,7 +299,7 @@
     }
    ],
    "premiere_vue": "2026-12-22",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "agro": false,
    "lat": 43.7341,
    "lon": 4.2332,
@@ -299,7 +322,7 @@
     }
    ],
    "premiere_vue": "2026-12-03",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "agro": false,
    "lat": 43.6595,
    "lon": 3.4682,
@@ -322,7 +345,7 @@
     }
    ],
    "premiere_vue": "2026-12-21",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -345,7 +368,7 @@
     }
    ],
    "premiere_vue": "2026-11-25",
-   "derniere_vue": "2026-12-27",
+   "derniere_vue": "2026-12-29",
    "agro": false,
    "lat": 43.3844,
    "lon": 3.6441,
@@ -368,7 +391,7 @@
     }
    ],
    "premiere_vue": "2026-12-17",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "agro": false,
    "lat": 43.7341,
    "lon": 4.2332,
@@ -391,7 +414,7 @@
     }
    ],
    "premiere_vue": "2026-12-04",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -414,7 +437,7 @@
     }
    ],
    "premiere_vue": "2026-12-17",
-   "derniere_vue": "2026-12-26",
+   "derniere_vue": "2026-12-29",
    "agro": false,
    "lat": 43.3481,
    "lon": 3.2342,
@@ -460,7 +483,7 @@
     }
    ],
    "premiere_vue": "2026-12-16",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "agro": false,
    "lat": 43.3178,
    "lon": 3.2909,
@@ -483,7 +506,7 @@
     }
    ],
    "premiere_vue": "2026-12-16",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -575,7 +598,7 @@
     }
    ],
    "premiere_vue": "2026-12-02",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "agro": false,
    "lat": 43.6831,
    "lon": 3.8447,
@@ -598,7 +621,7 @@
     }
    ],
    "premiere_vue": "2026-12-14",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "agro": false,
    "lat": 43.7596,
    "lon": 4.2675,
@@ -644,7 +667,7 @@
     }
    ],
    "premiere_vue": "2026-12-12",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -667,7 +690,7 @@
     }
    ],
    "premiere_vue": "2026-12-11",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -690,7 +713,7 @@
     }
    ],
    "premiere_vue": "2026-12-11",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -713,7 +736,7 @@
     }
    ],
    "premiere_vue": "2026-12-08",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -782,7 +805,7 @@
     }
    ],
    "premiere_vue": "2026-12-14",
-   "derniere_vue": "2026-12-26",
+   "derniere_vue": "2026-12-29",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -851,34 +874,11 @@
     }
    ],
    "premiere_vue": "2026-12-09",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "agro": false,
    "lat": 43.8322,
    "lon": 4.3429,
    "commune": "Nîmes"
-  },
-  {
-   "id": "3cb512cb12d1",
-   "titre": "Ingénieur Qualité Fournisseur f/h",
-   "entreprise": "Zimmer Biomet",
-   "lieu": "Montpellier",
-   "contrat": "",
-   "salaire": "",
-   "date_pub": "2026-12-08",
-   "extrait": "",
-   "description": "Chez Zimmer Biomet, nous croyons qu’il faut repousser les limites de l’innovation et faire avancer notre mission. En tant que leader mondial de la technologie médicale depuis près de 100 ans, la mobilité d’un patient est améliorée par un produit ou une technologie Zimmer Biomet toutes les 8 secondes.\n\nEn tant que membre de l’équipe Zimmer Biomet, vous partagerez notre engagement à fournir mobilité et vie renouvelée aux personnes du monde entier. Pour soutenir notre équipe de talents, nous nous concentrons sur les opportunités de développement, les groupes de ressources d’employés (ERG) solides, un environnement de travail flexible, des récompenses totales compétitives spécifiques au site, des incitations au bien-être et une culture de reconnaissance et de récompenses de performance. Nous nous engageons à créer un environnement où chaque membre de l’équipe se sent inclus, respecté, responsabilisé et reconnu.\n\nCe à quoi vous attendre\n\nSous la responsabilité de la Responsable Adjointe Qualité Fournisseur, le Responsable Adjoint Qualité Fournisseur met en œuvre et coordonne les activités du service Qualité Fournisseurs afin de garantir la production de notre Robot chirurgical ROSA, dans le respect des normes et référentiels.\n\nComment vous créez un impact\n\nL'Ingénieur.e Qualité Fournisseur coordonne en étroite collaboration avec les autres membres de l’équipe et les autres services, les activités Qualité Fournisseurs dans le respect des référentiels NF EN ISO 13485, CFR 21 Part 820, Sors 98-282, directive 93/42/CEE (modifiée par la directive 2007/47/CE), la réglementation européenne 2017/745 ainsi qu’à tout référentiel retenu comme nécessaire au développement de l’entreprise.\n\nMissions\n\n• Participer à la sélection des fournisseurs\n• Procéder à l’évaluation et à la qualification des nouveaux fournisseurs\n• Mettre en place et maintenir à jour des cahiers des charges\n• S’assurer du respect des procédures et exigences qualité par nos fournisseurs\n• Maintenir la liste des fournisseurs approuvés à jour dans les systèmes ERP et ETQ\n• Analyser et résoudre les éventuels litiges auprès des fournisseurs\n• Initier les actions préventives et correctives nécessaires et s’assurer de leur implémentation et de leur efficacité\n• Assister les fournisseurs dans la mise en œuvre de ces actions correctives et préventives\n• Réaliser des audits à la fois technique et réglementaire\n• Réaliser les tâches associées au développement de nouveaux produits et à l’amélioration des process actuels (notamment FAL, SPPA, Diffusion des ECR / ECN)\n• Reporter son activité au cours de la « Supplier Review Board »\n• Mettre en place et monitorer les indicateurs clés (KPI) sur les processus de gestion des fournisseurs\n• Participer au Material Review Board (MRB) et gérer les non-conformités associées à la production et lorsqu’approprié associées aux activités de service pour lesquelles une investigation fournisseur est nécessaire. Pour les pièces associées, participer à la décision relative à la disposition et initier la demande de bordereau de livraison pour le retour des pièces lorsque nécessaire.\n• Assurer les réceptions et les expéditions dans le(s) magasin(s) ERP associé(s)\n• Traiter les Supplier Change Request / Notice\n\nCe qui vous démarquera\n\nVous possédez une formation d'ingénieur, une formation universitaire équivalente ou une expérience significative dans le domaine des dispositifs médicaux ou autres domaines à fortes contraintes réglementaires. Vous avez acquis si possible une expérience de 5 ans ou plus dans la mise en place et la gestion des fournisseurs dans l’industrie des dispositifs médicaux ou autre industrie pertinente comme l'aéronautique, le pharmaceutique.\n\nCompétences Et Qualité Requises\n\n• Expérience professionnelle de 3/ 5 ans dans une fonction opérationnelle Qualité / Contrôle dans l’industrie du dispositif médical ou autre environnement réglementé.\n• Connaissance des référentiels propres aux DM ISO 13485, DM 93/42, 21 CFR part 820, FDA\n• Pratique des techniques d’audit\n• Rigueur et autonomie attentif aux détails\n• Sens de la communication.\n• Diplomatie et sens du contact.\n• Anglais professionnel\n• Connaissances générales des principales technologies appliquées à nos produits (software, mécanique)\n• Connaissance approfondie des outils et méthodes de qualité\n• Avoir un certain sens critique, un sens de l’écoute, de bonnes capacités d’analyse et de fortes qualités de rigueur et de méthode.\n• Savoir imposer les procédures en vigueur applicables, et faire preuve d’un certain sens pédagogique\n• Etre capable de lire et d’interpréter des dessins industriels\n• Force de proposition\n• Capacité d’analyse et de résolution des problèmes\n• Expertise en moyen de contrôle associé à la fabrication de pièces mécanique\n\nDéplacements professionnels\n\nCe poste inclus des déplacements professionnels programmés au sein de l'Union Européènne dans le cadre de visites auprès de nos fournisseurs. Environ 1 fois par trimestre.\n\nEOE/M/F/Vet/Disability",
-   "liens": [
-    {
-     "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-qualit%C3%A9-fournisseur-f-h-at-zimmer-biomet-4497427269"
-    }
-   ],
-   "premiere_vue": "2026-12-08",
-   "derniere_vue": "2026-12-28",
-   "agro": false,
-   "lat": 43.61,
-   "lon": 3.8742,
-   "commune": "Montpellier"
   }
  ]
 }
