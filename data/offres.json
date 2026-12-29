@@ -1,11 +1,34 @@
 {
- "maj": "2026-12-29T18:16+00:00",
+ "maj": "2026-12-29T22:21+00:00",
  "centre": [
   43.5732,
   3.8329
  ],
  "rayon_km": 50,
  "offres": [
+  {
+   "id": "3cb512cb12d1",
+   "titre": "Ingénieur Qualité Fournisseur f/h",
+   "entreprise": "Zimmer Biomet",
+   "lieu": "Montpellier",
+   "contrat": "",
+   "salaire": "",
+   "date_pub": "2026-12-29",
+   "extrait": "",
+   "description": "Chez Zimmer Biomet, nous croyons qu’il faut repousser les limites de l’innovation et faire avancer notre mission. En tant que leader mondial de la technologie médicale depuis près de 100 ans, la mobilité d’un patient est améliorée par un produit ou une technologie Zimmer Biomet toutes les 8 secondes.\n\nEn tant que membre de l’équipe Zimmer Biomet, vous partagerez notre engagement à fournir mobilité et vie renouvelée aux personnes du monde entier. Pour soutenir notre équipe de talents, nous nous concentrons sur les opportunités de développement, les groupes de ressources d’employés (ERG) solides, un environnement de travail flexible, des récompenses totales compétitives spécifiques au site, des incitations au bien-être et une culture de reconnaissance et de récompenses de performance. Nous nous engageons à créer un environnement où chaque membre de l’équipe se sent inclus, respecté, responsabilisé et reconnu.\n\nCe à quoi vous attendre\n\nSous la responsabilité de la Responsable Adjointe Qualité Fournisseur, le Responsable Adjoint Qualité Fournisseur met en œuvre et coordonne les activités du service Qualité Fournisseurs afin de garantir la production de notre Robot chirurgical ROSA, dans le respect des normes et référentiels.\n\nComment vous créez un impact\n\nL'Ingénieur.e Qualité Fournisseur coordonne en étroite collaboration avec les autres membres de l’équipe et les autres services, les activités Qualité Fournisseurs dans le respect des référentiels NF EN ISO 13485, CFR 21 Part 820, Sors 98-282, directive 93/42/CEE (modifiée par la directive 2007/47/CE), la réglementation européenne 2017/745 ainsi qu’à tout référentiel retenu comme nécessaire au développement de l’entreprise.\n\nMissions\n\n• Participer à la sélection des fournisseurs\n• Procéder à l’évaluation et à la qualification des nouveaux fournisseurs\n• Mettre en place et maintenir à jour des cahiers des charges\n• S’assurer du respect des procédures et exigences qualité par nos fournisseurs\n• Maintenir la liste des fournisseurs approuvés à jour dans les systèmes ERP et ETQ\n• Analyser et résoudre les éventuels litiges auprès des fournisseurs\n• Initier les actions préventives et correctives nécessaires et s’assurer de leur implémentation et de leur efficacité\n• Assister les fournisseurs dans la mise en œuvre de ces actions correctives et préventives\n• Réaliser des audits à la fois technique et réglementaire\n• Réaliser les tâches associées au développement de nouveaux produits et à l’amélioration des process actuels (notamment FAL, SPPA, Diffusion des ECR / ECN)\n• Reporter son activité au cours de la « Supplier Review Board »\n• Mettre en place et monitorer les indicateurs clés (KPI) sur les processus de gestion des fournisseurs\n• Participer au Material Review Board (MRB) et gérer les non-conformités associées à la production et lorsqu’approprié associées aux activités de service pour lesquelles une investigation fournisseur est nécessaire. Pour les pièces associées, participer à la décision relative à la disposition et initier la demande de bordereau de livraison pour le retour des pièces lorsque nécessaire.\n• Assurer les réceptions et les expéditions dans le(s) magasin(s) ERP associé(s)\n• Traiter les Supplier Change Request / Notice\n\nCe qui vous démarquera\n\nVous possédez une formation d'ingénieur, une formation universitaire équivalente ou une expérience significative dans le domaine des dispositifs médicaux ou autres domaines à fortes contraintes réglementaires. Vous avez acquis si possible une expérience de 5 ans ou plus dans la mise en place et la gestion des fournisseurs dans l’industrie des dispositifs médicaux ou autre industrie pertinente comme l'aéronautique, le pharmaceutique.\n\nCompétences Et Qualité Requises\n\n• Expérience professionnelle de 3/ 5 ans dans une fonction opérationnelle Qualité / Contrôle dans l’industrie du dispositif médical ou autre environnement réglementé.\n• Connaissance des référentiels propres aux DM ISO 13485, DM 93/42, 21 CFR part 820, FDA\n• Pratique des techniques d’audit\n• Rigueur et autonomie attentif aux détails\n• Sens de la communication.\n• Diplomatie et sens du contact.\n• Anglais professionnel\n• Connaissances générales des principales technologies appliquées à nos produits (software, mécanique)\n• Connaissance approfondie des outils et méthodes de qualité\n• Avoir un certain sens critique, un sens de l’écoute, de bonnes capacités d’analyse et de fortes qualités de rigueur et de méthode.\n• Savoir imposer les procédures en vigueur applicables, et faire preuve d’un certain sens pédagogique\n• Etre capable de lire et d’interpréter des dessins industriels\n• Force de proposition\n• Capacité d’analyse et de résolution des problèmes\n• Expertise en moyen de contrôle associé à la fabrication de pièces mécanique\n\nDéplacements professionnels\n\nCe poste inclus des déplacements professionnels programmés au sein de l'Union Européènne dans le cadre de visites auprès de nos fournisseurs. Environ 1 fois par trimestre.\n\nEOE/M/F/Vet/Disability",
+   "liens": [
+    {
+     "source": "LinkedIn",
+     "url": "https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-qualit%C3%A9-fournisseur-f-h-at-zimmer-biomet-4497427269"
+    }
+   ],
+   "premiere_vue": "2026-12-29",
+   "derniere_vue": "2026-12-29",
+   "agro": false,
+   "lat": 43.61,
+   "lon": 3.8742,
+   "commune": "Montpellier"
+  },
   {
    "id": "c79443a8036d",
    "titre": "ASSISTANT(E) CONTRÔLEUR QUALITÉ INDUSTRIEL (H/F)",
@@ -28,29 +51,6 @@
    "lat": 43.5732,
    "lon": 3.8329,
    "commune": "Saint-Jean-de-Védas"
-  },
-  {
-   "id": "e603b88cc1d1",
-   "titre": "Technicien.ne de laboratoire (H/F)",
-   "entreprise": "AdVini",
-   "lieu": "Saint-Félix-de-Lodez",
-   "contrat": "",
-   "salaire": "",
-   "date_pub": "2026-12-28",
-   "extrait": "",
-   "description": "À propos de nous\n\nMaison Jeanjean (92M€ de CA et 150 collaborateurs), filiale historique d’AdVini (270M€, 950 pers.), est une société ancrée dans le Languedoc depuis 6 générations portant des valeurs fortes : passion, convivialité, qualité, esprit famille, esprit pionnier. Maison Jeanjean commercialise une large gamme de vins des différentes appellations de la région, issus à la fois du négoce et des domaines & châteaux, grâce à des liens durables avec de nombreuses caves partenaires. Elle est reconnue pour son expertise et son savoir-faire par ses clients dont l’éventail est vaste : CHR, grossistes, grande distribution, hard-discount, tant en France qu’à l’Export.\n\nPlus d’informations sur www.advini.com\n\nMission\n\nRattaché(e) au Directeur des Vins, vous jouez un rôle essentiel dans le contrôle de la qualité de nos vins et la fiabilité des résultats analytiques. Vous travaillez en étroite collaboration avec les services Qualité, Achats Vins, Chais et Conditionnement.\n\nÀ ce titre, vos principales missions sont les suivantes :\n\nRéaliser Les Analyses En Laboratoire\n\n• Réceptionner et répartir les échantillons prélevés aux différentes étapes du processus de production ;\n• Réaliser les analyses conformément aux plans de contrôle et aux modes opératoires en vigueur, dans le respect des délais impartis ;\n• Préparer les produits et réactifs nécessaires aux analyses ;\n• Saisir, éditer et vérifier la cohérence des résultats analytiques ;\n• Assurer la gestion et la mise à jour de l’échantillothèque.\n\nGarantir la fiabilité des analyses et le bon fonctionnement des équipements :\n\n• Assurer le suivi métrologique, la calibration et l’étalonnage des équipements du laboratoire et des infralyseurs de production ;\n• Contrôler la conformité et les durées de validité des produits, réactifs et solutions utilisés ;\n• Réaliser des analyses complémentaires en cas de résultats incohérents ;\n• Assurer l’entretien de premier niveau des équipements et coordonner les interventions des prestataires ;\n• Gérer les stocks de verrerie et de petit matériel de laboratoire.\n\nParticiper au contrôle qualité et à la sécurité alimentaire :\n\n• Assurer le contrôle qualité des produits finis au sein des ateliers de production ;\n• Participer à l’analyse des non-conformités et des réclamations ainsi qu’au suivi des actions correctives et préventives ;\n• Surveiller et maîtriser les points critiques liés à la sécurité alimentaire (HACCP) ;\n• Assurer les suivis qualité internes et externes ;\n• Veiller au respect des consignes d’hygiène, de sécurité et d’environnement.\n\nAssurer la communication et la traçabilité des résultats :\n\n• Communiquer les résultats analytiques aux différents services concernés ;\n• Alerter votre responsable en cas d’anomalie ou de dysfonctionnement ;\n• Garantir la traçabilité et l’archivage des analyses réalisées.\n\nContribuer Au Bon Fonctionnement Du Service\n\n• Veiller à la propreté, au rangement et à la sécurité du laboratoire ;\n• Participer à la prévention des risques d’intrusion et des actes de malveillance ;\n• Être force de proposition dans une démarche d’amélioration continue de la qualité, de l’hygiène et de la sécurité ;\n• Organiser la mise à disposition des échantillons auprès des différents services ;\n• Assurer le lien entre le laboratoire et le service administratif des Achats Vins, auquel vous consacrez environ 20 % de votre temps de travail en soutien opérationnel.\n\nProfil\n\nTitulaire d’une formation de niveau Bac+2 de type BTS dans le domaine des analyses de laboratoire, de la chimie ou équivalent, vous souhaitez mettre en pratique vos connaissances et développer vos compétences dans le secteur vitivinicole.\n\nUne première expérience en laboratoire, acquise dans le cadre d’un stage, d’une alternance ou d’un premier emploi, serait appréciée. Les profils juniors sont les bienvenus !\n\nIdéalement, vous disposez de connaissances dans le domaine du vin et des analyses œnologiques.\n\nPour Réussir Dans Vos Missions\n\n• Vous maîtrisez les techniques d’analyse en laboratoire ainsi que les bonnes pratiques de manipulation ;\n• Vous êtes rigoureux(se), méthodique et organisé(e) ;\n• Vous êtes reconnu(e) pour votre fiabilité et votre sens du détail ;\n• Vous êtes à l’aise avec les outils informatiques ;\n• Vous appréciez le travail en équipe et les échanges avec différents interlocuteurs ;\n• Vous faites preuve de polyvalence, de curiosité et d’une réelle envie d’apprendre ;\n• Vous êtes sensibilisé(e) aux règles d’hygiène, de qualité et de sécurité alimentaire.\n\nVous souhaitez évoluer dans un environnement alliant technicité, qualité et univers du vin ? Rejoignez-nous !\n\nRéférence de l'offre : 056abzjn5t",
-   "liens": [
-    {
-     "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/technicien-ne-de-laboratoire-h-f-at-advini-4504811841"
-    }
-   ],
-   "premiere_vue": "2026-12-02",
-   "derniere_vue": "2026-12-29",
-   "agro": false,
-   "lat": 43.6595,
-   "lon": 3.4682,
-   "commune": "Saint-Félix-de-Lodez"
   },
   {
    "id": "d20a8dd59f91",
@@ -76,27 +76,27 @@
    "commune": "Saint-Félix-de-Lodez"
   },
   {
-   "id": "c0f95b20fd89",
-   "titre": "Hygiene Specialist H/F/X",
-   "entreprise": "Mars",
-   "lieu": "Aimargues",
+   "id": "e603b88cc1d1",
+   "titre": "Technicien.ne de laboratoire (H/F)",
+   "entreprise": "AdVini",
+   "lieu": "Saint-Félix-de-Lodez",
    "contrat": "",
    "salaire": "",
-   "date_pub": "2026-12-26",
+   "date_pub": "2026-12-28",
    "extrait": "",
-   "description": "Job Description:\n\nSegment : Royal Canin\n\nContrat : CDI/Permanent\n\nLocalisation : Aimargues, proche de Montpellier\n\nLa mission de l'Ingénieur Hygiène est de garantir la qualité sanitaire de nos produits et de protéger nos clients et consommateurs des risques microbiologiques.\n\nLe coordinateur hygiène est responsable du suivi et de la coordination de l’ensemble des actions correctives et préventives nécessaires pour atteindre et maintenir un statut hygiène et microbiologique du site optimal.\n\nQu'est-ce que l'on recherche ?\n\n• Master en ingénierie ou agroalimentaire ou similaire (Bac +5)\n• Maîtrise du français/anglais\n• Expérience en gestion de projet, Management du changement, Système qualité\n\nQuelles seront vos principales missions ?\n\n• Responsable du suivi du statut microbiologique du site (Environnement / Equipements).\n• S’assure de la conformité des programmes internes de sécurité alimentaire par rapport aux exigences demandées par les standards Qualité Mars, par les certifications externes telles que FSSC 22000 et par la réglementation européenne. Une présence terrain forte lors des activités de sanitation est essentielle pour assurer cette conformité.\n• Responsable, en cas d’incidents ou non-conformités en lien avec le statut microbiologique du site, de collecter les données, d’analyser les écarts, de diagnostiquer les causes à l’aide d’une méthode de résolution de problème, d’élaborer un plan d’actions correctives / préventives avec les interlocuteurs concernés et de mesurer son efficacité.\n• Réalise l’étude et l’identification d’écarts par rapport aux standards Qualité Mars en vigueur, propose des actions correctives à mettre en œuvre afin de résoudre les écarts et coordonne la mise en place des actions correctives avec les interlocuteurs concernés.\n• Réalise des audits afin de contrôler le respect des standards et des normes Qualité en vigueur sur les lignes de production et lors de modification ou d’installation de nouvel équipement.\n• Rédige et met à jour les procédures de sécurité alimentaire et documents relatifs aux normes qualité, en lien avec le statut microbiologique du site.\n• Est le point de contact principal avec le laboratoire d’analyses microbiologiques et vérifie la conformité des résultats obtenus.\n• Est le représentant du site au niveau européen Royal Canin.\n\nQuels sont les avantages chez Mars ?\n\n• Tu travailleras dans un environnement multiculturel (plus de 40 nationalités) et où ton chien sera le bienvenu et accueilli par plus de 100 autres chiens d’Associés!\n• Tu travailleras au sein d’un campus unique, aux portes de la Camargue, qui regroupe plus de 800 Associés travaillant pour: le siège international, la filiale française, deux laboratoires, un chenil et une chatterie avec plus de 200 chats & chiens, et enfin la plus importante usine du groupe Royal Canin\n• Des conditions de travail uniques et idéales pour devenir le leader de la santé par la nutrition animale !\n• Tu évolueras au cœur d’une usine de production innovante qui te proposera de te challenger au quotidien\n\nLes engagements RSE de Royal Canin, pour construire un monde meilleur pour demain :\n\n• Depuis 2015, aucun gaspillage à la décharge n'est effectué par les usines Royal Canin\n• Tous les produits Royal Canin manufacturés en Europe sont certifiés ISO 14001 du design à l’entrée des usines\n• Depuis 2017, Royal Canin soutient le programme K-DOG de l’institut Curie, qui forme les chiens à la détection des cancers du sein via l’olfaction.",
+   "description": "À propos de nous\n\nMaison Jeanjean (92M€ de CA et 150 collaborateurs), filiale historique d’AdVini (270M€, 950 pers.), est une société ancrée dans le Languedoc depuis 6 générations portant des valeurs fortes : passion, convivialité, qualité, esprit famille, esprit pionnier. Maison Jeanjean commercialise une large gamme de vins des différentes appellations de la région, issus à la fois du négoce et des domaines & châteaux, grâce à des liens durables avec de nombreuses caves partenaires. Elle est reconnue pour son expertise et son savoir-faire par ses clients dont l’éventail est vaste : CHR, grossistes, grande distribution, hard-discount, tant en France qu’à l’Export.\n\nPlus d’informations sur www.advini.com\n\nMission\n\nRattaché(e) au Directeur des Vins, vous jouez un rôle essentiel dans le contrôle de la qualité de nos vins et la fiabilité des résultats analytiques. Vous travaillez en étroite collaboration avec les services Qualité, Achats Vins, Chais et Conditionnement.\n\nÀ ce titre, vos principales missions sont les suivantes :\n\nRéaliser Les Analyses En Laboratoire\n\n• Réceptionner et répartir les échantillons prélevés aux différentes étapes du processus de production ;\n• Réaliser les analyses conformément aux plans de contrôle et aux modes opératoires en vigueur, dans le respect des délais impartis ;\n• Préparer les produits et réactifs nécessaires aux analyses ;\n• Saisir, éditer et vérifier la cohérence des résultats analytiques ;\n• Assurer la gestion et la mise à jour de l’échantillothèque.\n\nGarantir la fiabilité des analyses et le bon fonctionnement des équipements :\n\n• Assurer le suivi métrologique, la calibration et l’étalonnage des équipements du laboratoire et des infralyseurs de production ;\n• Contrôler la conformité et les durées de validité des produits, réactifs et solutions utilisés ;\n• Réaliser des analyses complémentaires en cas de résultats incohérents ;\n• Assurer l’entretien de premier niveau des équipements et coordonner les interventions des prestataires ;\n• Gérer les stocks de verrerie et de petit matériel de laboratoire.\n\nParticiper au contrôle qualité et à la sécurité alimentaire :\n\n• Assurer le contrôle qualité des produits finis au sein des ateliers de production ;\n• Participer à l’analyse des non-conformités et des réclamations ainsi qu’au suivi des actions correctives et préventives ;\n• Surveiller et maîtriser les points critiques liés à la sécurité alimentaire (HACCP) ;\n• Assurer les suivis qualité internes et externes ;\n• Veiller au respect des consignes d’hygiène, de sécurité et d’environnement.\n\nAssurer la communication et la traçabilité des résultats :\n\n• Communiquer les résultats analytiques aux différents services concernés ;\n• Alerter votre responsable en cas d’anomalie ou de dysfonctionnement ;\n• Garantir la traçabilité et l’archivage des analyses réalisées.\n\nContribuer Au Bon Fonctionnement Du Service\n\n• Veiller à la propreté, au rangement et à la sécurité du laboratoire ;\n• Participer à la prévention des risques d’intrusion et des actes de malveillance ;\n• Être force de proposition dans une démarche d’amélioration continue de la qualité, de l’hygiène et de la sécurité ;\n• Organiser la mise à disposition des échantillons auprès des différents services ;\n• Assurer le lien entre le laboratoire et le service administratif des Achats Vins, auquel vous consacrez environ 20 % de votre temps de travail en soutien opérationnel.\n\nProfil\n\nTitulaire d’une formation de niveau Bac+2 de type BTS dans le domaine des analyses de laboratoire, de la chimie ou équivalent, vous souhaitez mettre en pratique vos connaissances et développer vos compétences dans le secteur vitivinicole.\n\nUne première expérience en laboratoire, acquise dans le cadre d’un stage, d’une alternance ou d’un premier emploi, serait appréciée. Les profils juniors sont les bienvenus !\n\nIdéalement, vous disposez de connaissances dans le domaine du vin et des analyses œnologiques.\n\nPour Réussir Dans Vos Missions\n\n• Vous maîtrisez les techniques d’analyse en laboratoire ainsi que les bonnes pratiques de manipulation ;\n• Vous êtes rigoureux(se), méthodique et organisé(e) ;\n• Vous êtes reconnu(e) pour votre fiabilité et votre sens du détail ;\n• Vous êtes à l’aise avec les outils informatiques ;\n• Vous appréciez le travail en équipe et les échanges avec différents interlocuteurs ;\n• Vous faites preuve de polyvalence, de curiosité et d’une réelle envie d’apprendre ;\n• Vous êtes sensibilisé(e) aux règles d’hygiène, de qualité et de sécurité alimentaire.\n\nVous souhaitez évoluer dans un environnement alliant technicité, qualité et univers du vin ? Rejoignez-nous !\n\nRéférence de l'offre : 056abzjn5t",
    "liens": [
     {
      "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/hygiene-specialist-h-f-x-at-mars-4490702640"
+     "url": "https://fr.linkedin.com/jobs/view/technicien-ne-de-laboratoire-h-f-at-advini-4504811841"
     }
    ],
-   "premiere_vue": "2026-12-23",
+   "premiere_vue": "2026-12-02",
    "derniere_vue": "2026-12-29",
    "agro": false,
-   "lat": 43.6667,
-   "lon": 4.201,
-   "commune": "Aimargues"
+   "lat": 43.6595,
+   "lon": 3.4682,
+   "commune": "Saint-Félix-de-Lodez"
   },
   {
    "id": "de7dc3ed8c03",
@@ -120,6 +120,29 @@
    "lat": 43.61,
    "lon": 3.8742,
    "commune": "Montpellier"
+  },
+  {
+   "id": "c0f95b20fd89",
+   "titre": "Hygiene Specialist H/F/X",
+   "entreprise": "Mars",
+   "lieu": "Aimargues",
+   "contrat": "",
+   "salaire": "",
+   "date_pub": "2026-12-26",
+   "extrait": "",
+   "description": "Job Description:\n\nSegment : Royal Canin\n\nContrat : CDI/Permanent\n\nLocalisation : Aimargues, proche de Montpellier\n\nLa mission de l'Ingénieur Hygiène est de garantir la qualité sanitaire de nos produits et de protéger nos clients et consommateurs des risques microbiologiques.\n\nLe coordinateur hygiène est responsable du suivi et de la coordination de l’ensemble des actions correctives et préventives nécessaires pour atteindre et maintenir un statut hygiène et microbiologique du site optimal.\n\nQu'est-ce que l'on recherche ?\n\n• Master en ingénierie ou agroalimentaire ou similaire (Bac +5)\n• Maîtrise du français/anglais\n• Expérience en gestion de projet, Management du changement, Système qualité\n\nQuelles seront vos principales missions ?\n\n• Responsable du suivi du statut microbiologique du site (Environnement / Equipements).\n• S’assure de la conformité des programmes internes de sécurité alimentaire par rapport aux exigences demandées par les standards Qualité Mars, par les certifications externes telles que FSSC 22000 et par la réglementation européenne. Une présence terrain forte lors des activités de sanitation est essentielle pour assurer cette conformité.\n• Responsable, en cas d’incidents ou non-conformités en lien avec le statut microbiologique du site, de collecter les données, d’analyser les écarts, de diagnostiquer les causes à l’aide d’une méthode de résolution de problème, d’élaborer un plan d’actions correctives / préventives avec les interlocuteurs concernés et de mesurer son efficacité.\n• Réalise l’étude et l’identification d’écarts par rapport aux standards Qualité Mars en vigueur, propose des actions correctives à mettre en œuvre afin de résoudre les écarts et coordonne la mise en place des actions correctives avec les interlocuteurs concernés.\n• Réalise des audits afin de contrôler le respect des standards et des normes Qualité en vigueur sur les lignes de production et lors de modification ou d’installation de nouvel équipement.\n• Rédige et met à jour les procédures de sécurité alimentaire et documents relatifs aux normes qualité, en lien avec le statut microbiologique du site.\n• Est le point de contact principal avec le laboratoire d’analyses microbiologiques et vérifie la conformité des résultats obtenus.\n• Est le représentant du site au niveau européen Royal Canin.\n\nQuels sont les avantages chez Mars ?\n\n• Tu travailleras dans un environnement multiculturel (plus de 40 nationalités) et où ton chien sera le bienvenu et accueilli par plus de 100 autres chiens d’Associés!\n• Tu travailleras au sein d’un campus unique, aux portes de la Camargue, qui regroupe plus de 800 Associés travaillant pour: le siège international, la filiale française, deux laboratoires, un chenil et une chatterie avec plus de 200 chats & chiens, et enfin la plus importante usine du groupe Royal Canin\n• Des conditions de travail uniques et idéales pour devenir le leader de la santé par la nutrition animale !\n• Tu évolueras au cœur d’une usine de production innovante qui te proposera de te challenger au quotidien\n\nLes engagements RSE de Royal Canin, pour construire un monde meilleur pour demain :\n\n• Depuis 2015, aucun gaspillage à la décharge n'est effectué par les usines Royal Canin\n• Tous les produits Royal Canin manufacturés en Europe sont certifiés ISO 14001 du design à l’entrée des usines\n• Depuis 2017, Royal Canin soutient le programme K-DOG de l’institut Curie, qui forme les chiens à la détection des cancers du sein via l’olfaction.",
+   "liens": [
+    {
+     "source": "LinkedIn",
+     "url": "https://fr.linkedin.com/jobs/view/hygiene-specialist-h-f-x-at-mars-4490702640"
+    }
+   ],
+   "premiere_vue": "2026-12-23",
+   "derniere_vue": "2026-12-29",
+   "agro": false,
+   "lat": 43.6667,
+   "lon": 4.201,
+   "commune": "Aimargues"
   },
   {
    "id": "debfbb5b43c0",
@@ -214,6 +237,29 @@
    "commune": "Montpellier"
   },
   {
+   "id": "c71d50e94de4",
+   "titre": "Responsable QHSE en secteur industriel (F/H)",
+   "entreprise": "DMS Imaging | DMS Group",
+   "lieu": "Gallargues-le-Montueux",
+   "contrat": "",
+   "salaire": "",
+   "date_pub": "2026-12-23",
+   "extrait": "",
+   "description": "Le rôle\nAPELEM / DMS Group recrute un(e) Responsable QHSE , rattaché(e) directement au Directeur des Opérations .\nUn poste clé au cœur des opérations , avec une forte proximité terrain et un impact direct sur la performance , dans un environnement industriel exigeant et engagé dans une démarche de progrès durable.\nVotre rôle\nLe Responsable QHSE définit, pilote et fait évoluer la politique et le système de management QHSE afin de garantir la conformité des produits, des processus et des activités de l'entreprise aux exigences applicables et de contribuer durablement à sa performance.\nIl assure le management et développe le pôle QHSE, structure les démarches de maîtrise des risques et d'amélioration continue et accompagne les métiers dans le développement de processus robustes et performants.\nIl conseille et alerte la Direction sur les enjeux, risques et opportunités QHSE et représente l'entreprise auprès des organismes et autorités relevant de son domaine.\nVos missions :\nPilotage du système QHSE\n• Définir et déployer les orientations QHSE en cohérence avec les objectifs de l'entreprise\n\n• Garantir la conformité et l'efficacité du système de management\n\n• Piloter les certifications, audits et inspections\n\n• Organiser l'évaluation de la performance QHSE et proposer les évolutions nécessaires\n\nMaîtrise des risques et conformité\n• Garantir l'identification et la maîtrise des risques QHSE\n\n• Assurer la veille et la prise en compte des exigences applicables\n\n• Arbitrer les situations présentant des enjeux significatifs de conformité ou de sécurité\n\n• Exercer un rôle d'alerte auprès de la Direction\n\nPerformance et amélioration continue\n• Exploiter les données, événements et retours d'expérience pour définir les priorités d'amélioration\n\n• Piloter les démarches d'amélioration à enjeux significatifs\n\n• Promouvoir la résolution structurée des problèmes et la maîtrise des causes racines\n\n• Évaluer l'efficacité des dispositifs QHSE\n\nManagement du pôle QHSE\n• Organiser et piloter l'activité du pôle\n\n• Définir les priorités et répartir les responsabilités\n\n• Manager les collaborateurs et développer leurs compétences et leur autonomie\n\n• Assurer la cohérence et la complémentarité des différents domaines du pôle\n\nAccompagnement et représentation\n• Conseiller la Direction et les responsables opérationnels\n\n• Accompagner les pilotes de processus dans la maîtrise de leurs enjeux QHSE\n\n• Représenter l'entreprise auprès des organismes, autorités et parties prenantes relevant de son domaine\n\n• Développer une culture QHSE partagée dans l'entreprise\n\nExpérience :\nVous justifiez de 5 ans d’expérience minimum sur un poste similaire dans l’industrie médicale, pharmaceutique ou technologique, avec une expertise avérée en management de la qualité et en conformité réglementaire.\nFormation :\nVous bénéficiez d'une formation Bac +5 ou équivalent en sciences de l’ingénieur ou QHSE.\nQualification :\nCompétences techniques\n• Connaissances approfondies des normes de Management de la Qualité et de l’Environnement : ISO 13485, ISO 9001, 21 CFR 820 (USA) et du règlement européen 2017/745\n\n• Connaissances générales des référentiels qualité : audit (ISO 19011), gestion des risques (ISO 14971), ISO 14001 et 45001…\n\n• Solide culture QHSE\n\n• Maîtrise des outils et méthodes de résolution de problèmes et d’amélioration continue.\n\n• Bonne compréhension des processus industriels et opérationnels.\n\n• Connaissances générales du fonctionnement des dispositifs à rayon X\n\n• Maîtrise de l'anglais professionnel.\n\n• Bonnes connaissances de l'ERP\n\n• Compétences managériales confirmées\n\nCompétences comportementales\n• Forte orientation terrain et résultats.\n\n• Capacité d’écoute d’analyse et de synthèse.\n\n• Leadership d’influence et posture de partenaire des opérationnels.\n\n• Esprit critique, pragmatisme et pédagogie.\n\n• Capacité à fédérer durablement autour de l’amélioration continue.\n\nDéroulement des entretiens\n• Etude de votre CV - la Lettre de motivation est facultative\n\n• Entretien téléphonique (ou via teams) pour en savoir plus sur vous et en dire plus sur nous\n\n• Entretien avec le Directeur des Opérations et membres de l’équipe, visite du site\n\n• Entretien pour rencontrer la DRH",
+   "liens": [
+    {
+     "source": "LinkedIn",
+     "url": "https://fr.linkedin.com/jobs/view/responsable-qhse-en-secteur-industriel-f-h-at-dms-imaging-dms-group-4504926328"
+    }
+   ],
+   "premiere_vue": "2026-12-09",
+   "derniere_vue": "2026-12-29",
+   "agro": false,
+   "lat": 43.7137,
+   "lon": 4.1708,
+   "commune": "Gallargues-le-Montueux"
+  },
+  {
    "id": "ba7fad5ac76b",
    "titre": "Magasinier/Contrôleur qualité F/H",
    "entreprise": "GROUPE PRIMEVER",
@@ -260,27 +306,27 @@
    "commune": "Montpellier"
   },
   {
-   "id": "c71d50e94de4",
-   "titre": "Responsable QHSE en secteur industriel (F/H)",
-   "entreprise": "DMS Imaging | DMS Group",
-   "lieu": "Gallargues-le-Montueux",
+   "id": "e4025149e417",
+   "titre": "Auditeur(rice) Qualité - CDD",
+   "entreprise": "Eurofins ADME BIOANALYSES",
+   "lieu": "Vergèze",
    "contrat": "",
    "salaire": "",
-   "date_pub": "2026-12-23",
+   "date_pub": "2026-12-22",
    "extrait": "",
-   "description": "Le rôle\nAPELEM / DMS Group recrute un(e) Responsable QHSE , rattaché(e) directement au Directeur des Opérations .\nUn poste clé au cœur des opérations , avec une forte proximité terrain et un impact direct sur la performance , dans un environnement industriel exigeant et engagé dans une démarche de progrès durable.\nVotre rôle\nLe Responsable QHSE définit, pilote et fait évoluer la politique et le système de management QHSE afin de garantir la conformité des produits, des processus et des activités de l'entreprise aux exigences applicables et de contribuer durablement à sa performance.\nIl assure le management et développe le pôle QHSE, structure les démarches de maîtrise des risques et d'amélioration continue et accompagne les métiers dans le développement de processus robustes et performants.\nIl conseille et alerte la Direction sur les enjeux, risques et opportunités QHSE et représente l'entreprise auprès des organismes et autorités relevant de son domaine.\nVos missions :\nPilotage du système QHSE\n• Définir et déployer les orientations QHSE en cohérence avec les objectifs de l'entreprise\n\n• Garantir la conformité et l'efficacité du système de management\n\n• Piloter les certifications, audits et inspections\n\n• Organiser l'évaluation de la performance QHSE et proposer les évolutions nécessaires\n\nMaîtrise des risques et conformité\n• Garantir l'identification et la maîtrise des risques QHSE\n\n• Assurer la veille et la prise en compte des exigences applicables\n\n• Arbitrer les situations présentant des enjeux significatifs de conformité ou de sécurité\n\n• Exercer un rôle d'alerte auprès de la Direction\n\nPerformance et amélioration continue\n• Exploiter les données, événements et retours d'expérience pour définir les priorités d'amélioration\n\n• Piloter les démarches d'amélioration à enjeux significatifs\n\n• Promouvoir la résolution structurée des problèmes et la maîtrise des causes racines\n\n• Évaluer l'efficacité des dispositifs QHSE\n\nManagement du pôle QHSE\n• Organiser et piloter l'activité du pôle\n\n• Définir les priorités et répartir les responsabilités\n\n• Manager les collaborateurs et développer leurs compétences et leur autonomie\n\n• Assurer la cohérence et la complémentarité des différents domaines du pôle\n\nAccompagnement et représentation\n• Conseiller la Direction et les responsables opérationnels\n\n• Accompagner les pilotes de processus dans la maîtrise de leurs enjeux QHSE\n\n• Représenter l'entreprise auprès des organismes, autorités et parties prenantes relevant de son domaine\n\n• Développer une culture QHSE partagée dans l'entreprise\n\nExpérience :\nVous justifiez de 5 ans d’expérience minimum sur un poste similaire dans l’industrie médicale, pharmaceutique ou technologique, avec une expertise avérée en management de la qualité et en conformité réglementaire.\nFormation :\nVous bénéficiez d'une formation Bac +5 ou équivalent en sciences de l’ingénieur ou QHSE.\nQualification :\nCompétences techniques\n• Connaissances approfondies des normes de Management de la Qualité et de l’Environnement : ISO 13485, ISO 9001, 21 CFR 820 (USA) et du règlement européen 2017/745\n\n• Connaissances générales des référentiels qualité : audit (ISO 19011), gestion des risques (ISO 14971), ISO 14001 et 45001…\n\n• Solide culture QHSE\n\n• Maîtrise des outils et méthodes de résolution de problèmes et d’amélioration continue.\n\n• Bonne compréhension des processus industriels et opérationnels.\n\n• Connaissances générales du fonctionnement des dispositifs à rayon X\n\n• Maîtrise de l'anglais professionnel.\n\n• Bonnes connaissances de l'ERP\n\n• Compétences managériales confirmées\n\nCompétences comportementales\n• Forte orientation terrain et résultats.\n\n• Capacité d’écoute d’analyse et de synthèse.\n\n• Leadership d’influence et posture de partenaire des opérationnels.\n\n• Esprit critique, pragmatisme et pédagogie.\n\n• Capacité à fédérer durablement autour de l’amélioration continue.\n\nDéroulement des entretiens\n• Etude de votre CV - la Lettre de motivation est facultative\n\n• Entretien téléphonique (ou via teams) pour en savoir plus sur vous et en dire plus sur nous\n\n• Entretien avec le Directeur des Opérations et membres de l’équipe, visite du site\n\n• Entretien pour rencontrer la DRH",
+   "description": "Dans le cadre d'un contrat à durée déterminée (CDD), nous recherchons un(e) Auditeur(trice) Qualité pour rejoindre notre équipe.\nVous êtes rattaché(e) à la Responsable Assurance Qualité sur le plan hiérarchique.\n\nMissions\nDans le cadre de vos missions,\n• vous assistez la Responsable Assurance Qualité dans l’application des principes des Bonnes Pratiques de Laboratoire et référentiels réglementaires internationaux ; européens et français dans le domaine de la pharmacie, la cosmétique et les médicaments vétérinaires.\n• vous réalisez les audits des dossiers d’études, des procédés et d’installation.\n• vous sensibilisez le personnel à l’assurance qualité.\n• vous participez activement au maintien et à l’amélioration du système de management de la qualité.\n• vous informez régulièrement le Responsable Assurance Qualité de l’avancement de votre travail et de toute déviation constatée.\n• vous proposez la création ou la modification des modes opératoires normalisés (procédures opératoires) en concertation avec le responsable Assurance Qualité.\n\nVotre parcours\nVous justifiez d’une expérience réussie dans une fonction similaire dans le domaine de la bioanalyse et des BPL.\n\nVotre formation\n• Vous avez une formation scientifique (bac+2 minimum) en immunochimie ou en chimie analytique avec une forte appétence pour le domaine de la Qualité\n• La maîtrise de l’anglais parlé et écrit et du Pack Office est indispensable.\n\nVos aptitudes et qualités personnelles\n• Vous êtes rigoureux(se) et avez le sens de l’éthique pour travailler dans un cadre réglementaire (BPL),\n• Vous avez une aisance relationnelle pour interagir avec différents interlocuteurs et aimez le travail en équipe,\n• Autonome, vous savez gérer votre temps pour déterminer les priorités des activités qui vous sont confiées,\n• Vous disposez d’un niveau d’énergie élevé et d’une capacité à travailler sous pression pour faire face aux situations changeantes.\n• Vous disposez d’une capacité à travailler sous pression pour faire face aux situations changeantes.\n\nContact\nSi vous êtes intéressé(e), merci d’adresser votre dossier candidature à : Catherine MAURY (catherine.maury@ba.eurofinseu.com)",
    "liens": [
     {
      "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/responsable-qhse-en-secteur-industriel-f-h-at-dms-imaging-dms-group-4504926328"
+     "url": "https://fr.linkedin.com/jobs/view/auditeur-rice-qualit%C3%A9-cdd-at-eurofins-adme-bioanalyses-4505168737"
     }
    ],
-   "premiere_vue": "2026-12-09",
+   "premiere_vue": "2026-12-22",
    "derniere_vue": "2026-12-29",
    "agro": false,
-   "lat": 43.7137,
-   "lon": 4.1708,
-   "commune": "Gallargues-le-Montueux"
+   "lat": 43.7341,
+   "lon": 4.2332,
+   "commune": "Vergèze"
   },
   {
    "id": "1294806d97b8",
@@ -304,29 +350,6 @@
    "lat": 43.6595,
    "lon": 3.4682,
    "commune": "Saint-Félix-de-Lodez"
-  },
-  {
-   "id": "e4025149e417",
-   "titre": "Auditeur(rice) Qualité - CDD",
-   "entreprise": "Eurofins ADME BIOANALYSES",
-   "lieu": "Vergèze",
-   "contrat": "",
-   "salaire": "",
-   "date_pub": "2026-12-22",
-   "extrait": "",
-   "description": "Dans le cadre d'un contrat à durée déterminée (CDD), nous recherchons un(e) Auditeur(trice) Qualité pour rejoindre notre équipe.\nVous êtes rattaché(e) à la Responsable Assurance Qualité sur le plan hiérarchique.\n\nMissions\nDans le cadre de vos missions,\n• vous assistez la Responsable Assurance Qualité dans l’application des principes des Bonnes Pratiques de Laboratoire et référentiels réglementaires internationaux ; européens et français dans le domaine de la pharmacie, la cosmétique et les médicaments vétérinaires.\n• vous réalisez les audits des dossiers d’études, des procédés et d’installation.\n• vous sensibilisez le personnel à l’assurance qualité.\n• vous participez activement au maintien et à l’amélioration du système de management de la qualité.\n• vous informez régulièrement le Responsable Assurance Qualité de l’avancement de votre travail et de toute déviation constatée.\n• vous proposez la création ou la modification des modes opératoires normalisés (procédures opératoires) en concertation avec le responsable Assurance Qualité.\n\nVotre parcours\nVous justifiez d’une expérience réussie dans une fonction similaire dans le domaine de la bioanalyse et des BPL.\n\nVotre formation\n• Vous avez une formation scientifique (bac+2 minimum) en immunochimie ou en chimie analytique avec une forte appétence pour le domaine de la Qualité\n• La maîtrise de l’anglais parlé et écrit et du Pack Office est indispensable.\n\nVos aptitudes et qualités personnelles\n• Vous êtes rigoureux(se) et avez le sens de l’éthique pour travailler dans un cadre réglementaire (BPL),\n• Vous avez une aisance relationnelle pour interagir avec différents interlocuteurs et aimez le travail en équipe,\n• Autonome, vous savez gérer votre temps pour déterminer les priorités des activités qui vous sont confiées,\n• Vous disposez d’un niveau d’énergie élevé et d’une capacité à travailler sous pression pour faire face aux situations changeantes.\n• Vous disposez d’une capacité à travailler sous pression pour faire face aux situations changeantes.\n\nContact\nSi vous êtes intéressé(e), merci d’adresser votre dossier candidature à : Catherine MAURY (catherine.maury@ba.eurofinseu.com)",
-   "liens": [
-    {
-     "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/auditeur-rice-qualit%C3%A9-cdd-at-eurofins-adme-bioanalyses-4505168737"
-    }
-   ],
-   "premiere_vue": "2026-12-22",
-   "derniere_vue": "2026-12-29",
-   "agro": false,
-   "lat": 43.7341,
-   "lon": 4.2332,
-   "commune": "Vergèze"
   },
   {
    "id": "4964f45476d7",
@@ -582,29 +605,6 @@
    "commune": "Poussan"
   },
   {
-   "id": "34903f4982be",
-   "titre": "Assistant/e de laboratoire pathologie (H/F)",
-   "entreprise": "SAKATA Vegetables Europe S.A.S.",
-   "lieu": "Uchaud",
-   "contrat": "",
-   "salaire": "",
-   "date_pub": "2026-12-14",
-   "extrait": "",
-   "description": "CDD – 6 mois\n\nTemps plein\n\nVous aimez la pathologie végétale et appréciez travailler dans un laboratoire ainsi dans des serres et tunnels? Vous souhaitez rejoindre une entreprise internationale et passionnée ?\n\nVous vous reconnaissez dans ce profil ? Lisez la suite pour en savoir plus.\n\nEn quoi consiste votre travail ?\n\nAu sein du service Pathologie, vous participerez au bon déroulement des tests de résistance aux maladies pour diverses espèces potagères. Vous réaliserez à la fois les tâches techniques/opérationnelles et participerez activement aux projets du laboratoire.\n\nIl s’agira de réaliser et participer aux missions suivantes:\n\n• Préparation de milieux de culture, suivi des stocks de consommable du laboratoire\n• Collecte, caractérisation et maintenance de collections de pathogènes\n• Semis, arrosages, repiquages, prélèvements et inoculation de plantes à tester\n• Evaluation de tests de résistance, analyse et communication des résultats\n• Activités d’inspections sanitaires, de diagnostic et de tests sanitaires sur semences\n• Participer au développement et/ou optimisation de protocoles\n\nLa réalisation de ces tâches implique du travail de laboratoire et de terrain (serres et tunnels). Vous serez amené(e) à collaborer principalement avec l’équipe Pathologie à Uchaud et ponctuellement avec les autres équipes du département Recherche (Sélection, Exploitation agricole, Biologie Cellulaire et Moléculaire).\n\nQuel est votre environnement de travail ?\n\nVous êtes basé(e) sur notre siège social situé à Uchaud (Gard). Vous rejoignez l’équipe Pathologie, composée de 4 personnes.\n\nLe poste est à pourvoir à partir de fin janvier pour une durée de 6 mois. Ce poste est en CDD à temps plein au forfait jour.\n\nAvantages sociaux : JNT, bonus individuel, intéressement, primes,…\n\nVous reconnaissez-vous dans ce profil ?\n\n• Vous êtes diplômé/es, titulaires d’un BAC+5 en biologie végétale, pathologie végétale ou génétique, démontrant un fort intérêt et une réelle motivation pour la pathologie végétale\n• Vous êtes à l’aise avec les bonnes pratiques de laboratoire grâce à vos premières expériences (stages, premier emploi)\n• Vous travaillez méthodiquement et faites preuve d’un sens du détail élevé tout en travaillant dans un rythme soutenu\n• Vous savez être critique vis-à-vis de vos résultats et respecter des consignes\n• Vous êtes autonome, dynamique et rigoureux avec une très bonne organisation\n• Vous savez faire preuve de flexibilité et vous adapter à un environnement dynamique avec des changements\n• Vous avez un très bon niveau d’anglais (lu et écrit) et êtes à l’aise avec les outils informatiques.\n\nVous voulez en savoir plus sur Sakata ?\n\nVous travaillerez pour Sakata Vegetables EMEA, entreprise faisant partie du groupe Sakata.\n\nTout en étant un acteur international clé dans le secteur des semences, l'entreprise a conservé un esprit familial :\n\n• Chaque personne compte !\n• Il est facile de communiquer avec vos collègues ainsi qu’avec l’équipe de direction.\n• C’est une entreprise où vous trouverez de la stabilité.\n\nQuelles sont les prochaines étapes ?\n\n• Postulez via notre site internet avant le 8 janvier 2027 avec votre CV et une lettre de motivation\n• Vous aurez un premier échange avec Mélanie, Human Ressources Business Partner\n• Puis un entretien avec Mélanie et Sabrina, votre futur manager\n\nLe poste est à pourvoir à partir de fin janvier 2027 .",
-   "liens": [
-    {
-     "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/assistant-e-de-laboratoire-pathologie-h-f-at-sakata-vegetables-europe-s-a-s-4500339875"
-    }
-   ],
-   "premiere_vue": "2026-12-14",
-   "derniere_vue": "2026-12-29",
-   "agro": false,
-   "lat": 43.7596,
-   "lon": 4.2675,
-   "commune": "Uchaud"
-  },
-  {
    "id": "d3df2bc1b6ff",
    "titre": "Responsable qualité H/F",
    "entreprise": "YellowScan",
@@ -626,6 +626,29 @@
    "lat": 43.6831,
    "lon": 3.8447,
    "commune": "Saint-Clément-de-Rivière"
+  },
+  {
+   "id": "34903f4982be",
+   "titre": "Assistant/e de laboratoire pathologie (H/F)",
+   "entreprise": "SAKATA Vegetables Europe S.A.S.",
+   "lieu": "Uchaud",
+   "contrat": "",
+   "salaire": "",
+   "date_pub": "2026-12-14",
+   "extrait": "",
+   "description": "CDD – 6 mois\n\nTemps plein\n\nVous aimez la pathologie végétale et appréciez travailler dans un laboratoire ainsi dans des serres et tunnels? Vous souhaitez rejoindre une entreprise internationale et passionnée ?\n\nVous vous reconnaissez dans ce profil ? Lisez la suite pour en savoir plus.\n\nEn quoi consiste votre travail ?\n\nAu sein du service Pathologie, vous participerez au bon déroulement des tests de résistance aux maladies pour diverses espèces potagères. Vous réaliserez à la fois les tâches techniques/opérationnelles et participerez activement aux projets du laboratoire.\n\nIl s’agira de réaliser et participer aux missions suivantes:\n\n• Préparation de milieux de culture, suivi des stocks de consommable du laboratoire\n• Collecte, caractérisation et maintenance de collections de pathogènes\n• Semis, arrosages, repiquages, prélèvements et inoculation de plantes à tester\n• Evaluation de tests de résistance, analyse et communication des résultats\n• Activités d’inspections sanitaires, de diagnostic et de tests sanitaires sur semences\n• Participer au développement et/ou optimisation de protocoles\n\nLa réalisation de ces tâches implique du travail de laboratoire et de terrain (serres et tunnels). Vous serez amené(e) à collaborer principalement avec l’équipe Pathologie à Uchaud et ponctuellement avec les autres équipes du département Recherche (Sélection, Exploitation agricole, Biologie Cellulaire et Moléculaire).\n\nQuel est votre environnement de travail ?\n\nVous êtes basé(e) sur notre siège social situé à Uchaud (Gard). Vous rejoignez l’équipe Pathologie, composée de 4 personnes.\n\nLe poste est à pourvoir à partir de fin janvier pour une durée de 6 mois. Ce poste est en CDD à temps plein au forfait jour.\n\nAvantages sociaux : JNT, bonus individuel, intéressement, primes,…\n\nVous reconnaissez-vous dans ce profil ?\n\n• Vous êtes diplômé/es, titulaires d’un BAC+5 en biologie végétale, pathologie végétale ou génétique, démontrant un fort intérêt et une réelle motivation pour la pathologie végétale\n• Vous êtes à l’aise avec les bonnes pratiques de laboratoire grâce à vos premières expériences (stages, premier emploi)\n• Vous travaillez méthodiquement et faites preuve d’un sens du détail élevé tout en travaillant dans un rythme soutenu\n• Vous savez être critique vis-à-vis de vos résultats et respecter des consignes\n• Vous êtes autonome, dynamique et rigoureux avec une très bonne organisation\n• Vous savez faire preuve de flexibilité et vous adapter à un environnement dynamique avec des changements\n• Vous avez un très bon niveau d’anglais (lu et écrit) et êtes à l’aise avec les outils informatiques.\n\nVous voulez en savoir plus sur Sakata ?\n\nVous travaillerez pour Sakata Vegetables EMEA, entreprise faisant partie du groupe Sakata.\n\nTout en étant un acteur international clé dans le secteur des semences, l'entreprise a conservé un esprit familial :\n\n• Chaque personne compte !\n• Il est facile de communiquer avec vos collègues ainsi qu’avec l’équipe de direction.\n• C’est une entreprise où vous trouverez de la stabilité.\n\nQuelles sont les prochaines étapes ?\n\n• Postulez via notre site internet avant le 8 janvier 2027 avec votre CV et une lettre de motivation\n• Vous aurez un premier échange avec Mélanie, Human Ressources Business Partner\n• Puis un entretien avec Mélanie et Sabrina, votre futur manager\n\nLe poste est à pourvoir à partir de fin janvier 2027 .",
+   "liens": [
+    {
+     "source": "LinkedIn",
+     "url": "https://fr.linkedin.com/jobs/view/assistant-e-de-laboratoire-pathologie-h-f-at-sakata-vegetables-europe-s-a-s-4500339875"
+    }
+   ],
+   "premiere_vue": "2026-12-14",
+   "derniere_vue": "2026-12-29",
+   "agro": false,
+   "lat": 43.7596,
+   "lon": 4.2675,
+   "commune": "Uchaud"
   },
   {
    "id": "8c96f6ea21fe",
@@ -674,29 +697,6 @@
    "commune": "Montpellier"
   },
   {
-   "id": "23866e3f613e",
-   "titre": "Assistant(e) qualité et gestion des risques H/F",
-   "entreprise": "GROUPE PROSENIORS",
-   "lieu": "Montpellier",
-   "contrat": "",
-   "salaire": "",
-   "date_pub": "2026-12-11",
-   "extrait": "",
-   "description": "Mission\n\nLe Groupe PROSENIORS est une entreprise spécialisée dans le maintien à domicile des personnes âgées et/ou en situation de handicap. Fondée en 2008, l’entreprise n’a eu de cesse de grandir et compte aujourd’hui 2500 salariés répartis dans une quarantaine d’agences et dans plus de 30 communes.\n\nRejoindre le Groupe PROSENIORS , c'est rejoindre une entreprise : Ambitieuse, Engagée et Humaine.\n\nSous la responsabilité de la Responsable qualité et gestion des risques du Groupe, vous assurez le support administratif, documentaire et opérationnel de la démarche qualité et gestion des risques, fiabilisez les données de pilotage et facilitez la coordination entre la direction qualité et les agences.\n\nGestion Documentaire\n\nVos missions principales seront :\n\n• Mettre en œuvre le projet de refonte de la base documentaire institutionnelle : Administrer la GED (indexation, classement, diffusion, archivage et suivi des versions), Mettre en forme les procédures, formulaires, comptes rendus, supports et organisations.\n• Apporter un appui documentaire aux évaluations HAS et aux audits internes ;\n• Participer à la rédaction des procédures spécifiques à la démarche qualité et gestion des risques.\n\nIndicateurs Qualité Et Gestion Des Risques\n\n• Assurer, en lien avec les agences, un suivi hebdomadaire des événements indésirables (EIG, EI) ;\n• Assurer un suivi de la traçabilité et du suivi des actions liées aux remontées terrains, en lien avec les agences ;\n• Mettre à jour les tableaux de bord des indicateurs trimestriels (EIG, EI, réclamations, indicateurs qualité, HAS, …) ;\n• Actualiser et suivre les bilans annuels de la qualité et gestion des risques ;\n• Réaliser les déclarations NOVA (indicateurs de performance).\n\nEnquêtes De Satisfaction\n\n• Assurer la mise en place des enquêtes annuelles de satisfaction (Satisfaction clients et QVCT)\n• Communiquer et suivre les résultats avec les agences\n\nAnimation Et Communication Qualité\n\n• Animation et pilotage de l’outil Qualité « Qualineo » (formation et accompagnement des équipes, veille règlementaire, …) ;\n• Assurer des formations qualité des nouveaux arrivants ;\n• Contribuer aux actions de communication du service qualité : créer les supports de sensibilisation, flash qualité, lettre d’information... ;\n• Participer aux audits qualité ;\n• En lien avec le chargé de missions, contribuer au suivi des évaluations HAS et des plans d’actions.\n\nPourquoi nous rejoindre ?\n\n• Une équipe bienveillante et accessible.\n• Un environnement de travail simple, direct et sans superflu.\n• Un cadre de travail sain et équilibré.\n\nDes avantages concrets au quotidien :\n\n• Tickets restaurant.\n• Une mutuelle rapide, accessible et très efficace.\n• Prévoyance.\n\nProfil\n\nDe formation supérieure en management de la qualité, gestion des risques ou équivalent, vous justifiez d’une première expérience réussie dans une fonction qualité, de coordination ou de gestion documentaire.\n\nLa connaissance de Qualineo et/ou d’un logiciel métier tel que Ximi constitue un atout apprécié.\n\nVous êtes reconnu pour votre sens de l’organisation, votre méthodologie de travail et votre capacité à gérer efficacement les priorités dans un environnement exigeant.\n\nVous faites preuve d’un bon esprit d’analyse et de synthèse, vous permettant d’identifier les axes d’amélioration et de contribuer activement à la démarche qualité.\n\nVous êtes également reconnu pour votre écoute, votre disponibilité et votre capacité à collaborer avec des interlocuteurs variés.\n\nInfos pratiques\n\nNotre siège social est située à Rueil-Malmaison, en bord de Seine. Parfait pour une petite promenade ou courir pendant la pause déjeuner. Au siège sont réunis les fonctions supports de l'entreprise (Ressources Humaines, Marketing & Communication, Comptabilité, le Services Qualité et le Recouvrement).\n\nMot du recruteur\n\nRejoindre PROSENIORS, c'est choisir une entreprise ambitieuse qui place ses collaborateurs au centre de ses préoccupations.\n\nArnaud CHARRIER\n\nDirecteur des Ressources Humaines",
-   "liens": [
-    {
-     "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/assistant-e-qualit%C3%A9-et-gestion-des-risques-h-f-at-groupe-proseniors-4501561831"
-    }
-   ],
-   "premiere_vue": "2026-12-08",
-   "derniere_vue": "2026-12-29",
-   "agro": false,
-   "lat": 43.61,
-   "lon": 3.8742,
-   "commune": "Montpellier"
-  },
-  {
    "id": "3753f4018ed4",
    "titre": "Ingénieur Assurance Qualité Pharmaceutique (H/F)",
    "entreprise": "Efor",
@@ -736,6 +736,29 @@
     }
    ],
    "premiere_vue": "2026-12-11",
+   "derniere_vue": "2026-12-29",
+   "agro": false,
+   "lat": 43.61,
+   "lon": 3.8742,
+   "commune": "Montpellier"
+  },
+  {
+   "id": "23866e3f613e",
+   "titre": "Assistant(e) qualité et gestion des risques H/F",
+   "entreprise": "GROUPE PROSENIORS",
+   "lieu": "Montpellier",
+   "contrat": "",
+   "salaire": "",
+   "date_pub": "2026-12-11",
+   "extrait": "",
+   "description": "Mission\n\nLe Groupe PROSENIORS est une entreprise spécialisée dans le maintien à domicile des personnes âgées et/ou en situation de handicap. Fondée en 2008, l’entreprise n’a eu de cesse de grandir et compte aujourd’hui 2500 salariés répartis dans une quarantaine d’agences et dans plus de 30 communes.\n\nRejoindre le Groupe PROSENIORS , c'est rejoindre une entreprise : Ambitieuse, Engagée et Humaine.\n\nSous la responsabilité de la Responsable qualité et gestion des risques du Groupe, vous assurez le support administratif, documentaire et opérationnel de la démarche qualité et gestion des risques, fiabilisez les données de pilotage et facilitez la coordination entre la direction qualité et les agences.\n\nGestion Documentaire\n\nVos missions principales seront :\n\n• Mettre en œuvre le projet de refonte de la base documentaire institutionnelle : Administrer la GED (indexation, classement, diffusion, archivage et suivi des versions), Mettre en forme les procédures, formulaires, comptes rendus, supports et organisations.\n• Apporter un appui documentaire aux évaluations HAS et aux audits internes ;\n• Participer à la rédaction des procédures spécifiques à la démarche qualité et gestion des risques.\n\nIndicateurs Qualité Et Gestion Des Risques\n\n• Assurer, en lien avec les agences, un suivi hebdomadaire des événements indésirables (EIG, EI) ;\n• Assurer un suivi de la traçabilité et du suivi des actions liées aux remontées terrains, en lien avec les agences ;\n• Mettre à jour les tableaux de bord des indicateurs trimestriels (EIG, EI, réclamations, indicateurs qualité, HAS, …) ;\n• Actualiser et suivre les bilans annuels de la qualité et gestion des risques ;\n• Réaliser les déclarations NOVA (indicateurs de performance).\n\nEnquêtes De Satisfaction\n\n• Assurer la mise en place des enquêtes annuelles de satisfaction (Satisfaction clients et QVCT)\n• Communiquer et suivre les résultats avec les agences\n\nAnimation Et Communication Qualité\n\n• Animation et pilotage de l’outil Qualité « Qualineo » (formation et accompagnement des équipes, veille règlementaire, …) ;\n• Assurer des formations qualité des nouveaux arrivants ;\n• Contribuer aux actions de communication du service qualité : créer les supports de sensibilisation, flash qualité, lettre d’information... ;\n• Participer aux audits qualité ;\n• En lien avec le chargé de missions, contribuer au suivi des évaluations HAS et des plans d’actions.\n\nPourquoi nous rejoindre ?\n\n• Une équipe bienveillante et accessible.\n• Un environnement de travail simple, direct et sans superflu.\n• Un cadre de travail sain et équilibré.\n\nDes avantages concrets au quotidien :\n\n• Tickets restaurant.\n• Une mutuelle rapide, accessible et très efficace.\n• Prévoyance.\n\nProfil\n\nDe formation supérieure en management de la qualité, gestion des risques ou équivalent, vous justifiez d’une première expérience réussie dans une fonction qualité, de coordination ou de gestion documentaire.\n\nLa connaissance de Qualineo et/ou d’un logiciel métier tel que Ximi constitue un atout apprécié.\n\nVous êtes reconnu pour votre sens de l’organisation, votre méthodologie de travail et votre capacité à gérer efficacement les priorités dans un environnement exigeant.\n\nVous faites preuve d’un bon esprit d’analyse et de synthèse, vous permettant d’identifier les axes d’amélioration et de contribuer activement à la démarche qualité.\n\nVous êtes également reconnu pour votre écoute, votre disponibilité et votre capacité à collaborer avec des interlocuteurs variés.\n\nInfos pratiques\n\nNotre siège social est située à Rueil-Malmaison, en bord de Seine. Parfait pour une petite promenade ou courir pendant la pause déjeuner. Au siège sont réunis les fonctions supports de l'entreprise (Ressources Humaines, Marketing & Communication, Comptabilité, le Services Qualité et le Recouvrement).\n\nMot du recruteur\n\nRejoindre PROSENIORS, c'est choisir une entreprise ambitieuse qui place ses collaborateurs au centre de ses préoccupations.\n\nArnaud CHARRIER\n\nDirecteur des Ressources Humaines",
+   "liens": [
+    {
+     "source": "LinkedIn",
+     "url": "https://fr.linkedin.com/jobs/view/assistant-e-qualit%C3%A9-et-gestion-des-risques-h-f-at-groupe-proseniors-4501561831"
+    }
+   ],
+   "premiere_vue": "2026-12-08",
    "derniere_vue": "2026-12-29",
    "agro": false,
    "lat": 43.61,
