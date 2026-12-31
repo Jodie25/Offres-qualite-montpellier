@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-31T13:25+00:00",
+ "maj": "2026-12-31T18:04+00:00",
  "centre": [
   43.5732,
   3.8329
@@ -46,7 +46,30 @@
     }
    ],
    "premiere_vue": "2026-12-30",
-   "derniere_vue": "2026-12-30",
+   "derniere_vue": "2026-12-31",
+   "agro": false,
+   "lat": 43.61,
+   "lon": 3.8742,
+   "commune": "Montpellier"
+  },
+  {
+   "id": "3cb512cb12d1",
+   "titre": "Ingénieur Qualité Fournisseur f/h",
+   "entreprise": "Zimmer Biomet",
+   "lieu": "Montpellier",
+   "contrat": "",
+   "salaire": "",
+   "date_pub": "2026-12-29",
+   "extrait": "",
+   "description": "Chez Zimmer Biomet, nous croyons qu’il faut repousser les limites de l’innovation et faire avancer notre mission. En tant que leader mondial de la technologie médicale depuis près de 100 ans, la mobilité d’un patient est améliorée par un produit ou une technologie Zimmer Biomet toutes les 8 secondes.\n\nEn tant que membre de l’équipe Zimmer Biomet, vous partagerez notre engagement à fournir mobilité et vie renouvelée aux personnes du monde entier. Pour soutenir notre équipe de talents, nous nous concentrons sur les opportunités de développement, les groupes de ressources d’employés (ERG) solides, un environnement de travail flexible, des récompenses totales compétitives spécifiques au site, des incitations au bien-être et une culture de reconnaissance et de récompenses de performance. Nous nous engageons à créer un environnement où chaque membre de l’équipe se sent inclus, respecté, responsabilisé et reconnu.\n\nCe à quoi vous attendre\n\nSous la responsabilité de la Responsable Adjointe Qualité Fournisseur, le Responsable Adjoint Qualité Fournisseur met en œuvre et coordonne les activités du service Qualité Fournisseurs afin de garantir la production de notre Robot chirurgical ROSA, dans le respect des normes et référentiels.\n\nComment vous créez un impact\n\nL'Ingénieur.e Qualité Fournisseur coordonne en étroite collaboration avec les autres membres de l’équipe et les autres services, les activités Qualité Fournisseurs dans le respect des référentiels NF EN ISO 13485, CFR 21 Part 820, Sors 98-282, directive 93/42/CEE (modifiée par la directive 2007/47/CE), la réglementation européenne 2017/745 ainsi qu’à tout référentiel retenu comme nécessaire au développement de l’entreprise.\n\nMissions\n\n• Participer à la sélection des fournisseurs\n• Procéder à l’évaluation et à la qualification des nouveaux fournisseurs\n• Mettre en place et maintenir à jour des cahiers des charges\n• S’assurer du respect des procédures et exigences qualité par nos fournisseurs\n• Maintenir la liste des fournisseurs approuvés à jour dans les systèmes ERP et ETQ\n• Analyser et résoudre les éventuels litiges auprès des fournisseurs\n• Initier les actions préventives et correctives nécessaires et s’assurer de leur implémentation et de leur efficacité\n• Assister les fournisseurs dans la mise en œuvre de ces actions correctives et préventives\n• Réaliser des audits à la fois technique et réglementaire\n• Réaliser les tâches associées au développement de nouveaux produits et à l’amélioration des process actuels (notamment FAL, SPPA, Diffusion des ECR / ECN)\n• Reporter son activité au cours de la « Supplier Review Board »\n• Mettre en place et monitorer les indicateurs clés (KPI) sur les processus de gestion des fournisseurs\n• Participer au Material Review Board (MRB) et gérer les non-conformités associées à la production et lorsqu’approprié associées aux activités de service pour lesquelles une investigation fournisseur est nécessaire. Pour les pièces associées, participer à la décision relative à la disposition et initier la demande de bordereau de livraison pour le retour des pièces lorsque nécessaire.\n• Assurer les réceptions et les expéditions dans le(s) magasin(s) ERP associé(s)\n• Traiter les Supplier Change Request / Notice\n\nCe qui vous démarquera\n\nVous possédez une formation d'ingénieur, une formation universitaire équivalente ou une expérience significative dans le domaine des dispositifs médicaux ou autres domaines à fortes contraintes réglementaires. Vous avez acquis si possible une expérience de 5 ans ou plus dans la mise en place et la gestion des fournisseurs dans l’industrie des dispositifs médicaux ou autre industrie pertinente comme l'aéronautique, le pharmaceutique.\n\nCompétences Et Qualité Requises\n\n• Expérience professionnelle de 3/ 5 ans dans une fonction opérationnelle Qualité / Contrôle dans l’industrie du dispositif médical ou autre environnement réglementé.\n• Connaissance des référentiels propres aux DM ISO 13485, DM 93/42, 21 CFR part 820, FDA\n• Pratique des techniques d’audit\n• Rigueur et autonomie attentif aux détails\n• Sens de la communication.\n• Diplomatie et sens du contact.\n• Anglais professionnel\n• Connaissances générales des principales technologies appliquées à nos produits (software, mécanique)\n• Connaissance approfondie des outils et méthodes de qualité\n• Avoir un certain sens critique, un sens de l’écoute, de bonnes capacités d’analyse et de fortes qualités de rigueur et de méthode.\n• Savoir imposer les procédures en vigueur applicables, et faire preuve d’un certain sens pédagogique\n• Etre capable de lire et d’interpréter des dessins industriels\n• Force de proposition\n• Capacité d’analyse et de résolution des problèmes\n• Expertise en moyen de contrôle associé à la fabrication de pièces mécanique\n\nDéplacements professionnels\n\nCe poste inclus des déplacements professionnels programmés au sein de l'Union Européènne dans le cadre de visites auprès de nos fournisseurs. Environ 1 fois par trimestre.\n\nEOE/M/F/Vet/Disability",
+   "liens": [
+    {
+     "source": "LinkedIn",
+     "url": "https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-qualit%C3%A9-fournisseur-f-h-at-zimmer-biomet-4497427269"
+    }
+   ],
+   "premiere_vue": "2026-12-29",
+   "derniere_vue": "2026-12-31",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -76,27 +99,27 @@
    "commune": "Saint-Jean-de-Védas"
   },
   {
-   "id": "3cb512cb12d1",
-   "titre": "Ingénieur Qualité Fournisseur f/h",
-   "entreprise": "Zimmer Biomet",
-   "lieu": "Montpellier",
+   "id": "d20a8dd59f91",
+   "titre": "Chargé.e Qualité (H/F)",
+   "entreprise": "AdVini",
+   "lieu": "Saint-Félix-de-Lodez",
    "contrat": "",
    "salaire": "",
-   "date_pub": "2026-12-29",
+   "date_pub": "2026-12-28",
    "extrait": "",
-   "description": "Chez Zimmer Biomet, nous croyons qu’il faut repousser les limites de l’innovation et faire avancer notre mission. En tant que leader mondial de la technologie médicale depuis près de 100 ans, la mobilité d’un patient est améliorée par un produit ou une technologie Zimmer Biomet toutes les 8 secondes.\n\nEn tant que membre de l’équipe Zimmer Biomet, vous partagerez notre engagement à fournir mobilité et vie renouvelée aux personnes du monde entier. Pour soutenir notre équipe de talents, nous nous concentrons sur les opportunités de développement, les groupes de ressources d’employés (ERG) solides, un environnement de travail flexible, des récompenses totales compétitives spécifiques au site, des incitations au bien-être et une culture de reconnaissance et de récompenses de performance. Nous nous engageons à créer un environnement où chaque membre de l’équipe se sent inclus, respecté, responsabilisé et reconnu.\n\nCe à quoi vous attendre\n\nSous la responsabilité de la Responsable Adjointe Qualité Fournisseur, le Responsable Adjoint Qualité Fournisseur met en œuvre et coordonne les activités du service Qualité Fournisseurs afin de garantir la production de notre Robot chirurgical ROSA, dans le respect des normes et référentiels.\n\nComment vous créez un impact\n\nL'Ingénieur.e Qualité Fournisseur coordonne en étroite collaboration avec les autres membres de l’équipe et les autres services, les activités Qualité Fournisseurs dans le respect des référentiels NF EN ISO 13485, CFR 21 Part 820, Sors 98-282, directive 93/42/CEE (modifiée par la directive 2007/47/CE), la réglementation européenne 2017/745 ainsi qu’à tout référentiel retenu comme nécessaire au développement de l’entreprise.\n\nMissions\n\n• Participer à la sélection des fournisseurs\n• Procéder à l’évaluation et à la qualification des nouveaux fournisseurs\n• Mettre en place et maintenir à jour des cahiers des charges\n• S’assurer du respect des procédures et exigences qualité par nos fournisseurs\n• Maintenir la liste des fournisseurs approuvés à jour dans les systèmes ERP et ETQ\n• Analyser et résoudre les éventuels litiges auprès des fournisseurs\n• Initier les actions préventives et correctives nécessaires et s’assurer de leur implémentation et de leur efficacité\n• Assister les fournisseurs dans la mise en œuvre de ces actions correctives et préventives\n• Réaliser des audits à la fois technique et réglementaire\n• Réaliser les tâches associées au développement de nouveaux produits et à l’amélioration des process actuels (notamment FAL, SPPA, Diffusion des ECR / ECN)\n• Reporter son activité au cours de la « Supplier Review Board »\n• Mettre en place et monitorer les indicateurs clés (KPI) sur les processus de gestion des fournisseurs\n• Participer au Material Review Board (MRB) et gérer les non-conformités associées à la production et lorsqu’approprié associées aux activités de service pour lesquelles une investigation fournisseur est nécessaire. Pour les pièces associées, participer à la décision relative à la disposition et initier la demande de bordereau de livraison pour le retour des pièces lorsque nécessaire.\n• Assurer les réceptions et les expéditions dans le(s) magasin(s) ERP associé(s)\n• Traiter les Supplier Change Request / Notice\n\nCe qui vous démarquera\n\nVous possédez une formation d'ingénieur, une formation universitaire équivalente ou une expérience significative dans le domaine des dispositifs médicaux ou autres domaines à fortes contraintes réglementaires. Vous avez acquis si possible une expérience de 5 ans ou plus dans la mise en place et la gestion des fournisseurs dans l’industrie des dispositifs médicaux ou autre industrie pertinente comme l'aéronautique, le pharmaceutique.\n\nCompétences Et Qualité Requises\n\n• Expérience professionnelle de 3/ 5 ans dans une fonction opérationnelle Qualité / Contrôle dans l’industrie du dispositif médical ou autre environnement réglementé.\n• Connaissance des référentiels propres aux DM ISO 13485, DM 93/42, 21 CFR part 820, FDA\n• Pratique des techniques d’audit\n• Rigueur et autonomie attentif aux détails\n• Sens de la communication.\n• Diplomatie et sens du contact.\n• Anglais professionnel\n• Connaissances générales des principales technologies appliquées à nos produits (software, mécanique)\n• Connaissance approfondie des outils et méthodes de qualité\n• Avoir un certain sens critique, un sens de l’écoute, de bonnes capacités d’analyse et de fortes qualités de rigueur et de méthode.\n• Savoir imposer les procédures en vigueur applicables, et faire preuve d’un certain sens pédagogique\n• Etre capable de lire et d’interpréter des dessins industriels\n• Force de proposition\n• Capacité d’analyse et de résolution des problèmes\n• Expertise en moyen de contrôle associé à la fabrication de pièces mécanique\n\nDéplacements professionnels\n\nCe poste inclus des déplacements professionnels programmés au sein de l'Union Européènne dans le cadre de visites auprès de nos fournisseurs. Environ 1 fois par trimestre.\n\nEOE/M/F/Vet/Disability",
+   "description": "À propos de nous\n\nGroupe viticole international fondé en 1872, AdVini (270 M€ de CA, 950 collaborateurs), embrasse tous les métiers de la filière vin. A la fois vigneron et producteur, expert de la supply-chain et distributeur dans le monde, AdVini perpétue un savoir-faire d’excellence et des traditions culturelles, en partageant sa passion du vin avec ses partenaires et en révélant les terroirs qui la compose.\n\nEnraciné au cœur du vignoble en France et en Afrique du Sud, AdVini cultive l’autonomie de ses maisons, fédérées autour d’une raison d’être : « Agir chaque jour avec humanité, unis dans la diversité, pour la valorisation des Vignobles et des Hommes. »\n\nRésolument engagé pour la durabilité de ses activités, AdVini s’évertue au quotidien à réduire l’impact environnemental de ses activités.\n\nPlus d’informations sur www.advini.com\n\nMission\n\nDans le cadre d'un CDD d'une durée de 6 mois, nous recherchons un·e Chargé·e Qualité (H/F). Vous intervenez en transverse auprès de nos différentes entités (maisons de vins, centres de conditionnement, services commerciaux) afin de garantir la conformité et la déclinaison des exigences clients tout au long du cycle de vie des produits.\n\nVos Missions Sont Les Suivantes\n\nGestion des cahiers des charges clients\n\n• Analyser, synthétiser et diffuser les cahiers des charges aux services concernés.\n• Vérifier leur application terrain (audits, plans de contrôles, visites) et déployer les actions correctives nécessaires.\n• Garantir la traçabilité interne/externe, le suivi des plans d'actions et l'actualisation du SMQ (système de management qualité) associé aux produits sous cahier des charges.\n\nGestion des réclamations et non-conformités\n\n• Traiter directement les réclamations clients et non-conformités internes dans les délais, et piloter les plans d'actions internes et externes (fournisseurs et clients).\n• Suivre les indicateurs et analyser les écarts pour alimenter l'amélioration continue.\n\nMise en marché et suivi produits\n\n• Créer et mettre à jour les documents clients sur leurs systèmes d'information (SI) pour permettre la mise en marché.\n• Transmettre en interne les données nécessaires à la création d'articles selon les normes de chaque site de production.\n• Assurer le suivi de l'évolution des exigences clients sur le cycle de vie produit et leur application interne.\n\nRelations services qualité clients\n\n• Collaborer directement avec les services qualité clients : suivi des audits, réclamations, dérogations et communications (process, évolutions réglementaires, mentions d'étiquetage).\n• Décliner les demandes clients dans les processus internes et harmoniser les pratiques entre entités pour fluidifier les échanges et réduire les délais de réponse.\n\nProfil\n\n• Formation : Bac +2 à Bac +5 en agroalimentaire, qualité, process ou commerce, avec spécialisation ou formation complémentaire en qualité.\n• Expérience : Première(s) expérience(s) (stages, alternance, premières missions) en qualité, process ou gestion de cahiers des charges, idéalement en agroalimentaire orienté marché grande consommation. Connaissance souhaitée des référentiels ISO, IFS et BRC.\n• Savoir-être : Bon relationnel, sens de la transversalité et rigueur d'organisation.\n\nRéférence de l'offre : x6h12wu4dc",
    "liens": [
     {
      "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-qualit%C3%A9-fournisseur-f-h-at-zimmer-biomet-4497427269"
+     "url": "https://fr.linkedin.com/jobs/view/charg%C3%A9-e-qualit%C3%A9-h-f-at-advini-4505479147"
     }
    ],
-   "premiere_vue": "2026-12-29",
-   "derniere_vue": "2026-12-30",
+   "premiere_vue": "2026-12-22",
+   "derniere_vue": "2026-12-31",
    "agro": false,
-   "lat": 43.61,
-   "lon": 3.8742,
-   "commune": "Montpellier"
+   "lat": 43.6595,
+   "lon": 3.4682,
+   "commune": "Saint-Félix-de-Lodez"
   },
   {
    "id": "e603b88cc1d1",
@@ -122,27 +145,27 @@
    "commune": "Saint-Félix-de-Lodez"
   },
   {
-   "id": "d20a8dd59f91",
-   "titre": "Chargé.e Qualité (H/F)",
-   "entreprise": "AdVini",
-   "lieu": "Saint-Félix-de-Lodez",
+   "id": "de7dc3ed8c03",
+   "titre": "Hygiene Specialist H/F/X",
+   "entreprise": "Mars",
+   "lieu": "Montpellier",
    "contrat": "",
    "salaire": "",
-   "date_pub": "2026-12-28",
+   "date_pub": "2026-12-26",
    "extrait": "",
-   "description": "À propos de nous\n\nGroupe viticole international fondé en 1872, AdVini (270 M€ de CA, 950 collaborateurs), embrasse tous les métiers de la filière vin. A la fois vigneron et producteur, expert de la supply-chain et distributeur dans le monde, AdVini perpétue un savoir-faire d’excellence et des traditions culturelles, en partageant sa passion du vin avec ses partenaires et en révélant les terroirs qui la compose.\n\nEnraciné au cœur du vignoble en France et en Afrique du Sud, AdVini cultive l’autonomie de ses maisons, fédérées autour d’une raison d’être : « Agir chaque jour avec humanité, unis dans la diversité, pour la valorisation des Vignobles et des Hommes. »\n\nRésolument engagé pour la durabilité de ses activités, AdVini s’évertue au quotidien à réduire l’impact environnemental de ses activités.\n\nPlus d’informations sur www.advini.com\n\nMission\n\nDans le cadre d'un CDD d'une durée de 6 mois, nous recherchons un·e Chargé·e Qualité (H/F). Vous intervenez en transverse auprès de nos différentes entités (maisons de vins, centres de conditionnement, services commerciaux) afin de garantir la conformité et la déclinaison des exigences clients tout au long du cycle de vie des produits.\n\nVos Missions Sont Les Suivantes\n\nGestion des cahiers des charges clients\n\n• Analyser, synthétiser et diffuser les cahiers des charges aux services concernés.\n• Vérifier leur application terrain (audits, plans de contrôles, visites) et déployer les actions correctives nécessaires.\n• Garantir la traçabilité interne/externe, le suivi des plans d'actions et l'actualisation du SMQ (système de management qualité) associé aux produits sous cahier des charges.\n\nGestion des réclamations et non-conformités\n\n• Traiter directement les réclamations clients et non-conformités internes dans les délais, et piloter les plans d'actions internes et externes (fournisseurs et clients).\n• Suivre les indicateurs et analyser les écarts pour alimenter l'amélioration continue.\n\nMise en marché et suivi produits\n\n• Créer et mettre à jour les documents clients sur leurs systèmes d'information (SI) pour permettre la mise en marché.\n• Transmettre en interne les données nécessaires à la création d'articles selon les normes de chaque site de production.\n• Assurer le suivi de l'évolution des exigences clients sur le cycle de vie produit et leur application interne.\n\nRelations services qualité clients\n\n• Collaborer directement avec les services qualité clients : suivi des audits, réclamations, dérogations et communications (process, évolutions réglementaires, mentions d'étiquetage).\n• Décliner les demandes clients dans les processus internes et harmoniser les pratiques entre entités pour fluidifier les échanges et réduire les délais de réponse.\n\nProfil\n\n• Formation : Bac +2 à Bac +5 en agroalimentaire, qualité, process ou commerce, avec spécialisation ou formation complémentaire en qualité.\n• Expérience : Première(s) expérience(s) (stages, alternance, premières missions) en qualité, process ou gestion de cahiers des charges, idéalement en agroalimentaire orienté marché grande consommation. Connaissance souhaitée des référentiels ISO, IFS et BRC.\n• Savoir-être : Bon relationnel, sens de la transversalité et rigueur d'organisation.\n\nRéférence de l'offre : x6h12wu4dc",
+   "description": "Job Description:\n\nSegment : Royal Canin\n\nContrat : CDI/Permanent\n\nLocalisation : Aimargues, proche de Montpellier\n\nLa mission de l'Ingénieur Hygiène est de garantir la qualité sanitaire de nos produits et de protéger nos clients et consommateurs des risques microbiologiques.\n\nLe coordinateur hygiène est responsable du suivi et de la coordination de l’ensemble des actions correctives et préventives nécessaires pour atteindre et maintenir un statut hygiène et microbiologique du site optimal.\n\nQu'est-ce que l'on recherche ?\n\n• Master en ingénierie ou agroalimentaire ou similaire (Bac +5)\n• Maîtrise du français/anglais\n• Expérience en gestion de projet, Management du changement, Système qualité\n\nQuelles seront vos principales missions ?\n\n• Responsable du suivi du statut microbiologique du site (Environnement / Equipements).\n• S’assure de la conformité des programmes internes de sécurité alimentaire par rapport aux exigences demandées par les standards Qualité Mars, par les certifications externes telles que FSSC 22000 et par la réglementation européenne. Une présence terrain forte lors des activités de sanitation est essentielle pour assurer cette conformité.\n• Responsable, en cas d’incidents ou non-conformités en lien avec le statut microbiologique du site, de collecter les données, d’analyser les écarts, de diagnostiquer les causes à l’aide d’une méthode de résolution de problème, d’élaborer un plan d’actions correctives / préventives avec les interlocuteurs concernés et de mesurer son efficacité.\n• Réalise l’étude et l’identification d’écarts par rapport aux standards Qualité Mars en vigueur, propose des actions correctives à mettre en œuvre afin de résoudre les écarts et coordonne la mise en place des actions correctives avec les interlocuteurs concernés.\n• Réalise des audits afin de contrôler le respect des standards et des normes Qualité en vigueur sur les lignes de production et lors de modification ou d’installation de nouvel équipement.\n• Rédige et met à jour les procédures de sécurité alimentaire et documents relatifs aux normes qualité, en lien avec le statut microbiologique du site.\n• Est le point de contact principal avec le laboratoire d’analyses microbiologiques et vérifie la conformité des résultats obtenus.\n• Est le représentant du site au niveau européen Royal Canin.\n\nQuels sont les avantages chez Mars ?\n\n• Tu travailleras dans un environnement multiculturel (plus de 40 nationalités) et où ton chien sera le bienvenu et accueilli par plus de 100 autres chiens d’Associés!\n• Tu travailleras au sein d’un campus unique, aux portes de la Camargue, qui regroupe plus de 800 Associés travaillant pour: le siège international, la filiale française, deux laboratoires, un chenil et une chatterie avec plus de 200 chats & chiens, et enfin la plus importante usine du groupe Royal Canin\n• Des conditions de travail uniques et idéales pour devenir le leader de la santé par la nutrition animale !\n• Tu évolueras au cœur d’une usine de production innovante qui te proposera de te challenger au quotidien\n\nLes engagements RSE de Royal Canin, pour construire un monde meilleur pour demain :\n\n• Depuis 2015, aucun gaspillage à la décharge n'est effectué par les usines Royal Canin\n• Tous les produits Royal Canin manufacturés en Europe sont certifiés ISO 14001 du design à l’entrée des usines\n• Depuis 2017, Royal Canin soutient le programme K-DOG de l’institut Curie, qui forme les chiens à la détection des cancers du sein via l’olfaction.",
    "liens": [
     {
      "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/charg%C3%A9-e-qualit%C3%A9-h-f-at-advini-4505479147"
+     "url": "https://fr.linkedin.com/jobs/view/hygiene-specialist-h-f-x-at-mars-4490594834"
     }
    ],
-   "premiere_vue": "2026-12-22",
+   "premiere_vue": "2026-12-23",
    "derniere_vue": "2026-12-31",
    "agro": false,
-   "lat": 43.6595,
-   "lon": 3.4682,
-   "commune": "Saint-Félix-de-Lodez"
+   "lat": 43.61,
+   "lon": 3.8742,
+   "commune": "Montpellier"
   },
   {
    "id": "c0f95b20fd89",
@@ -166,29 +189,6 @@
    "lat": 43.6667,
    "lon": 4.201,
    "commune": "Aimargues"
-  },
-  {
-   "id": "de7dc3ed8c03",
-   "titre": "Hygiene Specialist H/F/X",
-   "entreprise": "Mars",
-   "lieu": "Montpellier",
-   "contrat": "",
-   "salaire": "",
-   "date_pub": "2026-12-26",
-   "extrait": "",
-   "description": "Job Description:\n\nSegment : Royal Canin\n\nContrat : CDI/Permanent\n\nLocalisation : Aimargues, proche de Montpellier\n\nLa mission de l'Ingénieur Hygiène est de garantir la qualité sanitaire de nos produits et de protéger nos clients et consommateurs des risques microbiologiques.\n\nLe coordinateur hygiène est responsable du suivi et de la coordination de l’ensemble des actions correctives et préventives nécessaires pour atteindre et maintenir un statut hygiène et microbiologique du site optimal.\n\nQu'est-ce que l'on recherche ?\n\n• Master en ingénierie ou agroalimentaire ou similaire (Bac +5)\n• Maîtrise du français/anglais\n• Expérience en gestion de projet, Management du changement, Système qualité\n\nQuelles seront vos principales missions ?\n\n• Responsable du suivi du statut microbiologique du site (Environnement / Equipements).\n• S’assure de la conformité des programmes internes de sécurité alimentaire par rapport aux exigences demandées par les standards Qualité Mars, par les certifications externes telles que FSSC 22000 et par la réglementation européenne. Une présence terrain forte lors des activités de sanitation est essentielle pour assurer cette conformité.\n• Responsable, en cas d’incidents ou non-conformités en lien avec le statut microbiologique du site, de collecter les données, d’analyser les écarts, de diagnostiquer les causes à l’aide d’une méthode de résolution de problème, d’élaborer un plan d’actions correctives / préventives avec les interlocuteurs concernés et de mesurer son efficacité.\n• Réalise l’étude et l’identification d’écarts par rapport aux standards Qualité Mars en vigueur, propose des actions correctives à mettre en œuvre afin de résoudre les écarts et coordonne la mise en place des actions correctives avec les interlocuteurs concernés.\n• Réalise des audits afin de contrôler le respect des standards et des normes Qualité en vigueur sur les lignes de production et lors de modification ou d’installation de nouvel équipement.\n• Rédige et met à jour les procédures de sécurité alimentaire et documents relatifs aux normes qualité, en lien avec le statut microbiologique du site.\n• Est le point de contact principal avec le laboratoire d’analyses microbiologiques et vérifie la conformité des résultats obtenus.\n• Est le représentant du site au niveau européen Royal Canin.\n\nQuels sont les avantages chez Mars ?\n\n• Tu travailleras dans un environnement multiculturel (plus de 40 nationalités) et où ton chien sera le bienvenu et accueilli par plus de 100 autres chiens d’Associés!\n• Tu travailleras au sein d’un campus unique, aux portes de la Camargue, qui regroupe plus de 800 Associés travaillant pour: le siège international, la filiale française, deux laboratoires, un chenil et une chatterie avec plus de 200 chats & chiens, et enfin la plus importante usine du groupe Royal Canin\n• Des conditions de travail uniques et idéales pour devenir le leader de la santé par la nutrition animale !\n• Tu évolueras au cœur d’une usine de production innovante qui te proposera de te challenger au quotidien\n\nLes engagements RSE de Royal Canin, pour construire un monde meilleur pour demain :\n\n• Depuis 2015, aucun gaspillage à la décharge n'est effectué par les usines Royal Canin\n• Tous les produits Royal Canin manufacturés en Europe sont certifiés ISO 14001 du design à l’entrée des usines\n• Depuis 2017, Royal Canin soutient le programme K-DOG de l’institut Curie, qui forme les chiens à la détection des cancers du sein via l’olfaction.",
-   "liens": [
-    {
-     "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/hygiene-specialist-h-f-x-at-mars-4490594834"
-    }
-   ],
-   "premiere_vue": "2026-12-23",
-   "derniere_vue": "2026-12-31",
-   "agro": false,
-   "lat": 43.61,
-   "lon": 3.8742,
-   "commune": "Montpellier"
   },
   {
    "id": "debfbb5b43c0",
@@ -253,7 +253,7 @@
     }
    ],
    "premiere_vue": "2026-12-24",
-   "derniere_vue": "2026-12-30",
+   "derniere_vue": "2026-12-31",
    "agro": true,
    "lat": 43.8322,
    "lon": 4.3429,
@@ -283,29 +283,6 @@
    "commune": "Montpellier"
   },
   {
-   "id": "ba7fad5ac76b",
-   "titre": "Magasinier/Contrôleur qualité F/H",
-   "entreprise": "GROUPE PRIMEVER",
-   "lieu": "Sète",
-   "contrat": "",
-   "salaire": "",
-   "date_pub": "2026-12-23",
-   "extrait": "",
-   "description": "L'entreprise\n\nLeader de son marché, le Groupe PRIMEVER développe des solutions dans les domaines du transport et de la logistique auprès de ses clients, concentrés sur deux secteurs d’activités particuliers : Le primeur (fruits/légumes) et l’industriel.\n\nLe Groupe familial se positionne comme un partenaire majeur au service du développement de ses clients, capable d’intervenir sur l’ensemble de la chaîne logistique.\n\nFort de sa position de leader en France, Primever a développé son activité de transport international grâce aux filiales Primever International et Europe. Son ambition ? Devenir le numéro 1 européen du transport de fruits et légumes en froid dirigé.\n\nRejoindre PRIMEVER, c’est intégrer un Groupe familial d'environ 3500 collaborateurs et plus de 60 sites, fort de ses valeurs et en plein développement grâce à l’implication quotidienne de son personnel.\n\nRejoignez-nous !\n\nDescription du poste\n\nDans le cadre du développement de nos activités, notre société recrute un Magasinier/Contrôle Qualité (F/H) en CDI à Sète (34).\n\nVotre mission ? Assurer la réception, le contrôle et la gestion des marchandises, tout en veillant au respect de nos exigences de qualité et de sécurité.\n\nAu quotidien, vous intervenez sur des activités de magasinage et participez au contrôle qualité des produits, notamment des fruits et des jus.\n\nVos Principales Missions\n\n• Réceptionner, identifier, contrôler et ranger les marchandises.\n• Assurer les opérations de chargement et de déchargement des véhicules.\n• Réaliser des contrôles qualité sur les produits : vérification du calibre et du diamètre des fruits, contrôle de leur couleur et de leur aspect visuel, mesure de l'acidité des jus de fruits, etc.\n• Identifier et signaler les éventuelles anomalies ou non-conformités.\n• Enregistrer et valider les opérations dans nos logiciels internes.\n• Assurer le suivi des marchandises et des supports palettes.\n• Gérer les priorités et les imprévus dans le respect des procédures internes.\n• Veiller au respect des consignes de sécurité, d'hygiène et de qualité.\n\nUne formation pourra vous être proposée pour vous accompagner dans la réalisation de ces contrôles et vous permettre de développer de nouvelles compétences.\n\nProfil recherché\n\nTitulaire du Caces 1 et 3 avec de l'experience.\n\nVolontaire, dynamique, autonome et doté(e) d'un bon relationnel, vous savez allier efficacité, organisation et rigueur dans votre travail.\n\nDoté d'un réel goût pour votre métier, d’une forte capacité d'adaptation ainsi que d'un excellent sens du service, vous avez à cœur d'évoluer dans une entreprise dynamique et familiale ? Alors ce poste est fait pour vous !\n\nRéf: a02d5ac0-13bd-4882-8791-57163fd9d8f2",
-   "liens": [
-    {
-     "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/magasinier-contr%C3%B4leur-qualit%C3%A9-f-h-at-groupe-primever-4504941268"
-    }
-   ],
-   "premiere_vue": "2026-12-24",
-   "derniere_vue": "2026-12-31",
-   "agro": false,
-   "lat": 43.3844,
-   "lon": 3.6441,
-   "commune": "Sète"
-  },
-  {
    "id": "c71d50e94de4",
    "titre": "Responsable QHSE en secteur industriel (F/H)",
    "entreprise": "DMS Imaging | DMS Group",
@@ -329,6 +306,29 @@
    "commune": "Gallargues-le-Montueux"
   },
   {
+   "id": "ba7fad5ac76b",
+   "titre": "Magasinier/Contrôleur qualité F/H",
+   "entreprise": "GROUPE PRIMEVER",
+   "lieu": "Sète",
+   "contrat": "",
+   "salaire": "",
+   "date_pub": "2026-12-23",
+   "extrait": "",
+   "description": "L'entreprise\n\nLeader de son marché, le Groupe PRIMEVER développe des solutions dans les domaines du transport et de la logistique auprès de ses clients, concentrés sur deux secteurs d’activités particuliers : Le primeur (fruits/légumes) et l’industriel.\n\nLe Groupe familial se positionne comme un partenaire majeur au service du développement de ses clients, capable d’intervenir sur l’ensemble de la chaîne logistique.\n\nFort de sa position de leader en France, Primever a développé son activité de transport international grâce aux filiales Primever International et Europe. Son ambition ? Devenir le numéro 1 européen du transport de fruits et légumes en froid dirigé.\n\nRejoindre PRIMEVER, c’est intégrer un Groupe familial d'environ 3500 collaborateurs et plus de 60 sites, fort de ses valeurs et en plein développement grâce à l’implication quotidienne de son personnel.\n\nRejoignez-nous !\n\nDescription du poste\n\nDans le cadre du développement de nos activités, notre société recrute un Magasinier/Contrôle Qualité (F/H) en CDI à Sète (34).\n\nVotre mission ? Assurer la réception, le contrôle et la gestion des marchandises, tout en veillant au respect de nos exigences de qualité et de sécurité.\n\nAu quotidien, vous intervenez sur des activités de magasinage et participez au contrôle qualité des produits, notamment des fruits et des jus.\n\nVos Principales Missions\n\n• Réceptionner, identifier, contrôler et ranger les marchandises.\n• Assurer les opérations de chargement et de déchargement des véhicules.\n• Réaliser des contrôles qualité sur les produits : vérification du calibre et du diamètre des fruits, contrôle de leur couleur et de leur aspect visuel, mesure de l'acidité des jus de fruits, etc.\n• Identifier et signaler les éventuelles anomalies ou non-conformités.\n• Enregistrer et valider les opérations dans nos logiciels internes.\n• Assurer le suivi des marchandises et des supports palettes.\n• Gérer les priorités et les imprévus dans le respect des procédures internes.\n• Veiller au respect des consignes de sécurité, d'hygiène et de qualité.\n\nUne formation pourra vous être proposée pour vous accompagner dans la réalisation de ces contrôles et vous permettre de développer de nouvelles compétences.\n\nProfil recherché\n\nTitulaire du Caces 1 et 3 avec de l'experience.\n\nVolontaire, dynamique, autonome et doté(e) d'un bon relationnel, vous savez allier efficacité, organisation et rigueur dans votre travail.\n\nDoté d'un réel goût pour votre métier, d’une forte capacité d'adaptation ainsi que d'un excellent sens du service, vous avez à cœur d'évoluer dans une entreprise dynamique et familiale ? Alors ce poste est fait pour vous !\n\nRéf: a02d5ac0-13bd-4882-8791-57163fd9d8f2",
+   "liens": [
+    {
+     "source": "LinkedIn",
+     "url": "https://fr.linkedin.com/jobs/view/magasinier-contr%C3%B4leur-qualit%C3%A9-f-h-at-groupe-primever-4504941268"
+    }
+   ],
+   "premiere_vue": "2026-12-24",
+   "derniere_vue": "2026-12-31",
+   "agro": false,
+   "lat": 43.3844,
+   "lon": 3.6441,
+   "commune": "Sète"
+  },
+  {
    "id": "994936a34a06",
    "titre": "Assistant Qualité H/F",
    "entreprise": "Ugecam Occitanie",
@@ -345,34 +345,11 @@
     }
    ],
    "premiere_vue": "2026-12-23",
-   "derniere_vue": "2026-12-30",
+   "derniere_vue": "2026-12-31",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
    "commune": "Montpellier"
-  },
-  {
-   "id": "1294806d97b8",
-   "titre": "Technicien.ne de laboratoire (H/F)",
-   "entreprise": "MAISON JEANJEAN",
-   "lieu": "Saint-Félix-de-Lodez",
-   "contrat": "",
-   "salaire": "",
-   "date_pub": "2026-12-22",
-   "extrait": "",
-   "description": "RESPONSABILITÉS :\nRattaché(e) au Directeur des Vins, vous jouez un rôle essentiel dans le contrôle de la qualité de nos vins et la fiabilité des résultats analytiques. Vous travaillez en étroite collaboration avec les services Qualité, Achats Vins, Chais et Conditionnement. À ce titre, vos principales missions sont les suivantes : - Réaliser les analyses en laboratoire - Garantir la fiabilité des analyses et le bon fonctionnement des équipements - Participer au contrôle qualité et à la sécurité alimentaire - Assurer la communication et la traçabilité des résultats - Contribuer au bon fonctionnement du service\nPROFIL RECHERCHÉ :\nTitulaire d'une formation de niveau Bac+2 de type BTS dans le domaine des analyses de laboratoire, de la chimie ou équivalent, vous souhaitez mettre en pratique vos connaissances et développer vos compétences dans le secteur vitivinicole. Une première expérience en laboratoire, acquise dans le cadre d'un stage, d'une alternance ou d'un premier emploi, serait appréciée. Les profils juniors sont les bienvenus ! Idéalement, vous disposez de connaissances dans le domaine du vin et des analyses œnologiques. Pour réussir dans vos missions : - Vous maîtrisez les techniques d'analyse en laboratoire ainsi que les bonnes pratiques de manipulation ; - Vous êtes rigoureux(se), méthodique et organisé(e) ; - Vous êtes reconnu(e) pour votre fiabilité et votre sens du détail ; - Vous êtes à l'aise avec les outils informatiques ; - Vous appréciez le travail en équipe et les échanges avec différents interlocuteurs ; - Vous faites preuve de polyvalence, de curiosité et d'une réelle envie d'apprendre ; - Vous êtes sensibilisé(e) aux règles d'hygiène, de qualité et de sécurité alimentaire. Vous souhaitez évoluer dans un environnement alliant technicité, qualité et univers du vin ? Rejoignez-nous !\n• Profil recherché\n• Expérience : Débutant accepté",
-   "liens": [
-    {
-     "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/technicien-ne-de-laboratoire-h-f-4504639046"
-    }
-   ],
-   "premiere_vue": "2026-12-03",
-   "derniere_vue": "2026-12-31",
-   "agro": false,
-   "lat": 43.6595,
-   "lon": 3.4682,
-   "commune": "Saint-Félix-de-Lodez"
   },
   {
    "id": "e4025149e417",
@@ -398,6 +375,29 @@
    "commune": "Vergèze"
   },
   {
+   "id": "1294806d97b8",
+   "titre": "Technicien.ne de laboratoire (H/F)",
+   "entreprise": "MAISON JEANJEAN",
+   "lieu": "Saint-Félix-de-Lodez",
+   "contrat": "",
+   "salaire": "",
+   "date_pub": "2026-12-22",
+   "extrait": "",
+   "description": "RESPONSABILITÉS :\nRattaché(e) au Directeur des Vins, vous jouez un rôle essentiel dans le contrôle de la qualité de nos vins et la fiabilité des résultats analytiques. Vous travaillez en étroite collaboration avec les services Qualité, Achats Vins, Chais et Conditionnement. À ce titre, vos principales missions sont les suivantes : - Réaliser les analyses en laboratoire - Garantir la fiabilité des analyses et le bon fonctionnement des équipements - Participer au contrôle qualité et à la sécurité alimentaire - Assurer la communication et la traçabilité des résultats - Contribuer au bon fonctionnement du service\nPROFIL RECHERCHÉ :\nTitulaire d'une formation de niveau Bac+2 de type BTS dans le domaine des analyses de laboratoire, de la chimie ou équivalent, vous souhaitez mettre en pratique vos connaissances et développer vos compétences dans le secteur vitivinicole. Une première expérience en laboratoire, acquise dans le cadre d'un stage, d'une alternance ou d'un premier emploi, serait appréciée. Les profils juniors sont les bienvenus ! Idéalement, vous disposez de connaissances dans le domaine du vin et des analyses œnologiques. Pour réussir dans vos missions : - Vous maîtrisez les techniques d'analyse en laboratoire ainsi que les bonnes pratiques de manipulation ; - Vous êtes rigoureux(se), méthodique et organisé(e) ; - Vous êtes reconnu(e) pour votre fiabilité et votre sens du détail ; - Vous êtes à l'aise avec les outils informatiques ; - Vous appréciez le travail en équipe et les échanges avec différents interlocuteurs ; - Vous faites preuve de polyvalence, de curiosité et d'une réelle envie d'apprendre ; - Vous êtes sensibilisé(e) aux règles d'hygiène, de qualité et de sécurité alimentaire. Vous souhaitez évoluer dans un environnement alliant technicité, qualité et univers du vin ? Rejoignez-nous !\n• Profil recherché\n• Expérience : Débutant accepté",
+   "liens": [
+    {
+     "source": "LinkedIn",
+     "url": "https://fr.linkedin.com/jobs/view/technicien-ne-de-laboratoire-h-f-4504639046"
+    }
+   ],
+   "premiere_vue": "2026-12-03",
+   "derniere_vue": "2026-12-31",
+   "agro": false,
+   "lat": 43.6595,
+   "lon": 3.4682,
+   "commune": "Saint-Félix-de-Lodez"
+  },
+  {
    "id": "4964f45476d7",
    "titre": "Ingénieure/Ingénieur Qualification validation d'équipements et qualité",
    "entreprise": "Capgemini Engineering",
@@ -414,7 +414,7 @@
     }
    ],
    "premiere_vue": "2026-12-21",
-   "derniere_vue": "2026-12-30",
+   "derniere_vue": "2026-12-31",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -437,7 +437,7 @@
     }
    ],
    "premiere_vue": "2026-11-25",
-   "derniere_vue": "2026-12-30",
+   "derniere_vue": "2026-12-31",
    "agro": false,
    "lat": 43.3844,
    "lon": 3.6441,
@@ -529,7 +529,7 @@
     }
    ],
    "premiere_vue": "2026-12-16",
-   "derniere_vue": "2026-12-30",
+   "derniere_vue": "2026-12-31",
    "agro": false,
    "lat": 43.3178,
    "lon": 3.2909,
@@ -552,7 +552,7 @@
     }
    ],
    "premiere_vue": "2026-12-16",
-   "derniere_vue": "2026-12-30",
+   "derniere_vue": "2026-12-31",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -644,7 +644,7 @@
     }
    ],
    "premiere_vue": "2026-12-02",
-   "derniere_vue": "2026-12-30",
+   "derniere_vue": "2026-12-31",
    "agro": false,
    "lat": 43.6831,
    "lon": 3.8447,
@@ -667,7 +667,7 @@
     }
    ],
    "premiere_vue": "2026-12-14",
-   "derniere_vue": "2026-12-30",
+   "derniere_vue": "2026-12-31",
    "agro": false,
    "lat": 43.7596,
    "lon": 4.2675,
@@ -713,7 +713,7 @@
     }
    ],
    "premiere_vue": "2026-12-12",
-   "derniere_vue": "2026-12-30",
+   "derniere_vue": "2026-12-31",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -736,7 +736,7 @@
     }
    ],
    "premiere_vue": "2026-12-11",
-   "derniere_vue": "2026-12-30",
+   "derniere_vue": "2026-12-31",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -759,7 +759,7 @@
     }
    ],
    "premiere_vue": "2026-12-11",
-   "derniere_vue": "2026-12-30",
+   "derniere_vue": "2026-12-31",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -782,7 +782,7 @@
     }
    ],
    "premiere_vue": "2026-12-08",
-   "derniere_vue": "2026-12-30",
+   "derniere_vue": "2026-12-31",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
