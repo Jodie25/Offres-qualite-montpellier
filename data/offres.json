@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-30T22:23+00:00",
+ "maj": "2026-12-31T13:25+00:00",
  "centre": [
   43.5732,
   3.8329
@@ -23,7 +23,7 @@
     }
    ],
    "premiere_vue": "2026-12-04",
-   "derniere_vue": "2026-12-30",
+   "derniere_vue": "2026-12-31",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -53,6 +53,29 @@
    "commune": "Montpellier"
   },
   {
+   "id": "c79443a8036d",
+   "titre": "ASSISTANT(E) CONTRÔLEUR QUALITÉ INDUSTRIEL (H/F)",
+   "entreprise": "Randstad",
+   "lieu": "34 - Saint-Jean-de-Védas",
+   "contrat": "CDD - 3 Mois",
+   "salaire": "",
+   "date_pub": "2026-12-29",
+   "extrait": "Notre client situé à SAINT JEAN DE VEDAS est une entreprise se consacrant à la fabrication de produits métalliques, sans inclure les machines et les équipements. Pourquoi rejoindre cette entreprise ? Notre client est une entreprise en croissance qui prône des valeurs humaines fortes et offre des défis excitants. Si vous recherchez une entreprise avec une mentalité tournée vers l'avenir et soucieus",
+   "description": "Notre client situé à SAINT JEAN DE VEDAS est une entreprise se consacrant à la fabrication de produits métalliques, sans inclure les machines et les équipements.\nPourquoi rejoindre cette entreprise ?\nNotre client est une entreprise en croissance qui prône des valeurs humaines fortes et offre des défis excitants. Si vous recherchez une entreprise avec une mentalité tournée vers l'avenir et soucieuse de ses employés, vous pouvez envisager cette opportunité.Quelle influence exercerez-vous en tant qu'Assistant(e) contrôleur qualité (F/H) ?\nVous garantissez la conformité des processus opérationnels et accompagnez les équipes dans le déploiement des exigences qualité et sécurité sur le terrain\nVous réalisez des audits internes en atelier et en entrepôt afin d'évaluer l'application des procédures relatives aux EPI à la consignation et au stockage\nVous mettez à jour simplifiez et formalisez les procédures modes opératoires et consignes de sécurité applicables aux postes de travail\nVous identifiez les écarts analysez leurs causes avec les équipes opérationnelles et pilotez la mise en œuvre des actions correctives\nVous contrôlez l'actualisation des registres obligatoires relatifs aux habilitations aux CACES aux vérifications périodiques et aux accueils sécurité\nVous sensibilisez les opérateurs et opératrices ainsi que les responsables d'équipe aux exigences de la norme ISO 45001\n\nEt voici les modalités de l'offre :\n- Contrat: CDD\n\n- Durée: 3/mois\n\n- Salaire: 32000 euros/an à plus selon profil",
+   "liens": [
+    {
+     "source": "France Travail",
+     "url": "https://candidat.francetravail.fr/offres/recherche/detail/0124613"
+    }
+   ],
+   "premiere_vue": "2026-12-29",
+   "derniere_vue": "2026-12-31",
+   "agro": false,
+   "lat": 43.5732,
+   "lon": 3.8329,
+   "commune": "Saint-Jean-de-Védas"
+  },
+  {
    "id": "3cb512cb12d1",
    "titre": "Ingénieur Qualité Fournisseur f/h",
    "entreprise": "Zimmer Biomet",
@@ -76,27 +99,27 @@
    "commune": "Montpellier"
   },
   {
-   "id": "c79443a8036d",
-   "titre": "ASSISTANT(E) CONTRÔLEUR QUALITÉ INDUSTRIEL (H/F)",
-   "entreprise": "Randstad",
-   "lieu": "34 - Saint-Jean-de-Védas",
-   "contrat": "CDD - 3 Mois",
+   "id": "e603b88cc1d1",
+   "titre": "Technicien.ne de laboratoire (H/F)",
+   "entreprise": "AdVini",
+   "lieu": "Saint-Félix-de-Lodez",
+   "contrat": "",
    "salaire": "",
-   "date_pub": "2026-12-29",
-   "extrait": "Notre client situé à SAINT JEAN DE VEDAS est une entreprise se consacrant à la fabrication de produits métalliques, sans inclure les machines et les équipements. Pourquoi rejoindre cette entreprise ? Notre client est une entreprise en croissance qui prône des valeurs humaines fortes et offre des défis excitants. Si vous recherchez une entreprise avec une mentalité tournée vers l'avenir et soucieus",
-   "description": "Notre client situé à SAINT JEAN DE VEDAS est une entreprise se consacrant à la fabrication de produits métalliques, sans inclure les machines et les équipements.\nPourquoi rejoindre cette entreprise ?\nNotre client est une entreprise en croissance qui prône des valeurs humaines fortes et offre des défis excitants. Si vous recherchez une entreprise avec une mentalité tournée vers l'avenir et soucieuse de ses employés, vous pouvez envisager cette opportunité.Quelle influence exercerez-vous en tant qu'Assistant(e) contrôleur qualité (F/H) ?\nVous garantissez la conformité des processus opérationnels et accompagnez les équipes dans le déploiement des exigences qualité et sécurité sur le terrain\nVous réalisez des audits internes en atelier et en entrepôt afin d'évaluer l'application des procédures relatives aux EPI à la consignation et au stockage\nVous mettez à jour simplifiez et formalisez les procédures modes opératoires et consignes de sécurité applicables aux postes de travail\nVous identifiez les écarts analysez leurs causes avec les équipes opérationnelles et pilotez la mise en œuvre des actions correctives\nVous contrôlez l'actualisation des registres obligatoires relatifs aux habilitations aux CACES aux vérifications périodiques et aux accueils sécurité\nVous sensibilisez les opérateurs et opératrices ainsi que les responsables d'équipe aux exigences de la norme ISO 45001\n\nEt voici les modalités de l'offre :\n- Contrat: CDD\n\n- Durée: 3/mois\n\n- Salaire: 32000 euros/an à plus selon profil",
+   "date_pub": "2026-12-28",
+   "extrait": "",
+   "description": "À propos de nous\n\nMaison Jeanjean (92M€ de CA et 150 collaborateurs), filiale historique d’AdVini (270M€, 950 pers.), est une société ancrée dans le Languedoc depuis 6 générations portant des valeurs fortes : passion, convivialité, qualité, esprit famille, esprit pionnier. Maison Jeanjean commercialise une large gamme de vins des différentes appellations de la région, issus à la fois du négoce et des domaines & châteaux, grâce à des liens durables avec de nombreuses caves partenaires. Elle est reconnue pour son expertise et son savoir-faire par ses clients dont l’éventail est vaste : CHR, grossistes, grande distribution, hard-discount, tant en France qu’à l’Export.\n\nPlus d’informations sur www.advini.com\n\nMission\n\nRattaché(e) au Directeur des Vins, vous jouez un rôle essentiel dans le contrôle de la qualité de nos vins et la fiabilité des résultats analytiques. Vous travaillez en étroite collaboration avec les services Qualité, Achats Vins, Chais et Conditionnement.\n\nÀ ce titre, vos principales missions sont les suivantes :\n\nRéaliser Les Analyses En Laboratoire\n\n• Réceptionner et répartir les échantillons prélevés aux différentes étapes du processus de production ;\n• Réaliser les analyses conformément aux plans de contrôle et aux modes opératoires en vigueur, dans le respect des délais impartis ;\n• Préparer les produits et réactifs nécessaires aux analyses ;\n• Saisir, éditer et vérifier la cohérence des résultats analytiques ;\n• Assurer la gestion et la mise à jour de l’échantillothèque.\n\nGarantir la fiabilité des analyses et le bon fonctionnement des équipements :\n\n• Assurer le suivi métrologique, la calibration et l’étalonnage des équipements du laboratoire et des infralyseurs de production ;\n• Contrôler la conformité et les durées de validité des produits, réactifs et solutions utilisés ;\n• Réaliser des analyses complémentaires en cas de résultats incohérents ;\n• Assurer l’entretien de premier niveau des équipements et coordonner les interventions des prestataires ;\n• Gérer les stocks de verrerie et de petit matériel de laboratoire.\n\nParticiper au contrôle qualité et à la sécurité alimentaire :\n\n• Assurer le contrôle qualité des produits finis au sein des ateliers de production ;\n• Participer à l’analyse des non-conformités et des réclamations ainsi qu’au suivi des actions correctives et préventives ;\n• Surveiller et maîtriser les points critiques liés à la sécurité alimentaire (HACCP) ;\n• Assurer les suivis qualité internes et externes ;\n• Veiller au respect des consignes d’hygiène, de sécurité et d’environnement.\n\nAssurer la communication et la traçabilité des résultats :\n\n• Communiquer les résultats analytiques aux différents services concernés ;\n• Alerter votre responsable en cas d’anomalie ou de dysfonctionnement ;\n• Garantir la traçabilité et l’archivage des analyses réalisées.\n\nContribuer Au Bon Fonctionnement Du Service\n\n• Veiller à la propreté, au rangement et à la sécurité du laboratoire ;\n• Participer à la prévention des risques d’intrusion et des actes de malveillance ;\n• Être force de proposition dans une démarche d’amélioration continue de la qualité, de l’hygiène et de la sécurité ;\n• Organiser la mise à disposition des échantillons auprès des différents services ;\n• Assurer le lien entre le laboratoire et le service administratif des Achats Vins, auquel vous consacrez environ 20 % de votre temps de travail en soutien opérationnel.\n\nProfil\n\nTitulaire d’une formation de niveau Bac+2 de type BTS dans le domaine des analyses de laboratoire, de la chimie ou équivalent, vous souhaitez mettre en pratique vos connaissances et développer vos compétences dans le secteur vitivinicole.\n\nUne première expérience en laboratoire, acquise dans le cadre d’un stage, d’une alternance ou d’un premier emploi, serait appréciée. Les profils juniors sont les bienvenus !\n\nIdéalement, vous disposez de connaissances dans le domaine du vin et des analyses œnologiques.\n\nPour Réussir Dans Vos Missions\n\n• Vous maîtrisez les techniques d’analyse en laboratoire ainsi que les bonnes pratiques de manipulation ;\n• Vous êtes rigoureux(se), méthodique et organisé(e) ;\n• Vous êtes reconnu(e) pour votre fiabilité et votre sens du détail ;\n• Vous êtes à l’aise avec les outils informatiques ;\n• Vous appréciez le travail en équipe et les échanges avec différents interlocuteurs ;\n• Vous faites preuve de polyvalence, de curiosité et d’une réelle envie d’apprendre ;\n• Vous êtes sensibilisé(e) aux règles d’hygiène, de qualité et de sécurité alimentaire.\n\nVous souhaitez évoluer dans un environnement alliant technicité, qualité et univers du vin ? Rejoignez-nous !\n\nRéférence de l'offre : 056abzjn5t",
    "liens": [
     {
-     "source": "France Travail",
-     "url": "https://candidat.francetravail.fr/offres/recherche/detail/0124613"
+     "source": "LinkedIn",
+     "url": "https://fr.linkedin.com/jobs/view/technicien-ne-de-laboratoire-h-f-at-advini-4504811841"
     }
    ],
-   "premiere_vue": "2026-12-29",
-   "derniere_vue": "2026-12-30",
+   "premiere_vue": "2026-12-02",
+   "derniere_vue": "2026-12-31",
    "agro": false,
-   "lat": 43.5732,
-   "lon": 3.8329,
-   "commune": "Saint-Jean-de-Védas"
+   "lat": 43.6595,
+   "lon": 3.4682,
+   "commune": "Saint-Félix-de-Lodez"
   },
   {
    "id": "d20a8dd59f91",
@@ -115,30 +138,7 @@
     }
    ],
    "premiere_vue": "2026-12-22",
-   "derniere_vue": "2026-12-30",
-   "agro": false,
-   "lat": 43.6595,
-   "lon": 3.4682,
-   "commune": "Saint-Félix-de-Lodez"
-  },
-  {
-   "id": "e603b88cc1d1",
-   "titre": "Technicien.ne de laboratoire (H/F)",
-   "entreprise": "AdVini",
-   "lieu": "Saint-Félix-de-Lodez",
-   "contrat": "",
-   "salaire": "",
-   "date_pub": "2026-12-28",
-   "extrait": "",
-   "description": "À propos de nous\n\nMaison Jeanjean (92M€ de CA et 150 collaborateurs), filiale historique d’AdVini (270M€, 950 pers.), est une société ancrée dans le Languedoc depuis 6 générations portant des valeurs fortes : passion, convivialité, qualité, esprit famille, esprit pionnier. Maison Jeanjean commercialise une large gamme de vins des différentes appellations de la région, issus à la fois du négoce et des domaines & châteaux, grâce à des liens durables avec de nombreuses caves partenaires. Elle est reconnue pour son expertise et son savoir-faire par ses clients dont l’éventail est vaste : CHR, grossistes, grande distribution, hard-discount, tant en France qu’à l’Export.\n\nPlus d’informations sur www.advini.com\n\nMission\n\nRattaché(e) au Directeur des Vins, vous jouez un rôle essentiel dans le contrôle de la qualité de nos vins et la fiabilité des résultats analytiques. Vous travaillez en étroite collaboration avec les services Qualité, Achats Vins, Chais et Conditionnement.\n\nÀ ce titre, vos principales missions sont les suivantes :\n\nRéaliser Les Analyses En Laboratoire\n\n• Réceptionner et répartir les échantillons prélevés aux différentes étapes du processus de production ;\n• Réaliser les analyses conformément aux plans de contrôle et aux modes opératoires en vigueur, dans le respect des délais impartis ;\n• Préparer les produits et réactifs nécessaires aux analyses ;\n• Saisir, éditer et vérifier la cohérence des résultats analytiques ;\n• Assurer la gestion et la mise à jour de l’échantillothèque.\n\nGarantir la fiabilité des analyses et le bon fonctionnement des équipements :\n\n• Assurer le suivi métrologique, la calibration et l’étalonnage des équipements du laboratoire et des infralyseurs de production ;\n• Contrôler la conformité et les durées de validité des produits, réactifs et solutions utilisés ;\n• Réaliser des analyses complémentaires en cas de résultats incohérents ;\n• Assurer l’entretien de premier niveau des équipements et coordonner les interventions des prestataires ;\n• Gérer les stocks de verrerie et de petit matériel de laboratoire.\n\nParticiper au contrôle qualité et à la sécurité alimentaire :\n\n• Assurer le contrôle qualité des produits finis au sein des ateliers de production ;\n• Participer à l’analyse des non-conformités et des réclamations ainsi qu’au suivi des actions correctives et préventives ;\n• Surveiller et maîtriser les points critiques liés à la sécurité alimentaire (HACCP) ;\n• Assurer les suivis qualité internes et externes ;\n• Veiller au respect des consignes d’hygiène, de sécurité et d’environnement.\n\nAssurer la communication et la traçabilité des résultats :\n\n• Communiquer les résultats analytiques aux différents services concernés ;\n• Alerter votre responsable en cas d’anomalie ou de dysfonctionnement ;\n• Garantir la traçabilité et l’archivage des analyses réalisées.\n\nContribuer Au Bon Fonctionnement Du Service\n\n• Veiller à la propreté, au rangement et à la sécurité du laboratoire ;\n• Participer à la prévention des risques d’intrusion et des actes de malveillance ;\n• Être force de proposition dans une démarche d’amélioration continue de la qualité, de l’hygiène et de la sécurité ;\n• Organiser la mise à disposition des échantillons auprès des différents services ;\n• Assurer le lien entre le laboratoire et le service administratif des Achats Vins, auquel vous consacrez environ 20 % de votre temps de travail en soutien opérationnel.\n\nProfil\n\nTitulaire d’une formation de niveau Bac+2 de type BTS dans le domaine des analyses de laboratoire, de la chimie ou équivalent, vous souhaitez mettre en pratique vos connaissances et développer vos compétences dans le secteur vitivinicole.\n\nUne première expérience en laboratoire, acquise dans le cadre d’un stage, d’une alternance ou d’un premier emploi, serait appréciée. Les profils juniors sont les bienvenus !\n\nIdéalement, vous disposez de connaissances dans le domaine du vin et des analyses œnologiques.\n\nPour Réussir Dans Vos Missions\n\n• Vous maîtrisez les techniques d’analyse en laboratoire ainsi que les bonnes pratiques de manipulation ;\n• Vous êtes rigoureux(se), méthodique et organisé(e) ;\n• Vous êtes reconnu(e) pour votre fiabilité et votre sens du détail ;\n• Vous êtes à l’aise avec les outils informatiques ;\n• Vous appréciez le travail en équipe et les échanges avec différents interlocuteurs ;\n• Vous faites preuve de polyvalence, de curiosité et d’une réelle envie d’apprendre ;\n• Vous êtes sensibilisé(e) aux règles d’hygiène, de qualité et de sécurité alimentaire.\n\nVous souhaitez évoluer dans un environnement alliant technicité, qualité et univers du vin ? Rejoignez-nous !\n\nRéférence de l'offre : 056abzjn5t",
-   "liens": [
-    {
-     "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/technicien-ne-de-laboratoire-h-f-at-advini-4504811841"
-    }
-   ],
-   "premiere_vue": "2026-12-02",
-   "derniere_vue": "2026-12-30",
+   "derniere_vue": "2026-12-31",
    "agro": false,
    "lat": 43.6595,
    "lon": 3.4682,
@@ -161,7 +161,7 @@
     }
    ],
    "premiere_vue": "2026-12-23",
-   "derniere_vue": "2026-12-30",
+   "derniere_vue": "2026-12-31",
    "agro": false,
    "lat": 43.6667,
    "lon": 4.201,
@@ -184,7 +184,7 @@
     }
    ],
    "premiere_vue": "2026-12-23",
-   "derniere_vue": "2026-12-30",
+   "derniere_vue": "2026-12-31",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -207,7 +207,7 @@
     }
    ],
    "premiere_vue": "2026-12-25",
-   "derniere_vue": "2026-12-30",
+   "derniere_vue": "2026-12-31",
    "agro": true,
    "lat": 43.61,
    "lon": 3.8742,
@@ -230,7 +230,7 @@
     }
    ],
    "premiere_vue": "2026-12-25",
-   "derniere_vue": "2026-12-30",
+   "derniere_vue": "2026-12-31",
    "agro": true,
    "lat": 43.6667,
    "lon": 4.201,
@@ -283,29 +283,6 @@
    "commune": "Montpellier"
   },
   {
-   "id": "c71d50e94de4",
-   "titre": "Responsable QHSE en secteur industriel (F/H)",
-   "entreprise": "DMS Imaging | DMS Group",
-   "lieu": "Gallargues-le-Montueux",
-   "contrat": "",
-   "salaire": "",
-   "date_pub": "2026-12-23",
-   "extrait": "",
-   "description": "Le rôle\nAPELEM / DMS Group recrute un(e) Responsable QHSE , rattaché(e) directement au Directeur des Opérations .\nUn poste clé au cœur des opérations , avec une forte proximité terrain et un impact direct sur la performance , dans un environnement industriel exigeant et engagé dans une démarche de progrès durable.\nVotre rôle\nLe Responsable QHSE définit, pilote et fait évoluer la politique et le système de management QHSE afin de garantir la conformité des produits, des processus et des activités de l'entreprise aux exigences applicables et de contribuer durablement à sa performance.\nIl assure le management et développe le pôle QHSE, structure les démarches de maîtrise des risques et d'amélioration continue et accompagne les métiers dans le développement de processus robustes et performants.\nIl conseille et alerte la Direction sur les enjeux, risques et opportunités QHSE et représente l'entreprise auprès des organismes et autorités relevant de son domaine.\nVos missions :\nPilotage du système QHSE\n• Définir et déployer les orientations QHSE en cohérence avec les objectifs de l'entreprise\n\n• Garantir la conformité et l'efficacité du système de management\n\n• Piloter les certifications, audits et inspections\n\n• Organiser l'évaluation de la performance QHSE et proposer les évolutions nécessaires\n\nMaîtrise des risques et conformité\n• Garantir l'identification et la maîtrise des risques QHSE\n\n• Assurer la veille et la prise en compte des exigences applicables\n\n• Arbitrer les situations présentant des enjeux significatifs de conformité ou de sécurité\n\n• Exercer un rôle d'alerte auprès de la Direction\n\nPerformance et amélioration continue\n• Exploiter les données, événements et retours d'expérience pour définir les priorités d'amélioration\n\n• Piloter les démarches d'amélioration à enjeux significatifs\n\n• Promouvoir la résolution structurée des problèmes et la maîtrise des causes racines\n\n• Évaluer l'efficacité des dispositifs QHSE\n\nManagement du pôle QHSE\n• Organiser et piloter l'activité du pôle\n\n• Définir les priorités et répartir les responsabilités\n\n• Manager les collaborateurs et développer leurs compétences et leur autonomie\n\n• Assurer la cohérence et la complémentarité des différents domaines du pôle\n\nAccompagnement et représentation\n• Conseiller la Direction et les responsables opérationnels\n\n• Accompagner les pilotes de processus dans la maîtrise de leurs enjeux QHSE\n\n• Représenter l'entreprise auprès des organismes, autorités et parties prenantes relevant de son domaine\n\n• Développer une culture QHSE partagée dans l'entreprise\n\nExpérience :\nVous justifiez de 5 ans d’expérience minimum sur un poste similaire dans l’industrie médicale, pharmaceutique ou technologique, avec une expertise avérée en management de la qualité et en conformité réglementaire.\nFormation :\nVous bénéficiez d'une formation Bac +5 ou équivalent en sciences de l’ingénieur ou QHSE.\nQualification :\nCompétences techniques\n• Connaissances approfondies des normes de Management de la Qualité et de l’Environnement : ISO 13485, ISO 9001, 21 CFR 820 (USA) et du règlement européen 2017/745\n\n• Connaissances générales des référentiels qualité : audit (ISO 19011), gestion des risques (ISO 14971), ISO 14001 et 45001…\n\n• Solide culture QHSE\n\n• Maîtrise des outils et méthodes de résolution de problèmes et d’amélioration continue.\n\n• Bonne compréhension des processus industriels et opérationnels.\n\n• Connaissances générales du fonctionnement des dispositifs à rayon X\n\n• Maîtrise de l'anglais professionnel.\n\n• Bonnes connaissances de l'ERP\n\n• Compétences managériales confirmées\n\nCompétences comportementales\n• Forte orientation terrain et résultats.\n\n• Capacité d’écoute d’analyse et de synthèse.\n\n• Leadership d’influence et posture de partenaire des opérationnels.\n\n• Esprit critique, pragmatisme et pédagogie.\n\n• Capacité à fédérer durablement autour de l’amélioration continue.\n\nDéroulement des entretiens\n• Etude de votre CV - la Lettre de motivation est facultative\n\n• Entretien téléphonique (ou via teams) pour en savoir plus sur vous et en dire plus sur nous\n\n• Entretien avec le Directeur des Opérations et membres de l’équipe, visite du site\n\n• Entretien pour rencontrer la DRH",
-   "liens": [
-    {
-     "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/responsable-qhse-en-secteur-industriel-f-h-at-dms-imaging-dms-group-4504926328"
-    }
-   ],
-   "premiere_vue": "2026-12-09",
-   "derniere_vue": "2026-12-30",
-   "agro": false,
-   "lat": 43.7137,
-   "lon": 4.1708,
-   "commune": "Gallargues-le-Montueux"
-  },
-  {
    "id": "ba7fad5ac76b",
    "titre": "Magasinier/Contrôleur qualité F/H",
    "entreprise": "GROUPE PRIMEVER",
@@ -322,11 +299,34 @@
     }
    ],
    "premiere_vue": "2026-12-24",
-   "derniere_vue": "2026-12-30",
+   "derniere_vue": "2026-12-31",
    "agro": false,
    "lat": 43.3844,
    "lon": 3.6441,
    "commune": "Sète"
+  },
+  {
+   "id": "c71d50e94de4",
+   "titre": "Responsable QHSE en secteur industriel (F/H)",
+   "entreprise": "DMS Imaging | DMS Group",
+   "lieu": "Gallargues-le-Montueux",
+   "contrat": "",
+   "salaire": "",
+   "date_pub": "2026-12-23",
+   "extrait": "",
+   "description": "Le rôle\nAPELEM / DMS Group recrute un(e) Responsable QHSE , rattaché(e) directement au Directeur des Opérations .\nUn poste clé au cœur des opérations , avec une forte proximité terrain et un impact direct sur la performance , dans un environnement industriel exigeant et engagé dans une démarche de progrès durable.\nVotre rôle\nLe Responsable QHSE définit, pilote et fait évoluer la politique et le système de management QHSE afin de garantir la conformité des produits, des processus et des activités de l'entreprise aux exigences applicables et de contribuer durablement à sa performance.\nIl assure le management et développe le pôle QHSE, structure les démarches de maîtrise des risques et d'amélioration continue et accompagne les métiers dans le développement de processus robustes et performants.\nIl conseille et alerte la Direction sur les enjeux, risques et opportunités QHSE et représente l'entreprise auprès des organismes et autorités relevant de son domaine.\nVos missions :\nPilotage du système QHSE\n• Définir et déployer les orientations QHSE en cohérence avec les objectifs de l'entreprise\n\n• Garantir la conformité et l'efficacité du système de management\n\n• Piloter les certifications, audits et inspections\n\n• Organiser l'évaluation de la performance QHSE et proposer les évolutions nécessaires\n\nMaîtrise des risques et conformité\n• Garantir l'identification et la maîtrise des risques QHSE\n\n• Assurer la veille et la prise en compte des exigences applicables\n\n• Arbitrer les situations présentant des enjeux significatifs de conformité ou de sécurité\n\n• Exercer un rôle d'alerte auprès de la Direction\n\nPerformance et amélioration continue\n• Exploiter les données, événements et retours d'expérience pour définir les priorités d'amélioration\n\n• Piloter les démarches d'amélioration à enjeux significatifs\n\n• Promouvoir la résolution structurée des problèmes et la maîtrise des causes racines\n\n• Évaluer l'efficacité des dispositifs QHSE\n\nManagement du pôle QHSE\n• Organiser et piloter l'activité du pôle\n\n• Définir les priorités et répartir les responsabilités\n\n• Manager les collaborateurs et développer leurs compétences et leur autonomie\n\n• Assurer la cohérence et la complémentarité des différents domaines du pôle\n\nAccompagnement et représentation\n• Conseiller la Direction et les responsables opérationnels\n\n• Accompagner les pilotes de processus dans la maîtrise de leurs enjeux QHSE\n\n• Représenter l'entreprise auprès des organismes, autorités et parties prenantes relevant de son domaine\n\n• Développer une culture QHSE partagée dans l'entreprise\n\nExpérience :\nVous justifiez de 5 ans d’expérience minimum sur un poste similaire dans l’industrie médicale, pharmaceutique ou technologique, avec une expertise avérée en management de la qualité et en conformité réglementaire.\nFormation :\nVous bénéficiez d'une formation Bac +5 ou équivalent en sciences de l’ingénieur ou QHSE.\nQualification :\nCompétences techniques\n• Connaissances approfondies des normes de Management de la Qualité et de l’Environnement : ISO 13485, ISO 9001, 21 CFR 820 (USA) et du règlement européen 2017/745\n\n• Connaissances générales des référentiels qualité : audit (ISO 19011), gestion des risques (ISO 14971), ISO 14001 et 45001…\n\n• Solide culture QHSE\n\n• Maîtrise des outils et méthodes de résolution de problèmes et d’amélioration continue.\n\n• Bonne compréhension des processus industriels et opérationnels.\n\n• Connaissances générales du fonctionnement des dispositifs à rayon X\n\n• Maîtrise de l'anglais professionnel.\n\n• Bonnes connaissances de l'ERP\n\n• Compétences managériales confirmées\n\nCompétences comportementales\n• Forte orientation terrain et résultats.\n\n• Capacité d’écoute d’analyse et de synthèse.\n\n• Leadership d’influence et posture de partenaire des opérationnels.\n\n• Esprit critique, pragmatisme et pédagogie.\n\n• Capacité à fédérer durablement autour de l’amélioration continue.\n\nDéroulement des entretiens\n• Etude de votre CV - la Lettre de motivation est facultative\n\n• Entretien téléphonique (ou via teams) pour en savoir plus sur vous et en dire plus sur nous\n\n• Entretien avec le Directeur des Opérations et membres de l’équipe, visite du site\n\n• Entretien pour rencontrer la DRH",
+   "liens": [
+    {
+     "source": "LinkedIn",
+     "url": "https://fr.linkedin.com/jobs/view/responsable-qhse-en-secteur-industriel-f-h-at-dms-imaging-dms-group-4504926328"
+    }
+   ],
+   "premiere_vue": "2026-12-09",
+   "derniere_vue": "2026-12-31",
+   "agro": false,
+   "lat": 43.7137,
+   "lon": 4.1708,
+   "commune": "Gallargues-le-Montueux"
   },
   {
    "id": "994936a34a06",
@@ -352,29 +352,6 @@
    "commune": "Montpellier"
   },
   {
-   "id": "e4025149e417",
-   "titre": "Auditeur(rice) Qualité - CDD",
-   "entreprise": "Eurofins ADME BIOANALYSES",
-   "lieu": "Vergèze",
-   "contrat": "",
-   "salaire": "",
-   "date_pub": "2026-12-22",
-   "extrait": "",
-   "description": "Dans le cadre d'un contrat à durée déterminée (CDD), nous recherchons un(e) Auditeur(trice) Qualité pour rejoindre notre équipe.\nVous êtes rattaché(e) à la Responsable Assurance Qualité sur le plan hiérarchique.\n\nMissions\nDans le cadre de vos missions,\n• vous assistez la Responsable Assurance Qualité dans l’application des principes des Bonnes Pratiques de Laboratoire et référentiels réglementaires internationaux ; européens et français dans le domaine de la pharmacie, la cosmétique et les médicaments vétérinaires.\n• vous réalisez les audits des dossiers d’études, des procédés et d’installation.\n• vous sensibilisez le personnel à l’assurance qualité.\n• vous participez activement au maintien et à l’amélioration du système de management de la qualité.\n• vous informez régulièrement le Responsable Assurance Qualité de l’avancement de votre travail et de toute déviation constatée.\n• vous proposez la création ou la modification des modes opératoires normalisés (procédures opératoires) en concertation avec le responsable Assurance Qualité.\n\nVotre parcours\nVous justifiez d’une expérience réussie dans une fonction similaire dans le domaine de la bioanalyse et des BPL.\n\nVotre formation\n• Vous avez une formation scientifique (bac+2 minimum) en immunochimie ou en chimie analytique avec une forte appétence pour le domaine de la Qualité\n• La maîtrise de l’anglais parlé et écrit et du Pack Office est indispensable.\n\nVos aptitudes et qualités personnelles\n• Vous êtes rigoureux(se) et avez le sens de l’éthique pour travailler dans un cadre réglementaire (BPL),\n• Vous avez une aisance relationnelle pour interagir avec différents interlocuteurs et aimez le travail en équipe,\n• Autonome, vous savez gérer votre temps pour déterminer les priorités des activités qui vous sont confiées,\n• Vous disposez d’un niveau d’énergie élevé et d’une capacité à travailler sous pression pour faire face aux situations changeantes.\n• Vous disposez d’une capacité à travailler sous pression pour faire face aux situations changeantes.\n\nContact\nSi vous êtes intéressé(e), merci d’adresser votre dossier candidature à : Catherine MAURY (catherine.maury@ba.eurofinseu.com)",
-   "liens": [
-    {
-     "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/auditeur-rice-qualit%C3%A9-cdd-at-eurofins-adme-bioanalyses-4505168737"
-    }
-   ],
-   "premiere_vue": "2026-12-22",
-   "derniere_vue": "2026-12-30",
-   "agro": false,
-   "lat": 43.7341,
-   "lon": 4.2332,
-   "commune": "Vergèze"
-  },
-  {
    "id": "1294806d97b8",
    "titre": "Technicien.ne de laboratoire (H/F)",
    "entreprise": "MAISON JEANJEAN",
@@ -391,11 +368,34 @@
     }
    ],
    "premiere_vue": "2026-12-03",
-   "derniere_vue": "2026-12-30",
+   "derniere_vue": "2026-12-31",
    "agro": false,
    "lat": 43.6595,
    "lon": 3.4682,
    "commune": "Saint-Félix-de-Lodez"
+  },
+  {
+   "id": "e4025149e417",
+   "titre": "Auditeur(rice) Qualité - CDD",
+   "entreprise": "Eurofins ADME BIOANALYSES",
+   "lieu": "Vergèze",
+   "contrat": "",
+   "salaire": "",
+   "date_pub": "2026-12-22",
+   "extrait": "",
+   "description": "Dans le cadre d'un contrat à durée déterminée (CDD), nous recherchons un(e) Auditeur(trice) Qualité pour rejoindre notre équipe.\nVous êtes rattaché(e) à la Responsable Assurance Qualité sur le plan hiérarchique.\n\nMissions\nDans le cadre de vos missions,\n• vous assistez la Responsable Assurance Qualité dans l’application des principes des Bonnes Pratiques de Laboratoire et référentiels réglementaires internationaux ; européens et français dans le domaine de la pharmacie, la cosmétique et les médicaments vétérinaires.\n• vous réalisez les audits des dossiers d’études, des procédés et d’installation.\n• vous sensibilisez le personnel à l’assurance qualité.\n• vous participez activement au maintien et à l’amélioration du système de management de la qualité.\n• vous informez régulièrement le Responsable Assurance Qualité de l’avancement de votre travail et de toute déviation constatée.\n• vous proposez la création ou la modification des modes opératoires normalisés (procédures opératoires) en concertation avec le responsable Assurance Qualité.\n\nVotre parcours\nVous justifiez d’une expérience réussie dans une fonction similaire dans le domaine de la bioanalyse et des BPL.\n\nVotre formation\n• Vous avez une formation scientifique (bac+2 minimum) en immunochimie ou en chimie analytique avec une forte appétence pour le domaine de la Qualité\n• La maîtrise de l’anglais parlé et écrit et du Pack Office est indispensable.\n\nVos aptitudes et qualités personnelles\n• Vous êtes rigoureux(se) et avez le sens de l’éthique pour travailler dans un cadre réglementaire (BPL),\n• Vous avez une aisance relationnelle pour interagir avec différents interlocuteurs et aimez le travail en équipe,\n• Autonome, vous savez gérer votre temps pour déterminer les priorités des activités qui vous sont confiées,\n• Vous disposez d’un niveau d’énergie élevé et d’une capacité à travailler sous pression pour faire face aux situations changeantes.\n• Vous disposez d’une capacité à travailler sous pression pour faire face aux situations changeantes.\n\nContact\nSi vous êtes intéressé(e), merci d’adresser votre dossier candidature à : Catherine MAURY (catherine.maury@ba.eurofinseu.com)",
+   "liens": [
+    {
+     "source": "LinkedIn",
+     "url": "https://fr.linkedin.com/jobs/view/auditeur-rice-qualit%C3%A9-cdd-at-eurofins-adme-bioanalyses-4505168737"
+    }
+   ],
+   "premiere_vue": "2026-12-22",
+   "derniere_vue": "2026-12-31",
+   "agro": false,
+   "lat": 43.7341,
+   "lon": 4.2332,
+   "commune": "Vergèze"
   },
   {
    "id": "4964f45476d7",
@@ -460,7 +460,7 @@
     }
    ],
    "premiere_vue": "2026-12-17",
-   "derniere_vue": "2026-12-30",
+   "derniere_vue": "2026-12-31",
    "agro": false,
    "lat": 43.7341,
    "lon": 4.2332,
@@ -483,7 +483,7 @@
     }
    ],
    "premiere_vue": "2026-12-17",
-   "derniere_vue": "2026-12-30",
+   "derniere_vue": "2026-12-31",
    "agro": false,
    "lat": 43.3481,
    "lon": 3.2342,
@@ -833,75 +833,6 @@
    "lat": 43.3931,
    "lon": 3.3939,
    "commune": "Saint-Thibéry"
-  },
-  {
-   "id": "2e5362d4fc8e",
-   "titre": "Assistant(e) qualité et gestion des risques H/F",
-   "entreprise": "ELICS SERVICES HOLDING",
-   "lieu": "34 - Montpellier",
-   "contrat": "CDI",
-   "salaire": "Annuel de 25000.0 Euros à 28000.0 Euros",
-   "date_pub": "2026-12-10",
-   "extrait": "Le Groupe PROSENIORS est une entreprise spécialisée dans le maintien à domicile des personnes âgées et/ou en situation de handicap. Fondée en 2008, l'entreprise n'a eu de cesse de grandir et compte aujourd'hui 2500 salariés répartis dans une quarantaine d'agences et dans plus de 30 communes. Rejoindre le Groupe PROSENIORS, c'est rejoindre une entreprise : Ambitieuse, Engagée et Humaine. Sous la re",
-   "description": "Le Groupe PROSENIORS est une entreprise spécialisée dans le maintien à domicile des personnes âgées et/ou en situation de handicap. Fondée en 2008, l'entreprise n'a eu de cesse de grandir et compte aujourd'hui 2500 salariés répartis dans une quarantaine d'agences et dans plus de 30 communes.\nRejoindre le Groupe PROSENIORS, c'est rejoindre une entreprise : Ambitieuse, Engagée et Humaine.\nSous la responsabilité de la Responsable qualité et gestion des risques du Groupe, vous assurez le support administratif, documentaire et opérationnel de la démarche qualité et gestion des risques, fiabilisez les données de pilotage et facilitez la coordination entre la direction qualité et les agences.\nVos missions principales seront : Gestion documentaire :\n\nMettre en œuvre le projet de refonte de la base documentaire institutionnelle : Administrer la GED (indexation, classement, diffusion, archivage et suivi des versions), Mettre en forme les procédures, formulaires, comptes rendus, supports et organisations.\n\nApporter un appui documentaire aux évaluations HAS et aux audits internes ;\n\nParticiper à la rédaction des procédures spécifiques à la démarche qualité et gestion des risques.\n\nIndicateurs qualité et gestion des risques :\n\nAssurer, en lien avec les agences, un suivi hebdomadaire des événements indésirables (EIG, EI) ;\n\nAssurer un suivi de la traçabilité et du suivi des actions liées aux remontées terrains, en lien avec les agences ;\n\nMettre à jour les tableaux de bord des indicateurs trimestriels (EIG, EI, réclamations, indicateurs qualité, HAS, .) ;\n\nActualiser et suivre les bilans annuels de la qualité et gestion des risques ;\n\nRéaliser les déclarations NOVA (indicateurs de performance).\n\nEnquêtes de satisfaction :\n\nAssurer la mise en place des enquêtes annuelles de satisfaction (Satisfaction clients et QVCT)\nCommuniquer et suivre les résultats avec les agences\n\nAnimation et communication qualité :\n\nAnimation et pilotage de l'outil Qualité « Qualineo » (formation et accompagnement des équipes, veille règlementaire, .) ;\n\nAssurer des formations qualité des nouveaux arrivants ;\n\nContribuer aux actions de communication du service qualité : créer les supports de sensibilisation, flash qualité, lettre d'information... ;\n\nParticiper aux audits qualité ;\n\nEn lien avec le chargé de missions, contribuer au suivi des évaluations HAS et des plans d'actions.\n\nPourquoi nous rejoindre ?- Une équipe bienveillante et accessible.\n\nUn environnement de travail simple, direct et sans superflu.\nUn cadre de travail sain et équilibré.\n\nDes avantages concrets au quotidien :- Tickets restaurant.\n\nUne mutuelle rapide, accessible et très efficace.\nPrévoyance.\n\nDe formation supérieure en management de la qualité, gestion des risques ou équivalent, vous justifiez d'une première expérience réussie dans une fonction qualité, de coordination ou de gestion documentaire.\nLa connaissance de Qualineo et/ou d'un logiciel métier tel que Ximi constitue un atout apprécié.\nVous êtes reconnu pour votre sens de l'organisation, votre méthodologie de travail et votre capacité à gérer efficacement les priorités dans un environnement exigeant.\nVous faites preuve d'un bon esprit d'analyse et de synthèse, vous permettant d'identifier les axes d'amélioration et de contribuer activement à la démarche qualité.\nVous êtes également reconnu pour votre écoute, votre disponibilité et votre capacité à collaborer avec des interlocuteurs variés.",
-   "liens": [
-    {
-     "source": "France Travail",
-     "url": "https://candidat.francetravail.fr/offres/recherche/detail/217NXPS"
-    }
-   ],
-   "premiere_vue": "2026-12-14",
-   "derniere_vue": "2026-12-30",
-   "agro": false,
-   "lat": 43.61,
-   "lon": 3.8742,
-   "commune": "Montpellier"
-  },
-  {
-   "id": "b8960a055cc3",
-   "titre": "Technicien de Laboratoire Contrôleur qualité F/H",
-   "entreprise": "ADEQUAT INTERIM",
-   "lieu": "30 - Aigues-Vives",
-   "contrat": "Intérim - 3 Mois",
-   "salaire": "Mensuel de 2251.0 Euros à 2750.0 Euros",
-   "date_pub": "2026-12-10",
-   "extrait": "Mission longue ou courte durée selon profil et disponibilité à Aigues Vives Notre agence Adéquat Gallargues recrute des nouveaux talents sur le poste Contrôleur qualité F/H pour son client spécialisé en recherche développement en biotechnologie Missions : -Sous la responsabilité du manager vous réalisez les analyses au sein du laboratoire contrôle Qualité. -Réaliser les tests physiques (pH,viscosi",
-   "description": "Mission longue ou courte durée selon profil et disponibilité à Aigues Vives\n\nNotre agence Adéquat Gallargues recrute des nouveaux talents sur le poste Contrôleur qualité F/H pour son client spécialisé en recherche développement en biotechnologie\n\nMissions :\n\n-Sous la responsabilité du manager vous réalisez les analyses au sein du laboratoire contrôle Qualité.\n\n-Réaliser les tests physiques (pH,viscosité, ganulométrie, densité,)\n\n-Réaliser les analyses des teneurs en matières actives (LC-UV)\n\nProfil : De formation BTS ou DUT minimum en Chimie/ Anabiotec, vous justifiez d'une première expérience réussie en laboratoire\n\nCompétences : LC-UV, test physique (pH, viscosité, ganulométrie, densité,), logiciel Chroméléon\n\nRémunération et avantages :\n- Taux horaire fixe + 10% de fin de mission + 10% de congés payés\n- Primes collective et/ou individuelle + participation aux bénéfices + CET 5%\n- Acompte de paye à la semaine si besoin,\n- Possibilité d'intégration rapide, de formation et d'évolution,\n- Bénéficiez d'aides et de services dédiés (mutuelle, logement, garde enfant, déplacement).\n\nPour toutes questions, vous pouvez nous joindre au ##.##.##.##.##",
-   "liens": [
-    {
-     "source": "France Travail",
-     "url": "https://candidat.francetravail.fr/offres/recherche/detail/217MPLY"
-    }
-   ],
-   "premiere_vue": "2026-12-10",
-   "derniere_vue": "2026-12-22",
-   "agro": false,
-   "lat": 43.7343,
-   "lon": 4.193,
-   "commune": "Aigues-Vives"
-  },
-  {
-   "id": "04cbdf7b09b9",
-   "titre": "Stage - Soutien au déploiement de dispositifs d’aide alimentaire de qualité pour les étudiants·es",
-   "entreprise": "Association Terre Étudiante Montpellier 3 (TÉM3)",
-   "lieu": "Montpellier",
-   "contrat": "",
-   "salaire": "",
-   "date_pub": "2026-12-10",
-   "extrait": "",
-   "description": "Qui sommes-nous ?\nTerre Étudiante Montpellier 3 est l’association étudiante de l’ Université de Montpellier Paul Valéry, engagée pour la protection de l’environnement et la solidarité inter-étudiante. Notre ambition est d’offrir à toute la communauté étudiante montpelliéraine et biterroise l'opportunité de s'organiser collectivement, pour dépasser le sentiment d'impuissance face aux crises actuelles, et faire reculer l’anxiété qui touche la jeunesse. Nous nous engageons donc à donner aux étudiants·es les moyens de concrétiser leurs idées et d’agir pour demain.\n\nContexte et objectif du stage\nDepuis septembre 2024, notre association organise des ventes hebdomadaires de paniers de fruits et légumes bio, locaux et de saison, à prix réduit pour les étudiants·es.\nÀ présent, nous souhaitons développer notre concept de deux manières :\n• Déployer le dispositif des paniers bio solidaires sur d’autres campus universitaires, dans la Région Occitanie et pourquoi pas ailleurs en France.\n• Proposer de nouveaux produits alimentaires autres que les fruits et légumes, par la mise en place d’un groupement d’acha t sur le campus\nCette mission pourra déboucher sur une offre d’alternance à la rentrée de septembre 2027.\n\nMissions\n• Appui à la coordination du projet des paniers bio solidaires pour les étudiants·es ;\n• Accompagnement de collectifs étudiants dans le déploiement de projets d’aide alimentaire de qualité sur leur campus ;\n• Réaliser une étude en vue de la mise en place d’un groupement d’achat de produits alimentaires de qualité sur le campus route de Mende de l’Université de Montpellier Paul Valéry.\n\nProfil recherché\nÉtudiant·e dans un cursus niveau bac+4/+5 , type master, en agronomie, sciences sociales, sciences politiques, gestion ou économie.\nLe ou la stagiaire devra faire preuve des capacités suivantes :\n• Participation à une dynamique collective,\n• Faire preuve de persévérance,\n• Organisation et aisance dans la gestion de projet,\n• Bonnes qualités rédactionnelles et oratoires,\n• Autonomie, rigueur et capacité d’initiative,\n• Intérêt pour la démocratie participative et notre système alimentaire.\n\nConditions du stage\n• Durée : 6 mois\n• Dates : de mars à août 2027\n• Lieu : Université de Montpellier Paul Valéry, campus route de Mende, à Montpellier\n• Horaires : 35h/semaine, 9h00-17h00, du lundi au vendredi\n• Télétravail possible\n• Gratification : selon la réglementation en vigueur (4,50 € / heure)\n• Encadrement : par le coordinateur de l’association\n﻿\nComment candidater ?\nEnvoyer CV et lettre de motivation à contact@tem3.org avant le 03/01/2027.",
-   "liens": [
-    {
-     "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/stage-soutien-au-d%C3%A9ploiement-de-dispositifs-d%E2%80%99aide-alimentaire-de-qualit%C3%A9-pour-les-%C3%A9tudiants%C2%B7es-at-association-terre-%C3%A9tudiante-montpellier-3-t%C3%A9m3-4500804360"
-    }
-   ],
-   "premiere_vue": "2026-12-10",
-   "derniere_vue": "2026-12-11",
-   "agro": true,
-   "lat": 43.61,
-   "lon": 3.8742,
-   "commune": "Montpellier"
   }
  ]
 }
