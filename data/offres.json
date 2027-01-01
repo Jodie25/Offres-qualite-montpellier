@@ -1,5 +1,5 @@
 {
- "maj": "2027-01-01T13:55+00:00",
+ "maj": "2027-01-01T18:28+00:00",
  "centre": [
   43.5732,
   3.8329
@@ -46,7 +46,7 @@
     }
    ],
    "premiere_vue": "2026-12-30",
-   "derniere_vue": "2026-12-31",
+   "derniere_vue": "2027-01-01",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -145,29 +145,6 @@
    "commune": "Saint-Félix-de-Lodez"
   },
   {
-   "id": "de7dc3ed8c03",
-   "titre": "Hygiene Specialist H/F/X",
-   "entreprise": "Mars",
-   "lieu": "Montpellier",
-   "contrat": "",
-   "salaire": "",
-   "date_pub": "2026-12-26",
-   "extrait": "",
-   "description": "Job Description:\n\nSegment : Royal Canin\n\nContrat : CDI/Permanent\n\nLocalisation : Aimargues, proche de Montpellier\n\nLa mission de l'Ingénieur Hygiène est de garantir la qualité sanitaire de nos produits et de protéger nos clients et consommateurs des risques microbiologiques.\n\nLe coordinateur hygiène est responsable du suivi et de la coordination de l’ensemble des actions correctives et préventives nécessaires pour atteindre et maintenir un statut hygiène et microbiologique du site optimal.\n\nQu'est-ce que l'on recherche ?\n\n• Master en ingénierie ou agroalimentaire ou similaire (Bac +5)\n• Maîtrise du français/anglais\n• Expérience en gestion de projet, Management du changement, Système qualité\n\nQuelles seront vos principales missions ?\n\n• Responsable du suivi du statut microbiologique du site (Environnement / Equipements).\n• S’assure de la conformité des programmes internes de sécurité alimentaire par rapport aux exigences demandées par les standards Qualité Mars, par les certifications externes telles que FSSC 22000 et par la réglementation européenne. Une présence terrain forte lors des activités de sanitation est essentielle pour assurer cette conformité.\n• Responsable, en cas d’incidents ou non-conformités en lien avec le statut microbiologique du site, de collecter les données, d’analyser les écarts, de diagnostiquer les causes à l’aide d’une méthode de résolution de problème, d’élaborer un plan d’actions correctives / préventives avec les interlocuteurs concernés et de mesurer son efficacité.\n• Réalise l’étude et l’identification d’écarts par rapport aux standards Qualité Mars en vigueur, propose des actions correctives à mettre en œuvre afin de résoudre les écarts et coordonne la mise en place des actions correctives avec les interlocuteurs concernés.\n• Réalise des audits afin de contrôler le respect des standards et des normes Qualité en vigueur sur les lignes de production et lors de modification ou d’installation de nouvel équipement.\n• Rédige et met à jour les procédures de sécurité alimentaire et documents relatifs aux normes qualité, en lien avec le statut microbiologique du site.\n• Est le point de contact principal avec le laboratoire d’analyses microbiologiques et vérifie la conformité des résultats obtenus.\n• Est le représentant du site au niveau européen Royal Canin.\n\nQuels sont les avantages chez Mars ?\n\n• Tu travailleras dans un environnement multiculturel (plus de 40 nationalités) et où ton chien sera le bienvenu et accueilli par plus de 100 autres chiens d’Associés!\n• Tu travailleras au sein d’un campus unique, aux portes de la Camargue, qui regroupe plus de 800 Associés travaillant pour: le siège international, la filiale française, deux laboratoires, un chenil et une chatterie avec plus de 200 chats & chiens, et enfin la plus importante usine du groupe Royal Canin\n• Des conditions de travail uniques et idéales pour devenir le leader de la santé par la nutrition animale !\n• Tu évolueras au cœur d’une usine de production innovante qui te proposera de te challenger au quotidien\n\nLes engagements RSE de Royal Canin, pour construire un monde meilleur pour demain :\n\n• Depuis 2015, aucun gaspillage à la décharge n'est effectué par les usines Royal Canin\n• Tous les produits Royal Canin manufacturés en Europe sont certifiés ISO 14001 du design à l’entrée des usines\n• Depuis 2017, Royal Canin soutient le programme K-DOG de l’institut Curie, qui forme les chiens à la détection des cancers du sein via l’olfaction.",
-   "liens": [
-    {
-     "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/hygiene-specialist-h-f-x-at-mars-4490594834"
-    }
-   ],
-   "premiere_vue": "2026-12-23",
-   "derniere_vue": "2027-01-01",
-   "agro": false,
-   "lat": 43.61,
-   "lon": 3.8742,
-   "commune": "Montpellier"
-  },
-  {
    "id": "c0f95b20fd89",
    "titre": "Hygiene Specialist H/F/X",
    "entreprise": "Mars",
@@ -189,6 +166,29 @@
    "lat": 43.6667,
    "lon": 4.201,
    "commune": "Aimargues"
+  },
+  {
+   "id": "de7dc3ed8c03",
+   "titre": "Hygiene Specialist H/F/X",
+   "entreprise": "Mars",
+   "lieu": "Montpellier",
+   "contrat": "",
+   "salaire": "",
+   "date_pub": "2026-12-26",
+   "extrait": "",
+   "description": "Job Description:\n\nSegment : Royal Canin\n\nContrat : CDI/Permanent\n\nLocalisation : Aimargues, proche de Montpellier\n\nLa mission de l'Ingénieur Hygiène est de garantir la qualité sanitaire de nos produits et de protéger nos clients et consommateurs des risques microbiologiques.\n\nLe coordinateur hygiène est responsable du suivi et de la coordination de l’ensemble des actions correctives et préventives nécessaires pour atteindre et maintenir un statut hygiène et microbiologique du site optimal.\n\nQu'est-ce que l'on recherche ?\n\n• Master en ingénierie ou agroalimentaire ou similaire (Bac +5)\n• Maîtrise du français/anglais\n• Expérience en gestion de projet, Management du changement, Système qualité\n\nQuelles seront vos principales missions ?\n\n• Responsable du suivi du statut microbiologique du site (Environnement / Equipements).\n• S’assure de la conformité des programmes internes de sécurité alimentaire par rapport aux exigences demandées par les standards Qualité Mars, par les certifications externes telles que FSSC 22000 et par la réglementation européenne. Une présence terrain forte lors des activités de sanitation est essentielle pour assurer cette conformité.\n• Responsable, en cas d’incidents ou non-conformités en lien avec le statut microbiologique du site, de collecter les données, d’analyser les écarts, de diagnostiquer les causes à l’aide d’une méthode de résolution de problème, d’élaborer un plan d’actions correctives / préventives avec les interlocuteurs concernés et de mesurer son efficacité.\n• Réalise l’étude et l’identification d’écarts par rapport aux standards Qualité Mars en vigueur, propose des actions correctives à mettre en œuvre afin de résoudre les écarts et coordonne la mise en place des actions correctives avec les interlocuteurs concernés.\n• Réalise des audits afin de contrôler le respect des standards et des normes Qualité en vigueur sur les lignes de production et lors de modification ou d’installation de nouvel équipement.\n• Rédige et met à jour les procédures de sécurité alimentaire et documents relatifs aux normes qualité, en lien avec le statut microbiologique du site.\n• Est le point de contact principal avec le laboratoire d’analyses microbiologiques et vérifie la conformité des résultats obtenus.\n• Est le représentant du site au niveau européen Royal Canin.\n\nQuels sont les avantages chez Mars ?\n\n• Tu travailleras dans un environnement multiculturel (plus de 40 nationalités) et où ton chien sera le bienvenu et accueilli par plus de 100 autres chiens d’Associés!\n• Tu travailleras au sein d’un campus unique, aux portes de la Camargue, qui regroupe plus de 800 Associés travaillant pour: le siège international, la filiale française, deux laboratoires, un chenil et une chatterie avec plus de 200 chats & chiens, et enfin la plus importante usine du groupe Royal Canin\n• Des conditions de travail uniques et idéales pour devenir le leader de la santé par la nutrition animale !\n• Tu évolueras au cœur d’une usine de production innovante qui te proposera de te challenger au quotidien\n\nLes engagements RSE de Royal Canin, pour construire un monde meilleur pour demain :\n\n• Depuis 2015, aucun gaspillage à la décharge n'est effectué par les usines Royal Canin\n• Tous les produits Royal Canin manufacturés en Europe sont certifiés ISO 14001 du design à l’entrée des usines\n• Depuis 2017, Royal Canin soutient le programme K-DOG de l’institut Curie, qui forme les chiens à la détection des cancers du sein via l’olfaction.",
+   "liens": [
+    {
+     "source": "LinkedIn",
+     "url": "https://fr.linkedin.com/jobs/view/hygiene-specialist-h-f-x-at-mars-4490594834"
+    }
+   ],
+   "premiere_vue": "2026-12-23",
+   "derniere_vue": "2027-01-01",
+   "agro": false,
+   "lat": 43.61,
+   "lon": 3.8742,
+   "commune": "Montpellier"
   },
   {
    "id": "debfbb5b43c0",
@@ -437,7 +437,7 @@
     }
    ],
    "premiere_vue": "2026-11-25",
-   "derniere_vue": "2026-12-31",
+   "derniere_vue": "2027-01-01",
    "agro": false,
    "lat": 43.3844,
    "lon": 3.6441,
