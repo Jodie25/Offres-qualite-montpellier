@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-31T18:04+00:00",
+ "maj": "2027-01-01T13:55+00:00",
  "centre": [
   43.5732,
   3.8329
@@ -23,7 +23,7 @@
     }
    ],
    "premiere_vue": "2026-12-04",
-   "derniere_vue": "2026-12-31",
+   "derniere_vue": "2027-01-01",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -69,7 +69,7 @@
     }
    ],
    "premiere_vue": "2026-12-29",
-   "derniere_vue": "2026-12-31",
+   "derniere_vue": "2027-01-01",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -115,7 +115,7 @@
     }
    ],
    "premiere_vue": "2026-12-22",
-   "derniere_vue": "2026-12-31",
+   "derniere_vue": "2027-01-01",
    "agro": false,
    "lat": 43.6595,
    "lon": 3.4682,
@@ -138,7 +138,7 @@
     }
    ],
    "premiere_vue": "2026-12-02",
-   "derniere_vue": "2026-12-31",
+   "derniere_vue": "2027-01-01",
    "agro": false,
    "lat": 43.6595,
    "lon": 3.4682,
@@ -161,7 +161,7 @@
     }
    ],
    "premiere_vue": "2026-12-23",
-   "derniere_vue": "2026-12-31",
+   "derniere_vue": "2027-01-01",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -184,7 +184,7 @@
     }
    ],
    "premiere_vue": "2026-12-23",
-   "derniere_vue": "2026-12-31",
+   "derniere_vue": "2027-01-01",
    "agro": false,
    "lat": 43.6667,
    "lon": 4.201,
@@ -207,7 +207,7 @@
     }
    ],
    "premiere_vue": "2026-12-25",
-   "derniere_vue": "2026-12-31",
+   "derniere_vue": "2027-01-01",
    "agro": true,
    "lat": 43.61,
    "lon": 3.8742,
@@ -230,7 +230,7 @@
     }
    ],
    "premiere_vue": "2026-12-25",
-   "derniere_vue": "2026-12-31",
+   "derniere_vue": "2027-01-01",
    "agro": true,
    "lat": 43.6667,
    "lon": 4.201,
@@ -253,7 +253,7 @@
     }
    ],
    "premiere_vue": "2026-12-24",
-   "derniere_vue": "2026-12-31",
+   "derniere_vue": "2027-01-01",
    "agro": true,
    "lat": 43.8322,
    "lon": 4.3429,
@@ -299,7 +299,7 @@
     }
    ],
    "premiere_vue": "2026-12-09",
-   "derniere_vue": "2026-12-31",
+   "derniere_vue": "2027-01-01",
    "agro": false,
    "lat": 43.7137,
    "lon": 4.1708,
@@ -322,7 +322,7 @@
     }
    ],
    "premiere_vue": "2026-12-24",
-   "derniere_vue": "2026-12-31",
+   "derniere_vue": "2027-01-01",
    "agro": false,
    "lat": 43.3844,
    "lon": 3.6441,
@@ -345,7 +345,7 @@
     }
    ],
    "premiere_vue": "2026-12-23",
-   "derniere_vue": "2026-12-31",
+   "derniere_vue": "2027-01-01",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -368,7 +368,7 @@
     }
    ],
    "premiere_vue": "2026-12-22",
-   "derniere_vue": "2026-12-31",
+   "derniere_vue": "2027-01-01",
    "agro": false,
    "lat": 43.7341,
    "lon": 4.2332,
@@ -391,7 +391,7 @@
     }
    ],
    "premiere_vue": "2026-12-03",
-   "derniere_vue": "2026-12-31",
+   "derniere_vue": "2027-01-01",
    "agro": false,
    "lat": 43.6595,
    "lon": 3.4682,
@@ -414,7 +414,7 @@
     }
    ],
    "premiere_vue": "2026-12-21",
-   "derniere_vue": "2026-12-31",
+   "derniere_vue": "2027-01-01",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
@@ -460,7 +460,7 @@
     }
    ],
    "premiere_vue": "2026-12-17",
-   "derniere_vue": "2026-12-31",
+   "derniere_vue": "2027-01-01",
    "agro": false,
    "lat": 43.7341,
    "lon": 4.2332,
@@ -513,29 +513,6 @@
    "commune": "Aimargues"
   },
   {
-   "id": "5e861dcf2488",
-   "titre": "Responsable qualité et conformité aéroportuaire (RSC - RSGS - RSGSI)",
-   "entreprise": "Aéroport Béziers Cap d'Agde",
-   "lieu": "Villeneuve-lès-Béziers",
-   "contrat": "",
-   "salaire": "",
-   "date_pub": "2026-12-16",
-   "extrait": "",
-   "description": "L’Aéroport Béziers Cap d’Agde - Hérault Occitanie est géré en régie directe par le Syndicat mixte Aéroport Béziers Cap d’Agde - Hérault Occitanie, composé des Agglomérations Béziers Méditerranée, Hérault Méditerranée et Sète Agglo-pôle, du Département de l’Hérault, de la Région Occitanie, de la Communauté de communes La Domitienne et de l’Office de tourisme Cap d’Agde Méditerranée.\nPlacé sous l’autorité directe du Directeur général, en sa qualité de Dirigeant responsable (DR), le responsable qualité et conformité structure et anime une démarche transversale couvrant la sécurité aéronautique, la sécurité de l’information et la sûreté aéroportuaire en assurant le lien avec les autorités de tutelle et les prestataires. Il exerce les fonctions RSC, RSGS et RSGSI selon les désignations réglementaires applicables. Il travaille en interface fonctionnelle avec la responsable des Opérations également responsable Sûreté et le responsable Infrastructures et Moyens généraux, ainsi qu’avec le RSSI / prestataire informatique.\n\n1. Mission prioritaire : structuration de la gestion documentaire\n* Établir un état des lieux documentaire et une cartographie des processus et exigences applicables aux trois domaines.\n* Concevoir et déployer un dispositif commun de gestion documentaire : arborescence, nomenclature, responsabilités, rédaction, validation, diffusion, révision, archivage et maîtrise des accès.\n* Structurer et maintenir, avec les responsables concernés, le manuel d’aérodrome, la documentation SGS et SGSI, le programme de sûreté et son programme d’assurance qualité.\n* Garantir la traçabilité des exigences, des procédures, des preuves de conformité et des actions associées ; accompagner les équipes dans l’appropriation des outils.\n\n2. Surveillance transversale de la conformité – RSC\n* Élaborer et piloter le programme de surveillance couvrant la certification européenne (règlement UE 139/2014), la Part-IS, le cadre 3CF et les exigences liées à l’agrément de sûreté.\n* Organiser les audits internes et externes, assurer le suivi des écarts, des plans d’actions correctives et de leurs efficacités, en garantissant l’indépendance des audits, notamment sur ses propres activités.\n* Surveiller la conformité des activités sous-traitées et le déploiement du programme d’assurance qualité sûreté, en lien avec le responsable sûreté.\n* Assurer la veille réglementaire des trois domaines, analyser les évolutions, suivre leur prise en compte et rendre compte directement au dirigeant responsable.\n\n3. Pilotage du système de gestion de la sécurité – RSGS\n* Piloter, animer et améliorer le SGS ; organiser les instances de sécurité et contribuer aux réunions d’exploitation.\n* Coordonner l’identification des dangers, les analyses de risques, les études de sécurité liées aux changements et le suivi des mesures de réduction des risques.\n* Assurer l’analyse des événements, le suivi des notifications réglementaires et des actions correctives.\n* Suivre les objectifs et indicateurs de performance, sensibiliser les personnels aux exigences sûreté /sécurité et contribuer au suivi et à l’évaluation du plan d’urgence de l’aérodrome.\n\n4. Pilotage du système de gestion de la sécurité de l’information – RSGSI\n* Structurer, mettre en œuvre et animer le SGSI/SMSI conformément à la Part-IS (règlement délégué UE 2022/1645) et aux exigences applicables du Cadre de conformité cyber France (3CF).\n* Contribuer à la politique de sécurité de l’information, définir le périmètre du système, coordonner la cartographie des actifs et des risques, et suivre le plan de traitement des risques.\n* Coordonner la gestion des incidents, les notifications réglementaires, la sensibilisation et les actions d’amélioration.\n* Piloter la gouvernance documentaire et organisationnelle du SGSI, en lien avec le RSSI / prestataire informatique chargés des mesures techniques selon leurs attributions.\n\n5. Articulation avec les responsables métiers\n* Avec la responsable des opérations, également responsable sûreté : accompagner la maîtrise documentaire des processus d’exploitation et de sûreté, surveiller leur conformité, préparer les contrôles et suivre les actions correctives.\n* Avec le responsable Infrastructures et Moyens généraux : accompagner la formalisation des processus techniques, la maîtrise documentaire, les analyses de risques et de changements, la conformité des infrastructures, équipements, activités de maintenance et prestations sous-traitées.\n* Coordonner ces interfaces sans se substituer aux responsables métiers : ils valident les contenus techniques et assurent la mise en œuvre opérationnelle ; le qualiticien pilote les systèmes de management et surveille leur conformité.\n\nProfil recherché\n* Bac +2 à Bac +5 en qualité, management des risques, aéronautique ou formation équivalente (ENAC appréciée).\n* Expérience significative en qualité, audit, conformité ou systèmes de management, idéalement en environnement aéroportuaire ou aéronautique.\n* Maîtrise des méthodes d’audit, de g",
-   "liens": [
-    {
-     "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/responsable-qualit%C3%A9-et-conformit%C3%A9-a%C3%A9roportuaire-rsc-rsgs-rsgsi-at-a%C3%A9roport-b%C3%A9ziers-cap-d-agde-4501602284"
-    }
-   ],
-   "premiere_vue": "2026-12-16",
-   "derniere_vue": "2026-12-31",
-   "agro": false,
-   "lat": 43.3178,
-   "lon": 3.2909,
-   "commune": "Villeneuve-lès-Béziers"
-  },
-  {
    "id": "b563f9b370d7",
    "titre": "stage 6 mois assurance qualité conditionnement clinique",
    "entreprise": "Sanofi",
@@ -552,11 +529,34 @@
     }
    ],
    "premiere_vue": "2026-12-16",
-   "derniere_vue": "2026-12-31",
+   "derniere_vue": "2027-01-01",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
    "commune": "Montpellier"
+  },
+  {
+   "id": "5e861dcf2488",
+   "titre": "Responsable qualité et conformité aéroportuaire (RSC - RSGS - RSGSI)",
+   "entreprise": "Aéroport Béziers Cap d'Agde",
+   "lieu": "Villeneuve-lès-Béziers",
+   "contrat": "",
+   "salaire": "",
+   "date_pub": "2026-12-16",
+   "extrait": "",
+   "description": "L’Aéroport Béziers Cap d’Agde - Hérault Occitanie est géré en régie directe par le Syndicat mixte Aéroport Béziers Cap d’Agde - Hérault Occitanie, composé des Agglomérations Béziers Méditerranée, Hérault Méditerranée et Sète Agglo-pôle, du Département de l’Hérault, de la Région Occitanie, de la Communauté de communes La Domitienne et de l’Office de tourisme Cap d’Agde Méditerranée.\nPlacé sous l’autorité directe du Directeur général, en sa qualité de Dirigeant responsable (DR), le responsable qualité et conformité structure et anime une démarche transversale couvrant la sécurité aéronautique, la sécurité de l’information et la sûreté aéroportuaire en assurant le lien avec les autorités de tutelle et les prestataires. Il exerce les fonctions RSC, RSGS et RSGSI selon les désignations réglementaires applicables. Il travaille en interface fonctionnelle avec la responsable des Opérations également responsable Sûreté et le responsable Infrastructures et Moyens généraux, ainsi qu’avec le RSSI / prestataire informatique.\n\n1. Mission prioritaire : structuration de la gestion documentaire\n* Établir un état des lieux documentaire et une cartographie des processus et exigences applicables aux trois domaines.\n* Concevoir et déployer un dispositif commun de gestion documentaire : arborescence, nomenclature, responsabilités, rédaction, validation, diffusion, révision, archivage et maîtrise des accès.\n* Structurer et maintenir, avec les responsables concernés, le manuel d’aérodrome, la documentation SGS et SGSI, le programme de sûreté et son programme d’assurance qualité.\n* Garantir la traçabilité des exigences, des procédures, des preuves de conformité et des actions associées ; accompagner les équipes dans l’appropriation des outils.\n\n2. Surveillance transversale de la conformité – RSC\n* Élaborer et piloter le programme de surveillance couvrant la certification européenne (règlement UE 139/2014), la Part-IS, le cadre 3CF et les exigences liées à l’agrément de sûreté.\n* Organiser les audits internes et externes, assurer le suivi des écarts, des plans d’actions correctives et de leurs efficacités, en garantissant l’indépendance des audits, notamment sur ses propres activités.\n* Surveiller la conformité des activités sous-traitées et le déploiement du programme d’assurance qualité sûreté, en lien avec le responsable sûreté.\n* Assurer la veille réglementaire des trois domaines, analyser les évolutions, suivre leur prise en compte et rendre compte directement au dirigeant responsable.\n\n3. Pilotage du système de gestion de la sécurité – RSGS\n* Piloter, animer et améliorer le SGS ; organiser les instances de sécurité et contribuer aux réunions d’exploitation.\n* Coordonner l’identification des dangers, les analyses de risques, les études de sécurité liées aux changements et le suivi des mesures de réduction des risques.\n* Assurer l’analyse des événements, le suivi des notifications réglementaires et des actions correctives.\n* Suivre les objectifs et indicateurs de performance, sensibiliser les personnels aux exigences sûreté /sécurité et contribuer au suivi et à l’évaluation du plan d’urgence de l’aérodrome.\n\n4. Pilotage du système de gestion de la sécurité de l’information – RSGSI\n* Structurer, mettre en œuvre et animer le SGSI/SMSI conformément à la Part-IS (règlement délégué UE 2022/1645) et aux exigences applicables du Cadre de conformité cyber France (3CF).\n* Contribuer à la politique de sécurité de l’information, définir le périmètre du système, coordonner la cartographie des actifs et des risques, et suivre le plan de traitement des risques.\n* Coordonner la gestion des incidents, les notifications réglementaires, la sensibilisation et les actions d’amélioration.\n* Piloter la gouvernance documentaire et organisationnelle du SGSI, en lien avec le RSSI / prestataire informatique chargés des mesures techniques selon leurs attributions.\n\n5. Articulation avec les responsables métiers\n* Avec la responsable des opérations, également responsable sûreté : accompagner la maîtrise documentaire des processus d’exploitation et de sûreté, surveiller leur conformité, préparer les contrôles et suivre les actions correctives.\n* Avec le responsable Infrastructures et Moyens généraux : accompagner la formalisation des processus techniques, la maîtrise documentaire, les analyses de risques et de changements, la conformité des infrastructures, équipements, activités de maintenance et prestations sous-traitées.\n* Coordonner ces interfaces sans se substituer aux responsables métiers : ils valident les contenus techniques et assurent la mise en œuvre opérationnelle ; le qualiticien pilote les systèmes de management et surveille leur conformité.\n\nProfil recherché\n* Bac +2 à Bac +5 en qualité, management des risques, aéronautique ou formation équivalente (ENAC appréciée).\n* Expérience significative en qualité, audit, conformité ou systèmes de management, idéalement en environnement aéroportuaire ou aéronautique.\n* Maîtrise des méthodes d’audit, de g",
+   "liens": [
+    {
+     "source": "LinkedIn",
+     "url": "https://fr.linkedin.com/jobs/view/responsable-qualit%C3%A9-et-conformit%C3%A9-a%C3%A9roportuaire-rsc-rsgs-rsgsi-at-a%C3%A9roport-b%C3%A9ziers-cap-d-agde-4501602284"
+    }
+   ],
+   "premiere_vue": "2026-12-16",
+   "derniere_vue": "2027-01-01",
+   "agro": false,
+   "lat": 43.3178,
+   "lon": 3.2909,
+   "commune": "Villeneuve-lès-Béziers"
   },
   {
    "id": "8675d86c572c",
@@ -644,7 +644,7 @@
     }
    ],
    "premiere_vue": "2026-12-02",
-   "derniere_vue": "2026-12-31",
+   "derniere_vue": "2027-01-01",
    "agro": false,
    "lat": 43.6831,
    "lon": 3.8447,
@@ -713,126 +713,11 @@
     }
    ],
    "premiere_vue": "2026-12-12",
-   "derniere_vue": "2026-12-31",
+   "derniere_vue": "2027-01-01",
    "agro": false,
    "lat": 43.61,
    "lon": 3.8742,
    "commune": "Montpellier"
-  },
-  {
-   "id": "3753f4018ed4",
-   "titre": "Ingénieur Assurance Qualité Pharmaceutique (H/F)",
-   "entreprise": "Efor",
-   "lieu": "Montpellier",
-   "contrat": "",
-   "salaire": "",
-   "date_pub": "2026-12-11",
-   "extrait": "",
-   "description": "Nous recrutons un Ingénieur Assurance Qualité Opérationnelle (H/F) pour intervenir auprès d’industries pharmaceutiques & de biotechnologies.\n\nVous serez chargé(e) de garantir la conformité des opérations au sein des sites de production, en veillant à l'application des normes et réglementations (GMP, ICH, FDA, etc.).\n\nMissions principales :\nSupport opérationnel qualité :\n• Veiller à la conformité des processus de fabrication et des flux de production aux réglementations.\n• Réaliser la revue et la gestion des documents opérationnels (protocoles, rapports, dossiers de lot).\n• Apporter un support qualité auprès des équipes de production pour résoudre les non-conformités.\n• Garantir la gestion de l’intégrité et la traçabilité des données.\n\nGestion des déviations et CAPA :\n• Investiguer les déviations en collaboration avec les équipes terrain.\n• Identifier les actions correctives et préventives (CAPA) et en suivre la mise en œuvre.\n\nAudits internes et externes :\n• Préparer, participer, et accompagner les audits qualité (internes, clients, autorités).\n• Assurer le suivi et la mise en œuvre des actions correctives suite aux observations.\n\n👀🔎\nFormation : Bac+5 : Ingénieur ou Master spécialisé en chimie, biologie, biotechnologie, pharmacie, ou équivalent.\n\nExpérience : Première expérience ou expérience significative en assurance qualité opérationnelle dans un contexte pharmaceutique ou biotechnologique.\n\nCompétences techniques :\n• Bonne connaissance des Bonnes Pratiques de Fabrication (GMP), des normes internationales (ICH, FDA), et des processus qualité pharmaceutiques.\n• Expérience dans la gestion des déviations, CAPA, et la documentation qualité.\n• Maitrise des outils informatiques et des logiciels liés à la gestion qualité (ERP, Trackwise, etc.).\n• Anglais professionnel requis.\n\nAptitudes personnelles :\n• Organisation et rigueur dans l’application des processus qualité.\n• Esprit analytique et capacité à résoudre les problématiques qualité.\n• Bon relationnel et aptitude à collaborer avec des équipes pluridisciplinaires (production, engineering, supply chain, etc.).\n\nCette offre d'emploi est ouverte à tous les profils.",
-   "liens": [
-    {
-     "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-assurance-qualit%C3%A9-pharmaceutique-h-f-at-efor-4454258038"
-    }
-   ],
-   "premiere_vue": "2026-12-11",
-   "derniere_vue": "2026-12-31",
-   "agro": false,
-   "lat": 43.61,
-   "lon": 3.8742,
-   "commune": "Montpellier"
-  },
-  {
-   "id": "68e13066de12",
-   "titre": "Ingénieure / Ingénieure Assurance Qualité - Industrie Pharmaceutique",
-   "entreprise": "Capgemini Engineering",
-   "lieu": "Montpellier",
-   "contrat": "",
-   "salaire": "",
-   "date_pub": "2026-12-11",
-   "extrait": "",
-   "description": "Capgemini Engineering, leader mondial des services d'ingénierie, rassemble des équipes d'ingénieurs, de scientifiques et d'architectes pour aider les entreprises les plus innovantes dans le monde à libérer leur potentiel. Des voitures autonomes aux robots qui sauvent des vies, nos experts en technologies digitales et logicielles sortent des sentiers battus en fournissant des services uniques de R&D et d'ingénierie dans tous les secteurs d'activité. Rejoignez-nous pour une carrière pleine d'opportunités, où vous pouvez faire la différence et où aucun jour ne se ressemble.\n\nVos missions\n\nVous faites partie d’une équipe composée d’ingénieures/ingénieurs qualité, vous interviendrez dans le déploiement des processus et outils, afin de garantir la conformité avec le Système de Management de la Qualité (SMQ) en vigueur et vos responsabilités principales seront les suivantes\n\n• Recueillir et analyser les données qualité sur les sites de production.\n• Préparer et suivre les audits et auto-inspections de conformité aux BPF et normes applicables.\n• Prendre en charge les déviations, mettre en place les CAPA et assurer les change control.\n• Effectuer la revue des dossiers de lot, vérifier les protocoles et participer à la libération des lots.\n• Résoudre toutes les non conformités et préparer le suivi des audits clients.\n\nVotre profil :\n\n• Diplôme d’ingénieur ou Bac + 5 dans le domaine de la qualité en santé.\n• Expérience professionnelle de 3 ans minimum dans le domaine de la santé.\n• Maitrise des normes réglementaires (FDA CFR, GAMP 5, BPF, ICH, ISPE Baseline guide vol 5…)\n• Maitrise des outils de la qualité.\n• Anglais niveau courant/B2\n\nQuelques raisons de nous rejoindre :\n\nExpertise de pointe : contribuez des projets stratégiques aux côtés des plus grands innovateurs mondiaux dans des secteurs à fort impact (énergies du futur, biotechnologies, IA, 5G/6G, véhicules autonomes). Grâce à l’ingénierie augmentée, vous concevez des solutions plus intelligentes, durables et connectées à la croisée des technologies digitales et physiques. L’innovation et la R&D sont au cœur des missions vous offrant l’opportunité de contribuer à des avancées technologiques majeures.\n\nEnvironnement inclusif : rejoignez des réseaux engagés comme Women@Capgemini, Parents@Capgemini, OUTfront ou CapAbility, et évoluez dans un cadre certifié EDGE+ et reconnu par le Bloomberg Gender Equality Index.\n\nDéveloppement de carrière : construisez votre parcours grâce à de nombreux leviers pensés pour vous (parcours de formations, certifications, mobilité, masterclasses, etc..)\n\narifs préférentiels, remboursement partiel vacances, remboursement de votre abonnement sportif ou culturel\n\nNos engagements et priorités :\n\nLe groupe Capgemini encourage une culture inclusive dans un cadre multiculturel et handi-accueillant. En nous rejoignant, vous intégrez un collectif qui valorise la diversité, développe le potentiel de ses talents, s’engage dans des initiatives solidaires avec ses partenaires, et se mobilise pour réduire son impact environnemental sur tous ses sites et auprès de ses clients.\n\nCapgemini est un leader mondial, responsable et multiculturel, regroupant près de 350 000 personnes dans plus de 50 pays. Fort de 55 ans d’expérience, nous sommes un partenaire stratégique des entreprises pour la transformation de leurs activités en tirant profit de toute la puissance de la technologie et des innovations dans les domaines en perpétuelle évolution tels que le cloud, la data, l’Intelligence Artificielle, la connectivité, les logiciels, l’ingénierie digitale ou les plateformes.",
-   "liens": [
-    {
-     "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/ing%C3%A9nieure-ing%C3%A9nieure-assurance-qualit%C3%A9-industrie-pharmaceutique-at-capgemini-engineering-4468236295"
-    }
-   ],
-   "premiere_vue": "2026-12-11",
-   "derniere_vue": "2026-12-31",
-   "agro": false,
-   "lat": 43.61,
-   "lon": 3.8742,
-   "commune": "Montpellier"
-  },
-  {
-   "id": "23866e3f613e",
-   "titre": "Assistant(e) qualité et gestion des risques H/F",
-   "entreprise": "GROUPE PROSENIORS",
-   "lieu": "Montpellier",
-   "contrat": "",
-   "salaire": "",
-   "date_pub": "2026-12-11",
-   "extrait": "",
-   "description": "Mission\n\nLe Groupe PROSENIORS est une entreprise spécialisée dans le maintien à domicile des personnes âgées et/ou en situation de handicap. Fondée en 2008, l’entreprise n’a eu de cesse de grandir et compte aujourd’hui 2500 salariés répartis dans une quarantaine d’agences et dans plus de 30 communes.\n\nRejoindre le Groupe PROSENIORS , c'est rejoindre une entreprise : Ambitieuse, Engagée et Humaine.\n\nSous la responsabilité de la Responsable qualité et gestion des risques du Groupe, vous assurez le support administratif, documentaire et opérationnel de la démarche qualité et gestion des risques, fiabilisez les données de pilotage et facilitez la coordination entre la direction qualité et les agences.\n\nGestion Documentaire\n\nVos missions principales seront :\n\n• Mettre en œuvre le projet de refonte de la base documentaire institutionnelle : Administrer la GED (indexation, classement, diffusion, archivage et suivi des versions), Mettre en forme les procédures, formulaires, comptes rendus, supports et organisations.\n• Apporter un appui documentaire aux évaluations HAS et aux audits internes ;\n• Participer à la rédaction des procédures spécifiques à la démarche qualité et gestion des risques.\n\nIndicateurs Qualité Et Gestion Des Risques\n\n• Assurer, en lien avec les agences, un suivi hebdomadaire des événements indésirables (EIG, EI) ;\n• Assurer un suivi de la traçabilité et du suivi des actions liées aux remontées terrains, en lien avec les agences ;\n• Mettre à jour les tableaux de bord des indicateurs trimestriels (EIG, EI, réclamations, indicateurs qualité, HAS, …) ;\n• Actualiser et suivre les bilans annuels de la qualité et gestion des risques ;\n• Réaliser les déclarations NOVA (indicateurs de performance).\n\nEnquêtes De Satisfaction\n\n• Assurer la mise en place des enquêtes annuelles de satisfaction (Satisfaction clients et QVCT)\n• Communiquer et suivre les résultats avec les agences\n\nAnimation Et Communication Qualité\n\n• Animation et pilotage de l’outil Qualité « Qualineo » (formation et accompagnement des équipes, veille règlementaire, …) ;\n• Assurer des formations qualité des nouveaux arrivants ;\n• Contribuer aux actions de communication du service qualité : créer les supports de sensibilisation, flash qualité, lettre d’information... ;\n• Participer aux audits qualité ;\n• En lien avec le chargé de missions, contribuer au suivi des évaluations HAS et des plans d’actions.\n\nPourquoi nous rejoindre ?\n\n• Une équipe bienveillante et accessible.\n• Un environnement de travail simple, direct et sans superflu.\n• Un cadre de travail sain et équilibré.\n\nDes avantages concrets au quotidien :\n\n• Tickets restaurant.\n• Une mutuelle rapide, accessible et très efficace.\n• Prévoyance.\n\nProfil\n\nDe formation supérieure en management de la qualité, gestion des risques ou équivalent, vous justifiez d’une première expérience réussie dans une fonction qualité, de coordination ou de gestion documentaire.\n\nLa connaissance de Qualineo et/ou d’un logiciel métier tel que Ximi constitue un atout apprécié.\n\nVous êtes reconnu pour votre sens de l’organisation, votre méthodologie de travail et votre capacité à gérer efficacement les priorités dans un environnement exigeant.\n\nVous faites preuve d’un bon esprit d’analyse et de synthèse, vous permettant d’identifier les axes d’amélioration et de contribuer activement à la démarche qualité.\n\nVous êtes également reconnu pour votre écoute, votre disponibilité et votre capacité à collaborer avec des interlocuteurs variés.\n\nInfos pratiques\n\nNotre siège social est située à Rueil-Malmaison, en bord de Seine. Parfait pour une petite promenade ou courir pendant la pause déjeuner. Au siège sont réunis les fonctions supports de l'entreprise (Ressources Humaines, Marketing & Communication, Comptabilité, le Services Qualité et le Recouvrement).\n\nMot du recruteur\n\nRejoindre PROSENIORS, c'est choisir une entreprise ambitieuse qui place ses collaborateurs au centre de ses préoccupations.\n\nArnaud CHARRIER\n\nDirecteur des Ressources Humaines",
-   "liens": [
-    {
-     "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/assistant-e-qualit%C3%A9-et-gestion-des-risques-h-f-at-groupe-proseniors-4501561831"
-    }
-   ],
-   "premiere_vue": "2026-12-08",
-   "derniere_vue": "2026-12-31",
-   "agro": false,
-   "lat": 43.61,
-   "lon": 3.8742,
-   "commune": "Montpellier"
-  },
-  {
-   "id": "3d4548e578b6",
-   "titre": "Responsable Métrologie - Assistant(e) Qualité - laboratoire d'analyses (H/F)",
-   "entreprise": "",
-   "lieu": "30 - Générac",
-   "contrat": "CDI",
-   "salaire": "",
-   "date_pub": "2026-12-11",
-   "extrait": "Dans le cadre de son développement, le laboratoire CERECO SUD (accrédité COFRAC) spécialiste des analyses environnementales et agroalimentaires recherche un(e) Responsable Métrologie & Assistant(e) Qualité . Rattaché(e) au service Qualité vos principales missions consisteront à : - Gérer les étalons du laboratoire ainsi que le planning d'étalonnage. - Suivre et cartographier les équipements divers",
-   "description": "Dans le cadre de son développement, le laboratoire CERECO SUD (accrédité COFRAC) spécialiste des analyses environnementales et agroalimentaires recherche un(e) Responsable Métrologie & Assistant(e) Qualité .\n\nRattaché(e) au service Qualité vos principales missions consisteront à :\n\n- Gérer les étalons du laboratoire ainsi que le planning d'étalonnage.\n\n- Suivre et cartographier les équipements divers du laboratoire.\n\n- Mettre à jour les textes en fonctions des évolutions normatives.\n\n- Participer à la mise en service et à la gestion des équipements .\n\n- Aider la Responsable Qualité dans la gestion et le suivi du système qualité.\n\nVous êtes titulaire d'un Bac + 3/5 en mesures physiques et vous possédez idéalement une première expérience au niveau métrologie en laboratoire d'analyses.\nVous maîtrisez l'outil informatique (World et Excel).\n\nLocalisation : Garons\n\nDémarrage souhaité : dès que possible\n\nRémunération : selon profil et expérience\n\nType d'emploi : CDI\n\nAvantages :\n* Participation\n* RTT\n\nLieu du poste : En présentiel",
-   "liens": [
-    {
-     "source": "France Travail",
-     "url": "https://candidat.francetravail.fr/offres/recherche/detail/9709039"
-    }
-   ],
-   "premiere_vue": "2026-12-02",
-   "derniere_vue": "2026-12-15",
-   "agro": false,
-   "lat": 43.719,
-   "lon": 4.3587,
-   "commune": "Générac"
-  },
-  {
-   "id": "5089211e9f6a",
-   "titre": "Technicien(ne) qualité (H/F) CDD",
-   "entreprise": "FORCE SUD",
-   "lieu": "Saint-Thibéry",
-   "contrat": "",
-   "salaire": "",
-   "date_pub": "2026-12-11",
-   "extrait": "",
-   "description": "📢 FORCE SUD RECRUTE !\n\n🌱 Vous êtes passionné(e) par la qualité et le secteur agroalimentaire ? Vous aimez le terrain, le contact avec les producteurs et les produits frais ?\nNous recherchons notre futur(e) Technicien(ne) Qualité (H/F) pour rejoindre nos équipes à Saint-Thibéry (34) !\n\n🍈 Au cœur de notre activité, vous participerez au suivi qualité de nos productions, du champ à la station de conditionnement, sur nos filières melon, pastèque et fraise.\n\nVos principales activités :\n✅ Suivre les procédures et les enregistrements en exploitation et en station,\n✅ Préparer et Passer les audits : GlobalG.A.P., HVE, agriculture biologique, , Label Rouge, IFS Food ainsi que GGP COC et IFS BROKER\n✅ Superviser les agréages en station sur les melons/PASTEQUES/FRAISE Goût du Sud et organiser les tests de dégustation.\n✅ Mettre en œuvre le plan de prélèvement pour les analyses.\n✅ Traiter les réclamations clients et les non-conformités.\n✅ Assurer la traçabilité, les bilans matières et les bilans de fin de saison.\n✅ Participer à la gestion qualité de l' ODG Goût du Sud (Label Rouge melon).\n\n📍 Le poste en quelques mots :\n• CDD de janvier/février à septembre 2027\n• Poste basé à Saint-Thibéry (34)\n• Rémunération : 32 à 37 K€ brut annuel\n• Possibilité d'évolution vers un CDI\n\n🎯 Nous recherchons une personne rigoureuse, autonome, à l'aise sur le terrain et disposant d'une première expérience en qualité agroalimentaire.\nEnvie de rejoindre une équipe engagée au cœur des filières fruits et légumes ?\n📩 N'hésitez pas à nous contacter ou à partager cette offre autour de vous !\n#Recrutement #Emploi #Qualité #Agroalimentaire #FruitsEtLégumes #Melon #Pastèque #Fraise #ForceSud #GoutDuSud",
-   "liens": [
-    {
-     "source": "LinkedIn",
-     "url": "https://fr.linkedin.com/jobs/view/technicien-ne-qualit%C3%A9-h-f-cdd-at-force-sud-4501323956"
-    }
-   ],
-   "premiere_vue": "2026-12-11",
-   "derniere_vue": "2026-12-12",
-   "agro": false,
-   "lat": 43.3931,
-   "lon": 3.3939,
-   "commune": "Saint-Thibéry"
   }
  ]
 }
